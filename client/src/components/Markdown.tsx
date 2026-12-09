@@ -15,7 +15,7 @@ interface MarkdownProps {
 export function Markdown({ content, className }: MarkdownProps) {
   return (
     <div
-      className={`prose prose-neutral dark:prose-invert max-w-none ${className ?? ""}`}
+      className={`prose max-w-none ${className ?? ""}`}
       data-testid="markdown-content"
     >
       <ReactMarkdown

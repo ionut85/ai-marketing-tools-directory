@@ -1,8 +1,6 @@
 import { Link } from "wouter";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
-import { LogoFallback } from "./LogoFallback";
-import { readableTextOn } from "@/lib/contrast";
-import { useTheme } from "./ThemeProvider";
+import { ToolLogo } from "./LogoFallback";
 import type { Tool, Category } from "@/lib/types";
 
 interface LandscapeGridProps {
@@ -12,26 +10,11 @@ interface LandscapeGridProps {
 }
 
 export function LandscapeGrid({ tools, categories, onToolClick }: LandscapeGridProps) {
-  const { theme } = useTheme();
   const sortedCategories = [...categories].sort((a, b) => a.order - b.order);
 
-  // The summer theme swaps category colors for their IAB palette equivalents.
-  // Light and dark keep the base brand colors.
-  const colorFor = (category: Category) =>
-    theme === "summer" ? category.iabColor ?? category.color : category.color;
-
-  // Split categories into regular (with subcategories) and general (without)
-  const regularCategories = sortedCategories.filter(cat => cat.subcategories.length > 0);
-  const generalCategory = sortedCategories.find(cat => cat.id === 'general');
-
-  // Gradient colors for the General header — derived from the first/last regular
-  // category so a palette swap in categories.json flows through automatically.
-  const gradientStart = regularCategories[0]
-    ? colorFor(regularCategories[0])
-    : '#fbbf25';
-  const gradientEnd = regularCategories[regularCategories.length - 1]
-    ? colorFor(regularCategories[regularCategories.length - 1])
-    : '#fbbf25';
+  // Stages (with jobs) run as columns; General (no jobs) runs full width below.
+  const regularCategories = sortedCategories.filter((cat) => cat.subcategories.length > 0);
+  const generalCategory = sortedCategories.find((cat) => cat.id === "general");
 
   const getToolsBySubcategory = (categoryId: string, subcategoryId: string) => {
     return tools.filter(
@@ -53,14 +36,11 @@ export function LandscapeGrid({ tools, categories, onToolClick }: LandscapeGridP
           <div key={category.id} className="w-full lg:w-64 lg:flex-shrink-0">
             <Link
               href={`/category/${category.id}`}
-              className={`mb-3 block rounded-md px-3 py-2 text-sm font-semibold hover:opacity-90 transition-opacity cursor-pointer ${
-                readableTextOn(colorFor(category)) === "light"
-                  ? "text-white"
-                  : "text-neutral-900"
-              }`}
-              style={{ backgroundColor: colorFor(category) }}
+              className="mb-3 flex items-center gap-2 px-3 py-2 text-sm font-semibold no-underline"
+              style={{ background: `var(--stage-${category.id}-tint)`, color: "var(--ink)", borderRadius: "var(--radius-sm)" }}
               data-testid={`landscape-category-${category.id}`}
             >
+              <span className="ix-swatch" style={{ background: `var(--stage-${category.id})` }} aria-hidden="true" />
               {category.name}
             </Link>
 
@@ -78,12 +58,12 @@ export function LandscapeGrid({ tools, categories, onToolClick }: LandscapeGridP
                   return (
                     <div
                       key={subcategory.id}
-                      className="rounded-md border bg-card p-3"
+                      className="rounded-[var(--radius-lg)] border bg-card p-3"
                       data-testid={`landscape-subcategory-${subcategory.id}`}
                     >
                       <Link
                         href={`/category/${category.id}/${subcategory.id}`}
-                        className="mb-2 block text-xs font-medium text-muted-foreground transition-colors hover:text-foreground"
+                        className="field-label mb-2 block uppercase no-underline text-muted-foreground hover:text-foreground"
                         data-testid={`landscape-subcategory-link-${subcategory.id}`}
                       >
                         {subcategory.name}
@@ -94,18 +74,11 @@ export function LandscapeGrid({ tools, categories, onToolClick }: LandscapeGridP
                             <TooltipTrigger asChild>
                               <button
                                 onClick={() => onToolClick(tool)}
+                                aria-label={tool.name}
                                 className="focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 rounded-md"
                                 data-testid={`landscape-tool-${tool.slug}`}
                               >
-                                {tool.logo ? (
-                                  <img
-                                    src={tool.logo}
-                                    alt={tool.name}
-                                    className="h-8 w-8 rounded-md object-contain"
-                                  />
-                                ) : (
-                                  <LogoFallback name={tool.name} size="md" />
-                                )}
+                                <ToolLogo tool={tool} />
                               </button>
                             </TooltipTrigger>
                             <TooltipContent>
@@ -137,54 +110,27 @@ export function LandscapeGrid({ tools, categories, onToolClick }: LandscapeGridP
             className="w-full lg:max-w-[1072px]"
             data-testid="landscape-category-general"
           >
-            {/* Mobile: solid color */}
             <Link
               href="/category/general"
-              className={`mb-3 block rounded-md px-3 py-2 text-sm font-semibold hover:opacity-90 transition-opacity cursor-pointer lg:hidden ${
-                readableTextOn(colorFor(generalCategory)) === "light"
-                  ? "text-white"
-                  : "text-neutral-900"
-              }`}
-              style={{ backgroundColor: colorFor(generalCategory) }}
-            >
-              {generalCategory.name}
-            </Link>
-
-            {/* Desktop: gradient — contrast follows the gradient's start color */}
-            <Link
-              href="/category/general"
-              className={`mb-3 hidden rounded-md px-3 py-2 text-sm font-semibold hover:opacity-90 transition-opacity cursor-pointer lg:block ${
-                readableTextOn(gradientStart) === "light"
-                  ? "text-white"
-                  : "text-neutral-900"
-              }`}
-              style={{
-                background: `linear-gradient(to right, ${gradientStart}, ${gradientEnd})`
-              }}
+              className="mb-3 flex items-center px-3 py-2 text-sm font-semibold no-underline"
+              style={{ background: "var(--surface-sunken)", color: "var(--ink)", borderRadius: "var(--radius-sm)" }}
             >
               {generalCategory.name}
             </Link>
 
             {/* Tool container (no subcategory label) */}
-            <div className="rounded-md border bg-card p-3">
+            <div className="rounded-[var(--radius-lg)] border bg-card p-3">
               <div className="flex flex-wrap gap-2">
                 {generalTools.map((tool) => (
                   <Tooltip key={tool.id}>
                     <TooltipTrigger asChild>
                       <button
                         onClick={() => onToolClick(tool)}
+                                aria-label={tool.name}
                         className="focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 rounded-md"
                         data-testid={`landscape-tool-${tool.slug}`}
                       >
-                        {tool.logo ? (
-                          <img
-                            src={tool.logo}
-                            alt={tool.name}
-                            className="h-8 w-8 rounded-md object-contain"
-                          />
-                        ) : (
-                          <LogoFallback name={tool.name} size="md" />
-                        )}
+                        <ToolLogo tool={tool} />
                       </button>
                     </TooltipTrigger>
                     <TooltipContent>

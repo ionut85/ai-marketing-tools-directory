@@ -1,21 +1,24 @@
-import { useState, useMemo, useEffect } from "react";
-import { useLocation, useParams, Link } from "wouter";
-import { ArrowLeft } from "lucide-react";
+import { useMemo } from "react";
+import { useLocation, useParams, useSearch, Link } from "wouter";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ToolGrid } from "@/components/ToolGrid";
-import { ResultsCounter } from "@/components/ResultsCounter";
+import { Pager } from "@/components/Pager";
+import { Crumbs } from "@/components/StageTabs";
+import { FilterBar } from "@/components/FilterBar";
+import { NotFoundBody } from "@/components/NotFoundBody";
+import { useToolList } from "@/hooks/use-tool-list";
+import { editorialOrder, sentenceCase } from "@/lib/ledger";
 import { Markdown } from "@/components/Markdown";
 import { SEO, generateCategoryJsonLd } from "@/components/SEO";
-import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
-import { toolInCategory } from "@/lib/toolFilters";
+import { carryFilters, toolInCategory, toolInSubcategory } from "@/lib/toolFilters";
 import { getCategoryContent } from "@/lib/content";
-import type { Tool, Category } from "@/lib/types";
+import type { Tool, Category, UseCase } from "@/lib/types";
 
 import toolsData from "@/data/tools.json";
 import categoriesData from "@/data/categories.json";
 import categoryDescriptions from "@/data/categoryDescriptions.json";
+import useCasesData from "@/data/useCases.json";
 
 interface CategoryDescription {
   title: string;
@@ -24,12 +27,10 @@ interface CategoryDescription {
   keywords: string[];
 }
 
-const TOOLS_PER_PAGE = 15;
 
 export default function CategoryPage() {
   const params = useParams<{ slug: string }>();
   const [, setLocation] = useLocation();
-  const [currentPage, setCurrentPage] = useState(1);
 
   const tools = toolsData as Tool[];
   const categories = categoriesData as Category[];
@@ -38,21 +39,13 @@ export default function CategoryPage() {
   const category = categories.find((c) => c.id === params.slug);
   const categoryInfo = descriptions[params.slug || ""];
 
-  useEffect(() => {
-    setCurrentPage(1);
-  }, [params.slug]);
+  const carry = carryFilters(useSearch());
 
   const categoryTools = useMemo(() => {
     if (!category) return [];
-    return tools.filter((tool) => toolInCategory(tool, category.id));
+    return editorialOrder(tools.filter((tool) => toolInCategory(tool, category.id)));
   }, [tools, category]);
-
-  const paginatedTools = useMemo(() => {
-    const startIndex = (currentPage - 1) * TOOLS_PER_PAGE;
-    return categoryTools.slice(startIndex, startIndex + TOOLS_PER_PAGE);
-  }, [categoryTools, currentPage]);
-
-  const totalPages = Math.ceil(categoryTools.length / TOOLS_PER_PAGE);
+  const list = useToolList(categoryTools, params.slug);
 
   const handleToolClick = (tool: Tool) => {
     setLocation(`/tools/${tool.slug}`);
@@ -61,21 +54,9 @@ export default function CategoryPage() {
   if (!category || !categoryInfo) {
     return (
       <div className="flex min-h-screen flex-col">
-        <SEO title="Category Not Found" noindex />
+        <SEO title="Stage not found" noindex />
         <Header />
-        <main className="flex flex-1 items-center justify-center">
-          <div className="text-center">
-            <h1 className="text-2xl font-bold">Category Not Found</h1>
-            <p className="mt-2 text-muted-foreground">
-              The category you're looking for doesn't exist.
-            </p>
-            <Link href="/">
-              <Button variant="outline" className="mt-4">
-                Back to Home
-              </Button>
-            </Link>
-          </div>
-        </main>
+        <NotFoundBody title="This stage isn't in the Index" text="The Index files tools under Plan, Create, Activate, Measure and General." />
         <Footer />
       </div>
     );
@@ -103,92 +84,51 @@ export default function CategoryPage() {
       />
       <Header />
 
-      <section className="border-b bg-background py-12 md:py-16">
-        <div className="mx-auto max-w-7xl px-4 md:px-6">
-          <Link href="/">
-            <Button variant="ghost" size="sm" className="mb-6" data-testid="button-back-home">
-              <ArrowLeft className="mr-2 h-4 w-4" />
-              Back to All Tools
-            </Button>
-          </Link>
-
-          <div className="max-w-3xl">
-            <h1 className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl" data-testid="text-category-title">
+      <section style={{ borderBottom: "1px solid var(--rule)" }}>
+        <div className="ix-wrap py-12 md:py-16">
+          <div>
+            <Crumbs items={[{ label: "Index", href: `/${carry}` }, { label: category.name, stage: category.id }]} />
+            <h1 className="headline-1 mt-3" style={{ fontSize: "clamp(32px, 5vw, 44px)" }} data-testid="text-category-title">
               {categoryInfo.title}
             </h1>
-            <p className="mt-4 text-lg text-muted-foreground" data-testid="text-category-description">
+            <p className="body ix-measure mt-4" style={{ color: "var(--graphite)", fontSize: 17 }} data-testid="text-category-description">
               {categoryInfo.longDescription}
             </p>
-            {category.subcategories.length > 0 && (
-              <div className="mt-6 flex flex-wrap gap-2">
-                {category.subcategories.map((sub) => (
-                  <Link key={sub.id} href={`/category/${category.id}/${sub.id}`}>
-                    <Badge
-                      variant="secondary"
-                      className="cursor-pointer hover-elevate"
-                      data-testid={`badge-subcategory-${sub.id}`}
-                    >
-                      {sub.name}
-                    </Badge>
-                  </Link>
-                ))}
-              </div>
-            )}
           </div>
+          {category.subcategories.length > 0 && (
+            <nav aria-label={`${category.name} jobs`} className="ix-chips mt-6">
+              {category.subcategories.map((sub) => {
+                const n = list.filtered.filter((t) => toolInSubcategory(t, category.id, sub.id)).length;
+                return (
+                  <Link key={sub.id} href={`/category/${category.id}/${sub.id}${carry}`} className="ix-chip" data-testid={`badge-subcategory-${sub.id}`}>
+                    {sentenceCase(sub.name)}
+                    <span className="ix-chip__count" aria-label={`, ${n} tools`}>{n}</span>
+                  </Link>
+                );
+              })}
+            </nav>
+          )}
         </div>
       </section>
 
       <main className="flex-1">
-        <div className="mx-auto max-w-7xl px-4 py-8 md:px-6">
-          <div className="mb-6">
-            <ResultsCounter showing={paginatedTools.length} total={categoryTools.length} />
-          </div>
-
-          <ToolGrid
-            tools={paginatedTools}
-            categories={categories}
-            onToolClick={handleToolClick}
+        <div className="ix-wrap py-8" id="results">
+          <FilterBar
+            useCases={useCasesData as UseCase[]}
+            filters={list.filters}
+            onFilterChange={list.setFilters}
+            toolCounts={list.counts}
+            showing={list.filtered.length}
+            total={categoryTools.length}
           />
-
-          {totalPages > 1 && (
-            <div className="mt-8 flex items-center justify-center gap-2" data-testid="pagination-controls">
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
-                disabled={currentPage === 1}
-                data-testid="button-prev-page"
-              >
-                Previous
-              </Button>
-              <div className="flex items-center gap-1">
-                {Array.from({ length: totalPages }, (_, i) => i + 1).map((page) => (
-                  <Button
-                    key={page}
-                    variant={page === currentPage ? "default" : "ghost"}
-                    size="sm"
-                    onClick={() => setCurrentPage(page)}
-                    data-testid={`button-page-${page}`}
-                  >
-                    {page}
-                  </Button>
-                ))}
-              </div>
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
-                disabled={currentPage === totalPages}
-                data-testid="button-next-page"
-              >
-                Next
-              </Button>
-            </div>
-          )}
+          <div className="mt-5">
+            <ToolGrid tools={list.paginated} categories={categories} onToolClick={handleToolClick} onClear={list.clearAll} scope="stage" />
+            <Pager page={list.page} totalPages={list.totalPages} onPage={list.setPage} />
+          </div>
 
           {body && (
             <section
-              className="mt-12 border-t pt-10"
+              className="ix-measure mt-14 pt-10" style={{ borderTop: "2px solid var(--ink)" }}
               data-testid="section-category-content"
             >
               <Markdown content={body} />

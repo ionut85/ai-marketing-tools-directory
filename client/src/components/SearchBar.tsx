@@ -1,5 +1,5 @@
+import { forwardRef } from "react";
 import { Search, X } from "lucide-react";
-import { Button } from "@/components/ui/button";
 
 interface SearchBarProps {
   value: string;
@@ -8,34 +8,34 @@ interface SearchBarProps {
   className?: string;
 }
 
-export function SearchBar({
-  value,
-  onChange,
-  placeholder = "Search tools...",
-  className,
-}: SearchBarProps) {
+export const SearchBar = forwardRef<HTMLInputElement, SearchBarProps>(function SearchBar(
+  { value, onChange, placeholder = "Search tools, jobs or vendors", className },
+  ref,
+) {
   return (
-    <div
-      className={`flex h-12 w-full max-w-2xl items-center gap-3 rounded-md border [border-color:var(--button-outline)] bg-background px-4 focus-within:ring-2 focus-within:ring-ring focus-within:ring-offset-2 ring-offset-background ${className ?? ""}`}
-    >
-      <Search className="h-5 w-5 flex-shrink-0 text-muted-foreground" />
+    <div className={`ix-search w-full ${className ?? ""}`} style={{ height: 48, width: "100%", maxWidth: 560 }}>
+      <Search size={18} strokeWidth={1.5} aria-hidden="true" />
+      <label htmlFor="home-search" className="sr-only">Search the Index</label>
       <input
-        type="text"
+        ref={ref}
+        id="home-search"
+        type="search"
         value={value}
         onChange={(e) => onChange(e.target.value)}
         placeholder={placeholder}
-        className="flex-1 bg-transparent text-base outline-none placeholder:text-muted-foreground"
+        className="min-w-0 flex-1 bg-transparent text-[15px] text-[color:var(--ink)] outline-none placeholder:text-[color:var(--graphite)]"
         data-testid="input-search"
       />
-      <Button
-        variant="ghost"
-        size="icon"
-        className={`h-8 w-8 flex-shrink-0 ${value ? "visible" : "invisible"}`}
-        onClick={() => onChange("")}
-        data-testid="button-clear-search"
-      >
-        <X className="h-4 w-4" />
-      </Button>
+      {!value && (
+        <kbd aria-hidden="true" className="hidden md:inline-block">
+          /
+        </kbd>
+      )}
+      {value && (
+        <button type="button" onClick={() => onChange("")} aria-label="Clear search" className="ix-muted" data-testid="button-clear-search">
+          <X size={16} strokeWidth={1.5} />
+        </button>
+      )}
     </div>
   );
-}
+});

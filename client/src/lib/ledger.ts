@@ -1,0 +1,68 @@
+import { getToolContent } from "./content";
+import toolsData from "@/data/tools.json";
+import type { Tool } from "@/lib/types";
+
+/** The four stages of the thumb index, in order. "general" is a category but not a stage. */
+export const STAGES = ["plan", "create", "activate", "measure"] as const;
+export const isStage = (id: string) => (STAGES as readonly string[]).includes(id);
+
+const position = new Map((toolsData as Tool[]).map((t, i) => [t.id, i + 1]));
+
+/**
+ * "No. 0134". shortcut: the number is the tool's position in tools.json, so it
+ * stays fixed only while entries are appended, never removed or reordered;
+ * store a `no` field per tool before the first removal.
+ */
+export function indexNumber(tool: Tool): string {
+  return `No. ${String(position.get(tool.id) ?? 0).padStart(4, "0")}`;
+}
+
+export const PRICING_LABELS: Record<string, string> = {
+  free: "Free",
+  freemium: "Free plan",
+  subscription: "Subscription",
+  "usage-based": "Usage-based",
+  enterprise: "Enterprise contract",
+  performance: "Pay for performance",
+  unknown: "Not stated",
+  paid: "Paid",
+};
+
+export const COMPANY_LABELS: Record<string, string> = {
+  indie: "Indie",
+  startup: "Startup",
+  private: "Private company",
+  public: "Public company",
+  established: "Established",
+  oss: "Open source",
+};
+
+export const pricingLabel = (pricing: string) => PRICING_LABELS[pricing] ?? pricing;
+export const useCaseLabel = (id: string) => {
+  const s = id.replace(/-/g, " ");
+  return s.charAt(0).toUpperCase() + s.slice(1);
+};
+
+/** "Email & Outreach" -> "Email & outreach"; keeps acronyms and mixed-case words (SEO, AI, GenAI). */
+export const sentenceCase = (s: string) =>
+  s
+    .split(" ")
+    .map((w, i) => (i === 0 || /[A-Z].*[A-Z]/.test(w) ? w : w.toLowerCase()))
+    .join(" ");
+
+/** 12 entries share a sparkle emoji as a stand-in logo; show the initial instead. */
+export const isPlaceholderLogo = (url: string | null) => !url || /emoji-sparkles/.test(url);
+
+/** Acquired products are still listed, but the status is a tag, not part of the name. */
+export const isAcquired = (tool: { name: string }) => /\(acquired\)/i.test(tool.name);
+export const displayName = (tool: { name: string }) => tool.name.replace(/\s*\(acquired\)\s*/i, "").trim();
+
+/** True when the tool has a written review (content/tools/<slug>.md). */
+export const isReviewed = (tool: { slug: string }) => getToolContent(tool.slug) !== null;
+
+/** Agencies sell done-for-you services, not a self-serve tool. */
+export const isAgency = (tool: { agency?: boolean }) => tool.agency === true;
+const rank = (t: { name: string; slug: string; priceFrom?: string; agency?: boolean }) => (isAcquired(t) || isAgency(t) ? 3 : isReviewed(t) ? 0 : t.priceFrom ? 1 : 2);
+/** Default order everywhere: reviewed tools, then tools with a published price, then the rest; acquired products last. */
+export const editorialOrder = <T extends { name: string; slug: string; priceFrom?: string; agency?: boolean }>(list: T[]) =>
+  [...list].sort((a, b) => rank(a) - rank(b));

@@ -1,188 +1,99 @@
 import { Link } from "wouter";
-import { Mail } from "lucide-react";
 import categoriesData from "@/data/categories.json";
 import type { Category } from "@/lib/types";
+import { sentenceCase } from "@/lib/ledger";
 
-const categories = categoriesData as Category[];
+const categories = (categoriesData as Category[]).sort((a, b) => a.order - b.order);
 
+const reading = [
+  { href: "https://lumapartners.com/lumascapes/", label: "AI Lumascape" },
+  { href: "https://uof.digital/introducing-the-u-of-digitals-ai-in-ad-tech-knowledgescape/", label: "AI Knowledgescape" },
+  { href: "https://phiture.com/mobilegrowthstack/what-is-the-mobile-growth-stack/", label: "Mobile Growth Stack" },
+  {
+    href: "https://www.linkedin.com/posts/hugo-gersanois-36633619_ai-marketing-tools-landscape-2023-winter-activity-7135700718711181314-PFMw",
+    label: "AI Marketing Tools 2023",
+  },
+  { href: "https://maddb.ai/", label: "M.A.D" },
+  { href: "https://tipsheet.ai", label: "tipsheet" },
+  { href: "https://theturingmarketer.substack.com/", label: "Turing Marketer" },
+  { href: "https://mobiledevmemo.com/", label: "Mobile Dev Memo" },
+];
+
+/** The only place on a standard page that names HYPD: the publisher line. */
 export function Footer() {
   return (
-    <footer className="border-t bg-background">
-      <div className="mx-auto max-w-7xl px-4 py-8 md:px-6">
-        <div className="flex flex-col gap-8 md:flex-row md:justify-between">
-          <div className="space-y-4">
-            <p className="text-sm font-medium">
-              GenAI Marketing Landscape
-            </p>
-            <a
-              href="mailto:contact@hypd.ai?subject=Tool%20Submission%20%F0%9F%8E%84%F0%9F%90%A3%F0%9F%8E%85"
-              className="flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
-              data-testid="link-submit-tool"
-            >
-              <Mail className="h-4 w-4" />
-              Submit a Tool
-            </a>
-          </div>
-
-          <div className="space-y-3">
-            <p className="text-sm font-medium">Resources</p>
-            <nav className="flex flex-col gap-2">
-              <a
-                href="https://lumapartners.com/lumascapes/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm text-muted-foreground transition-colors hover:text-foreground"
-                data-testid="link-footer-ai-lumascape"
-              >
-                AI Lumascape
-              </a>
-              <a
-                href="https://uof.digital/introducing-the-u-of-digitals-ai-in-ad-tech-knowledgescape/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm text-muted-foreground transition-colors hover:text-foreground"
-                data-testid="link-footer-ai-knowledgescape"
-              >
-                AI Knowledgescape
-              </a>
-              <a
-                href="https://phiture.com/mobilegrowthstack/what-is-the-mobile-growth-stack/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm text-muted-foreground transition-colors hover:text-foreground"
-                data-testid="link-footer-mobile-growth-stack"
-              >
-                Mobile Growth Stack
-              </a>
-              <a
-                href="https://www.linkedin.com/posts/hugo-gersanois-36633619_ai-marketing-tools-landscape-2023-winter-activity-7135700718711181314-PFMw"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm text-muted-foreground transition-colors hover:text-foreground"
-                data-testid="link-footer-ai-marketing-tools"
-              >
-                AI Marketing Tools
-              </a>
-            </nav>
-          </div>
-
-          <div className="space-y-3">
-            <p className="text-sm font-medium">Marketing News</p>
-            <nav className="flex flex-col gap-2">
-              <a
-                href="https://maddb.ai/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm text-muted-foreground transition-colors hover:text-foreground"
-                data-testid="link-footer-mad"
-              >
-                M.A.D
-              </a>
-              <a
-                href="https://tipsheet.ai"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm text-muted-foreground transition-colors hover:text-foreground"
-                data-testid="link-footer-tipsheet"
-              >
-                tipsheet
-              </a>
-              <a
-                href="https://theturingmarketer.substack.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm text-muted-foreground transition-colors hover:text-foreground"
-                data-testid="link-footer-turing-marketer"
-              >
-                Turing Marketer
-              </a>
-              <a
-                href="https://mobiledevmemo.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm text-muted-foreground transition-colors hover:text-foreground"
-                data-testid="link-footer-mobile-dev-memo"
-              >
-                Mobile Dev Memo
-              </a>
-            </nav>
-          </div>
-
-          <div className="space-y-3">
-            <p className="text-sm font-medium">Browse</p>
-            <nav className="flex flex-col gap-2">
-              <Link
-                href="/landscape"
-                className="text-sm text-muted-foreground transition-colors hover:text-foreground"
-                data-testid="link-footer-landscape"
-              >
-                Landscape
-              </Link>
-              <Link
-                href="/about"
-                className="text-sm text-muted-foreground transition-colors hover:text-foreground"
-                data-testid="link-footer-about"
-              >
-                About
-              </Link>
-              {categories.map((category) => (
-                <Link
-                  key={category.id}
-                  href={`/category/${category.id}`}
-                  className="text-sm text-muted-foreground transition-colors hover:text-foreground"
-                  data-testid={`link-footer-category-${category.id}`}
-                >
-                  {category.name}
-                </Link>
-              ))}
-            </nav>
-          </div>
-        </div>
-
-        <div className="mt-8 border-t pt-6">
-          <p className="mb-4 text-sm font-medium">Browse by subcategory</p>
-          <div className="grid grid-cols-2 gap-x-6 gap-y-6 sm:grid-cols-3 md:grid-cols-4">
-            {categories
-              .filter((category) => category.subcategories.length > 0)
-              .map((category) => (
-                <div key={category.id} className="space-y-2">
-                  <Link
-                    href={`/category/${category.id}`}
-                    className="text-sm font-medium text-foreground/90 transition-colors hover:text-foreground"
-                    data-testid={`link-footer-subcat-group-${category.id}`}
-                  >
-                    {category.name}
-                  </Link>
-                  <nav className="flex flex-col gap-1">
-                    {category.subcategories.map((sub) => (
-                      <Link
-                        key={sub.id}
-                        href={`/category/${category.id}/${sub.id}`}
-                        className="text-xs text-muted-foreground transition-colors hover:text-foreground"
-                        data-testid={`link-footer-subcategory-${sub.id}`}
-                      >
-                        {sub.name}
-                      </Link>
-                    ))}
-                  </nav>
-                </div>
-              ))}
-          </div>
-        </div>
-
-        <div className="mt-8 border-t pt-6">
-          <p className="text-center text-xs text-muted-foreground">
-            Built for marketers navigating the GenAI stack · Built by{" "}
-            <a
-              href="https://www.hypd.ai/"
-              target="_blank"
-              rel="noopener"
-              className="underline-offset-4 hover:text-foreground hover:underline"
-              data-testid="link-footer-hypd"
-            >
-              HYPD
+    <footer style={{ background: "var(--surface)" }}>
+      <div className="ix-wrap">
+      <div className="ix-footer">
+        <div>
+          <img src="/brand/lockup-horizontal-reversed.svg" alt="The AI Marketing Index" className="logo-night h-6 w-auto" width={429} height={48} loading="lazy" />
+          <img src="/brand/lockup-horizontal.svg" alt="The AI Marketing Index" className="logo-paper h-6 w-auto" width={429} height={48} loading="lazy" />
+          <p className="body-small mt-4 max-w-xs" style={{ color: "var(--graphite)" }}>
+            The independent reference for choosing AI in marketing.
+          </p>
+          <p className="ix-publisher">
+            Published by{" "}
+            <a href="https://www.hypd.ai/" target="_blank" rel="noopener" data-testid="link-footer-hypd" style={{ color: "var(--ink)", textDecoration: "none" }}>
+              <strong>HYPD</strong>
             </a>
           </p>
+        </div>
+
+        <div>
+          <h5>Browse</h5>
+          <ul>
+            {categories.map((c) => (
+              <li key={c.id}>
+                <Link href={`/category/${c.id}`} data-testid={`link-footer-category-${c.id}`}>{c.name}</Link>
+              </li>
+            ))}
+            <li><Link href="/landscape" data-testid="link-footer-landscape">Landscape</Link></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5>Read</h5>
+          <ul>
+            {reading.map((r) => (
+              <li key={r.href}>
+                <a href={r.href} target="_blank" rel="noopener noreferrer">{r.label} ↗</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <h5>The Index</h5>
+          <ul>
+            <li><Link href="/about" data-testid="link-footer-about">About</Link></li>
+            <li>
+              <a href="mailto:contact@hypd.ai?subject=Tool%20submission" data-testid="link-submit-tool">Submit a tool</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      </div>
+      <div className="ix-wrap pb-10">
+        <div className="grid grid-cols-2 gap-6 pt-6 sm:grid-cols-4" style={{ borderTop: "1px solid var(--rule)" }}>
+          {categories
+            .filter((c) => c.subcategories.length > 0)
+            .map((c) => (
+              <div key={c.id}>
+                <Link href={`/category/${c.id}`} className="field-label uppercase" style={{ color: `var(--stage-${c.id})`, textDecoration: "none" }} data-testid={`link-footer-subcat-group-${c.id}`}>
+                  {c.name}
+                </Link>
+                <ul className="mt-2 grid gap-1.5">
+                  {c.subcategories.map((s) => (
+                    <li key={s.id}>
+                      <Link href={`/category/${c.id}/${s.id}`} className="caption" style={{ color: "var(--graphite)", textDecoration: "none" }} data-testid={`link-footer-subcategory-${s.id}`}>
+                        {sentenceCase(s.name)}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
         </div>
       </div>
     </footer>

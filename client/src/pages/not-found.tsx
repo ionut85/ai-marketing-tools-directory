@@ -1,23 +1,22 @@
-import { Card, CardContent } from "@/components/ui/card";
-import { AlertCircle } from "lucide-react";
+import { Link } from "wouter";
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
 import { SEO } from "@/components/SEO";
 
 export default function NotFound() {
   return (
-    <div className="min-h-screen w-full flex items-center justify-center bg-gray-50">
-      <SEO title="Page Not Found" noindex />
-      <Card className="w-full max-w-md mx-4">
-        <CardContent className="pt-6">
-          <div className="flex mb-4 gap-2">
-            <AlertCircle className="h-8 w-8 text-red-500" />
-            <h1 className="text-2xl font-bold text-gray-900">404 Page Not Found</h1>
-          </div>
-
-          <p className="mt-4 text-sm text-gray-600">
-            Did you forget to add the page to the router?
+    <div className="flex min-h-screen flex-col">
+      <SEO title="Page not found" noindex />
+      <Header />
+      <main className="flex-1">
+        <div className="ix-wrap py-20" style={{ maxWidth: "var(--layout-text)" }}>
+          <h1 className="headline-1">This page isn't in the Index</h1>
+          <p className="body mt-4" style={{ color: "var(--graphite)" }}>
+            The link may be old, or the tool may have moved. <Link href="/">Browse all tools</Link>.
           </p>
-        </CardContent>
-      </Card>
+        </div>
+      </main>
+      <Footer />
     </div>
   );
 }

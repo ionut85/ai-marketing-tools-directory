@@ -8,6 +8,7 @@ import { ThemeProvider } from "@/components/ThemeProvider";
 import { initGA } from "@/lib/analytics";
 import { initPostHog } from "@/lib/posthog";
 import { useAnalytics } from "@/hooks/use-analytics";
+import { useRouteScroll } from "@/hooks/use-route-scroll";
 import Home from "@/pages/Home";
 import ToolDetailPage from "@/pages/ToolDetailPage";
 import CategoryPage from "@/pages/CategoryPage";
@@ -18,6 +19,7 @@ import NotFound from "@/pages/not-found";
 
 function Router() {
   useAnalytics();
+  useRouteScroll();
   
   return (
     <Switch>

@@ -91,9 +91,9 @@ export interface RenderedPage {
 }
 
 // Mirrors client/src/components/SEO.tsx so the server and client agree.
-const BASE_TITLE = "GenAI Marketing Landscape";
+const BASE_TITLE = "The AI Marketing Index";
 const BASE_DESCRIPTION =
-  "Explore the GenAI Marketing Landscape - your comprehensive directory of AI-powered marketing tools for planning, creating, activating, and measuring campaigns.";
+  "The AI Marketing Index is the independent reference for choosing AI in marketing: tools to plan, create, activate and measure campaigns.";
 
 const DATA_DIR = path.join(process.cwd(), "client", "src", "data");
 
@@ -303,7 +303,7 @@ function renderTool(slug: string, c: Catalogue, baseUrl: string): RenderedPage {
           ? ` › <a href="/category/${escapeHtml(category.id)}/${escapeHtml(subcategory.id)}">${escapeHtml(subcategory.name)}</a>`
           : ""
       }</li>`,
-    useCaseNames.length && `<li>Use cases: ${escapeHtml(useCaseNames.join(", "))}</li>`,
+    useCaseNames.length && `<li>Capabilities: ${escapeHtml(useCaseNames.join(", "))}</li>`,
     `<li>Pricing: ${escapeHtml(PRICING_LABELS[tool.pricing] ?? tool.pricing)}${tool.priceFrom ? ` (${escapeHtml(tool.priceFrom)})` : ""}</li>`,
     tool.founded && `<li>Founded: ${tool.founded}</li>`,
     `<li>Website: <a href="${escapeHtml(tool.website)}" rel="noopener">${escapeHtml(tool.website)}</a></li>`,
@@ -388,7 +388,7 @@ function renderSubcategory(
   // Same fallbacks as SubcategoryPage.tsx.
   const title = meta?.title ?? `${subcategory.name} Tools`;
   const description =
-    meta?.description ?? `Browse ${subcategory.name} tools in the ${category.name} category on HYPD.`;
+    meta?.description ?? `Browse ${subcategory.name} tools in the ${category.name} category in the AI Marketing Index.`;
   const tools = c.tools.filter((t) => toolInSubcategory(t, category.id, subcategory.id));
   const body = c.subcategoryBodies[subcategory.id];
   const siblings = category.subcategories.filter((s) => s.id !== subcategory.id);
@@ -432,10 +432,10 @@ function categoryOverview(c: Catalogue): string {
 
 function renderHome(c: Catalogue, baseUrl: string): RenderedPage {
   const description =
-    "Explore the GenAI Marketing Landscape - discover AI-powered tools to plan, create, activate, and measure your marketing campaigns.";
+    "The AI Marketing Index: the independent reference for choosing AI in marketing. Browse tools to plan, create, activate and measure campaigns.";
   return {
     status: 200,
-    title: `Discover Practical GenAI Marketing Tools | ${BASE_TITLE}`,
+    title: `AI tools for marketing, by stage | ${BASE_TITLE}`,
     description,
     canonicalPath: "/",
     ogType: "website",
@@ -452,9 +452,7 @@ function renderHome(c: Catalogue, baseUrl: string): RenderedPage {
         "query-input": "required name=search_term_string",
       },
     },
-    bodyHtml: `${siteNav(c.categories)}<main><h1>${escapeHtml(
-      BASE_TITLE,
-    )}</h1><p>Discover AI-powered tools to plan, create, activate, and measure your marketing. ${
+    bodyHtml: `${siteNav(c.categories)}<main><h1>AI tools for marketing, sorted by the job they do.</h1><p>The independent reference for choosing AI in marketing: what each tool does, how it is priced and where it fits. ${
       c.tools.length
     } tools across ${c.categories.length} categories.</p>${categoryOverview(c)}</main>`,
   };
@@ -463,13 +461,13 @@ function renderHome(c: Catalogue, baseUrl: string): RenderedPage {
 function renderLandscape(c: Catalogue): RenderedPage {
   return {
     status: 200,
-    title: `GenAI Marketing Overview | ${BASE_TITLE}`,
+    title: `The AI marketing landscape, by stage | ${BASE_TITLE}`,
     description:
-      "Explore the complete AI x Marketing ecosystem organized by category. Visual overview of creative, analytics, media, and data tools.",
+      "Every tool in the AI Marketing Index on one map, grouped by stage and job: plan, create, activate and measure.",
     canonicalPath: "/landscape",
     ogType: "website",
     noindex: false,
-    bodyHtml: `${siteNav(c.categories)}<main><h1>GenAI x Marketing Landscape</h1><p>Explore the ecosystem of GenAI-powered marketing tools by category.</p>${categoryOverview(
+    bodyHtml: `${siteNav(c.categories)}<main><h1>The AI marketing landscape</h1><p>Every tool in the Index on one page, grouped by stage and by the job it does.</p>${categoryOverview(
       c,
     )}</main>`,
   };
@@ -479,20 +477,20 @@ function renderAbout(c: Catalogue): RenderedPage {
   // Mirrors client/src/pages/About.tsx.
   return {
     status: 200,
-    title: `About | ${BASE_TITLE}`,
+    title: `About the Index | ${BASE_TITLE}`,
     description:
-      "Learn about the GenAI Marketing Landscape - a curated directory of GenAI-powered tools for marketing.",
+      "About the AI Marketing Index: a curated reference of AI tools for marketing, published by HYPD.",
     canonicalPath: "/about",
     ogType: "website",
     noindex: false,
-    bodyHtml: `${siteNav(c.categories)}<main><h1>About GenAI Marketing Landscape</h1>
-<p>The GenAI Marketing Landscape is a curated directory of GenAI-powered tools for marketing. The goal is to help marketers, agencies, and businesses discover the right tools to plan, create, activate, and measure marketing—faster and with less manual work.</p>
+    bodyHtml: `${siteNav(c.categories)}<main><h1>About The AI Marketing Index</h1>
+<p>The AI Marketing Index is a curated reference of AI tools for marketing. It helps marketers, agencies and businesses find the right tool to plan, create, activate and measure their marketing, with less manual work.</p>
 <p>HYPD built and maintains this index. See <a href="https://www.hypd.ai/">HYPD</a> for what we make.</p>
-<p>We started by reviewing tools across startups, indies, scale-ups, and publicly listed companies, and organizing them into a practical taxonomy. The current version is an MVP and will keep evolving.</p>
-<h2>What you'll find</h2><ul><li><strong>Directory view:</strong> searchable tool cards with categories and use-cases</li><li><strong>Landscape view:</strong> a category map to understand where tools cluster and how the ecosystem is shifting</li><li><strong>Coverage:</strong> primarily the application layer (marketing workflows and tooling), not infrastructure/LLM stack</li></ul>
-<h2>What we cover</h2><ul><li><strong>Plan:</strong> market research, audience intelligence, competitive analysis, AI assistants</li><li><strong>Create:</strong> ad creative, copywriting &amp; SEO, landing pages, social &amp; influencers</li><li><strong>Activate:</strong> campaign management, email &amp; outreach, AI ad platforms, shopping assistants</li><li><strong>Measure:</strong> attribution, analytics, GenAI Visibility (GEO)</li></ul>
-<h2>What's next</h2><ul><li>make the dataset available via MCP and/or a ChatGPT app</li><li>add popularity/votes and simple comparisons</li><li>make tool discovery/additions more automated (agentic browsing + structured outputs)</li></ul>
-<h2>Submit a tool</h2><p>Know a tool that should be included? Email <a href="mailto:contact@hypd.ai">contact@hypd.ai</a></p></main>`,
+<p>We started by reviewing tools from startups, indie makers, scale-ups and public companies, and sorting them into a practical taxonomy. The Index is young and will keep changing.</p>
+<h2>What you'll find</h2><ul><li><strong>Directory:</strong> searchable ledger rows with stage, job and price for every tool</li><li><strong>Landscape:</strong> a map of where tools cluster and how the field is shifting</li><li><strong>Coverage:</strong> the application layer (marketing workflows and tooling), not the infrastructure or model stack</li></ul>
+<h2>What we cover</h2><ul><li><strong>Plan:</strong> market research, audience intelligence, competitive analysis, AI assistants</li><li><strong>Create:</strong> ad creative, copywriting and SEO, landing pages, social and influencers</li><li><strong>Activate:</strong> campaign management, email and outreach, AI ad platforms, shopping assistants</li><li><strong>Measure:</strong> attribution, analytics, AI visibility (GEO)</li></ul>
+<h2>What's next</h2><ul><li><strong>Data:</strong> the dataset available over MCP and as a ChatGPT app</li><li><strong>Comparison:</strong> side-by-side comparisons of two to four tools</li><li><strong>Additions:</strong> faster, more automated discovery of new tools</li></ul>
+<h2>Submit a tool</h2><p>Know a tool the Index should include? Email <a href="mailto:contact@hypd.ai">contact@hypd.ai</a>.</p></main>`,
   };
 }
 
@@ -507,7 +505,7 @@ function siteFooter(categories: Category[]): string {
           .join("")}</ul></li>`,
     )
     .join("");
-  return `<footer><nav aria-label="Footer"><ul>${groups}</ul><p><a href="/landscape">Landscape</a> · <a href="/about">About</a> · Built by <a href="https://www.hypd.ai/">HYPD</a></p></nav></footer>`;
+  return `<footer><nav aria-label="Footer"><ul>${groups}</ul><p><a href="/landscape">Landscape</a> · <a href="/about">About</a> · Published by <a href="https://www.hypd.ai/">HYPD</a></p></nav></footer>`;
 }
 
 /** Resolve a request path to its server-rendered page. */

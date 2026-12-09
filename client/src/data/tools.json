@@ -63,6 +63,7 @@
     ],
     "pricing": "enterprise",
     "companyType": "private",
+    "agency": true,
     "founded": 2019,
     "social": {
       "linkedin": "https://www.linkedin.com/company/nogood/",
@@ -99,7 +100,7 @@
     "name": "Memorable Ad Maker (Creative Intelligence Platform) (Acquired)",
     "tagline": "AI platform for creative effectiveness",
     "description": "AI-powered creative effectiveness platform (now part of Reddit) that uses deep-learning models to predict ad performance, optimize creative elements, and pretest every creative alternative in seconds for branding and performance across digital platforms.",
-    "logo": "https://cdn.brandfetch.io/idJtRkG0bc/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
+    "logo": null,
     "screenshot": null,
     "website": "https://www.memorable.io/",
     "category": "create",
@@ -370,6 +371,7 @@
     ],
     "pricing": "enterprise",
     "companyType": "private",
+    "agency": true,
     "founded": 2019,
     "social": {
       "linkedin": "https://www.linkedin.com/company/omniperform/",
@@ -557,6 +559,7 @@
     ],
     "pricing": "enterprise",
     "companyType": "private",
+    "agency": true,
     "founded": 2020,
     "social": {
       "linkedin": "https://www.linkedin.com/company/boringads/",

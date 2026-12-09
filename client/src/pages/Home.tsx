@@ -1,229 +1,112 @@
-import { useState, useMemo, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { useLocation } from "wouter";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SearchBar } from "@/components/SearchBar";
-import { FilterSidebar } from "@/components/FilterSidebar";
-import { MobileFilters } from "@/components/MobileFilters";
+import { FilterBar } from "@/components/FilterBar";
+import { JobIndex } from "@/components/JobIndex";
 import { ToolGrid } from "@/components/ToolGrid";
-import { ResultsCounter } from "@/components/ResultsCounter";
+import { Pager } from "@/components/Pager";
 import { SEO, generateDirectoryJsonLd } from "@/components/SEO";
-import { Button } from "@/components/ui/button";
-import { useDebounce } from "@/hooks/use-debounce";
-import type { Tool, Category, UseCase, FilterState } from "@/lib/types";
+import { useToolList } from "@/hooks/use-tool-list";
+import { getList, getParam } from "@/lib/urlState";
+import { editorialOrder } from "@/lib/ledger";
+import type { Tool, Category, UseCase } from "@/lib/types";
 
 import toolsData from "@/data/tools.json";
 import categoriesData from "@/data/categories.json";
 import useCasesData from "@/data/useCases.json";
 
-const TOOLS_PER_PAGE = 15;
+const tools = toolsData as Tool[];
+const categories = categoriesData as Category[];
+const useCases = useCasesData as UseCase[];
+
+const jobName = new Map(
+  categories.flatMap((c) => c.subcategories.map((s) => [`${c.id}/${s.id}`, s.name.toLowerCase()] as const)),
+);
+
+/** Name hits first, then the job or use case, then the tagline, then the long description. */
+function searchScore(tool: Tool, q: string) {
+  const name = tool.name.toLowerCase();
+  if (name.startsWith(q)) return 5;
+  if (name.includes(q)) return 4;
+  if ((jobName.get(`${tool.category}/${tool.subcategory}`) ?? "").includes(q) || tool.category.includes(q)) return 3.5;
+  if (tool.useCases.some((u) => u.includes(q))) return 3;
+  if (tool.tagline.toLowerCase().includes(q)) return 2;
+  if (tool.description.toLowerCase().includes(q)) return 1;
+  return 0;
+}
+
+const ordered = editorialOrder(tools);
 
 export default function Home() {
   const [, setLocation] = useLocation();
-  const [currentPage, setCurrentPage] = useState(1);
-  const [filters, setFilters] = useState<FilterState>({
-    categories: [],
-    useCases: [],
-    pricing: [],
-    companyType: [],
-    search: "",
-  });
-
-  const tools = toolsData as Tool[];
-  const categories = categoriesData as Category[];
-  const useCases = useCasesData as UseCase[];
-
-  const debouncedSearch = useDebounce(filters.search, 300);
+  const searchInput = useRef<HTMLInputElement>(null);
+  const [focusOnLoad] = useState(() => getParam("focus") === "search");
+  const list = useToolList(ordered, "home", searchScore);
+  const { filters, setFilters } = list;
 
   useEffect(() => {
-    setCurrentPage(1);
-  }, [filters.categories, filters.useCases, filters.pricing, filters.companyType, debouncedSearch]);
-
-  const filteredTools = useMemo(() => {
-    return tools.filter((tool) => {
-      if (filters.categories.length > 0 && !filters.categories.includes(tool.category)) {
-        return false;
-      }
-
-      if (filters.useCases.length > 0 && !filters.useCases.some((uc) => tool.useCases.includes(uc))) {
-        return false;
-      }
-
-      if (filters.pricing.length > 0 && !filters.pricing.includes(tool.pricing)) {
-        return false;
-      }
-
-      if (filters.companyType.length > 0 && !filters.companyType.includes(tool.companyType)) {
-        return false;
-      }
-
-      if (debouncedSearch) {
-        const searchLower = debouncedSearch.toLowerCase();
-        const matchesName = tool.name.toLowerCase().includes(searchLower);
-        const matchesTagline = tool.tagline.toLowerCase().includes(searchLower);
-        const matchesDescription = tool.description.toLowerCase().includes(searchLower);
-        const matchesCategory = tool.category.toLowerCase().includes(searchLower);
-        const matchesUseCases = tool.useCases.some((uc) =>
-          uc.toLowerCase().includes(searchLower)
-        );
-
-        if (!matchesName && !matchesTagline && !matchesDescription && !matchesCategory && !matchesUseCases) {
-          return false;
-        }
-      }
-
-      return true;
-    });
-  }, [tools, filters.categories, filters.useCases, filters.pricing, filters.companyType, debouncedSearch]);
-
-  const paginatedTools = useMemo(() => {
-    const startIndex = (currentPage - 1) * TOOLS_PER_PAGE;
-    return filteredTools.slice(startIndex, startIndex + TOOLS_PER_PAGE);
-  }, [filteredTools, currentPage]);
-
-  const totalPages = Math.ceil(filteredTools.length / TOOLS_PER_PAGE);
-
-  const toolCounts = useMemo(() => {
-    const categoryCounts: Record<string, number> = {};
-    const useCaseCounts: Record<string, number> = {};
-    const pricingCounts: Record<string, number> = {};
-    const companyTypeCounts: Record<string, number> = {};
-
-    tools.forEach((tool) => {
-      categoryCounts[tool.category] = (categoryCounts[tool.category] || 0) + 1;
-      tool.useCases.forEach((uc) => {
-        useCaseCounts[uc] = (useCaseCounts[uc] || 0) + 1;
-      });
-      pricingCounts[tool.pricing] = (pricingCounts[tool.pricing] || 0) + 1;
-      companyTypeCounts[tool.companyType] = (companyTypeCounts[tool.companyType] || 0) + 1;
-    });
-
-    return {
-      categories: categoryCounts,
-      useCases: useCaseCounts,
-      pricing: pricingCounts,
-      companyType: companyTypeCounts,
-    };
-  }, [tools]);
-
-  const activeFilterCount =
-    filters.categories.length + filters.useCases.length + filters.pricing.length + filters.companyType.length;
-
-  const handleToolClick = (tool: Tool) => {
-    setLocation(`/tools/${tool.slug}`);
-  };
+    if (focusOnLoad) searchInput.current?.focus();
+    // Old links filtered home by stage; a stage is now its own page, so send them there with the other filters.
+    const stage = getList("stage");
+    if (stage.length === 1) {
+      const rest = new URLSearchParams(window.location.search);
+      rest.delete("stage");
+      const q = rest.toString();
+      setLocation(`/category/${stage[0]}${q ? `?${q}` : ""}`, { replace: true });
+    }
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
     <div className="flex min-h-screen flex-col">
       <SEO
-        title="Discover Practical GenAI Marketing Tools"
-        description="Explore the GenAI Marketing Landscape - discover AI-powered tools to plan, create, activate, and measure your marketing campaigns."
+        title="AI tools for marketing, by stage"
+        description="The AI Marketing Index: the independent reference for choosing AI in marketing. Browse tools to plan, create, activate and measure campaigns."
         keywords={["AI marketing tools", "marketing automation", "AI advertising", "marketing analytics", "creative AI"]}
         canonicalUrl="/"
         jsonLd={generateDirectoryJsonLd()}
       />
       <Header />
 
-      <section className="border-b bg-background py-12 md:py-16">
-        <div className="mx-auto max-w-7xl px-4 md:px-6">
-          <div className="mx-auto max-w-3xl text-center">
-            <h1 className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl" data-testid="text-hero-title">
-              GenAI Marketing Landscape
+      <section className="ix-glow" style={{ borderBottom: "1px solid var(--rule)" }}>
+        <div className="ix-wrap grid gap-10 py-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,500px)] lg:items-start">
+          <div>
+            <h1 className="display" style={{ fontSize: "clamp(36px, 5vw, 56px)" }} data-testid="text-hero-title">
+              AI tools for marketing, sorted by the job they do.
             </h1>
-            <p className="mt-4 text-muted-foreground md:text-lg" data-testid="text-hero-subtitle">
-              Discover AI-powered tools to plan, create, activate, and measure your marketing
+            <p className="body mt-4 max-w-xl" style={{ color: "var(--graphite)", fontSize: 17 }} data-testid="text-hero-subtitle">
+              The independent reference for choosing AI in marketing: <span className="ix-tnum">{tools.length}</span> tools,
+              each filed under the stage and the job it does, and how it's priced.
             </p>
-            <div className="mt-8 flex justify-center">
-              <SearchBar
-                value={filters.search}
-                onChange={(search) => setFilters((f) => ({ ...f, search }))}
-              />
+            <div className="mt-6">
+              <SearchBar ref={searchInput} value={filters.search} onChange={(search) => setFilters((f) => ({ ...f, search }))} />
             </div>
           </div>
+          {/* Searching hides the index so the results move up; the empty column keeps the search box where it is. */}
+          <div className="hidden lg:block">{!list.q && <JobIndex categories={categories} tools={tools} />}</div>
         </div>
       </section>
 
       <main className="flex-1">
-        <div className="mx-auto max-w-7xl px-4 py-8 md:px-6">
-          <div className="flex items-center justify-between gap-4 mb-6">
-            <MobileFilters
-              categories={categories}
-              useCases={useCases}
-              filters={filters}
-              onFilterChange={setFilters}
-              toolCounts={toolCounts}
-              activeFilterCount={activeFilterCount}
-            />
-            <ResultsCounter showing={paginatedTools.length} total={filteredTools.length} />
+        <div className="ix-wrap py-6 md:py-8" id="results">
+          <h2 className="sr-only">All tools</h2>
+          <FilterBar
+            useCases={useCases}
+            filters={filters}
+            onFilterChange={setFilters}
+            toolCounts={list.counts}
+            showing={list.filtered.length}
+            total={tools.length}
+          />
+          <div className="mt-5">
+            <ToolGrid tools={list.paginated} categories={categories} onToolClick={(tool) => setLocation(`/tools/${tool.slug}`)} onClear={list.clearAll} />
+            <Pager page={list.page} totalPages={list.totalPages} onPage={list.setPage} />
           </div>
-
-          <div className="flex gap-8">
-            <div className="hidden w-64 flex-shrink-0 lg:block">
-              <FilterSidebar
-                categories={categories}
-                useCases={useCases}
-                filters={filters}
-                onFilterChange={setFilters}
-                toolCounts={toolCounts}
-              />
-            </div>
-
-            <div className="flex-1 min-w-0">
-              <ToolGrid
-                tools={paginatedTools}
-                categories={categories}
-                onToolClick={handleToolClick}
-              />
-
-              {totalPages > 1 && (
-                <div className="mt-8 flex items-center justify-center gap-2" data-testid="pagination-controls">
-                  <Button
-                    variant="outline"
-                    size="sm"
-                    onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
-                    disabled={currentPage === 1}
-                    data-testid="button-prev-page"
-                  >
-                    Previous
-                  </Button>
-                  <div className="flex items-center gap-1">
-                    {Array.from({ length: Math.min(totalPages, 7) }, (_, i) => {
-                      let page: number;
-                      if (totalPages <= 7) {
-                        page = i + 1;
-                      } else if (currentPage <= 4) {
-                        page = i + 1;
-                      } else if (currentPage >= totalPages - 3) {
-                        page = totalPages - 6 + i;
-                      } else {
-                        page = currentPage - 3 + i;
-                      }
-                      return (
-                        <Button
-                          key={page}
-                          variant={page === currentPage ? "default" : "ghost"}
-                          size="sm"
-                          onClick={() => setCurrentPage(page)}
-                          data-testid={`button-page-${page}`}
-                        >
-                          {page}
-                        </Button>
-                      );
-                    })}
-                  </div>
-                  <Button
-                    variant="outline"
-                    size="sm"
-                    onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
-                    disabled={currentPage === totalPages}
-                    data-testid="button-next-page"
-                  >
-                    Next
-                  </Button>
-                </div>
-              )}
-            </div>
-          </div>
+        </div>
+        <div className="ix-wrap pb-12 lg:hidden">
+          <h2 className="headline-3 mb-4">Browse by job</h2>
+          <JobIndex categories={categories} tools={tools} />
         </div>
       </main>
 

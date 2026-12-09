@@ -1,20 +1,24 @@
-import { useState, useMemo, useEffect } from "react";
-import { useLocation, useParams, Link } from "wouter";
-import { ArrowLeft } from "lucide-react";
+import { useMemo } from "react";
+import { useLocation, useParams, useSearch, Link } from "wouter";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ToolGrid } from "@/components/ToolGrid";
-import { ResultsCounter } from "@/components/ResultsCounter";
+import { Pager } from "@/components/Pager";
+import { Crumbs } from "@/components/StageTabs";
+import { FilterBar } from "@/components/FilterBar";
+import { NotFoundBody } from "@/components/NotFoundBody";
+import { useToolList } from "@/hooks/use-tool-list";
+import { editorialOrder, sentenceCase } from "@/lib/ledger";
 import { Markdown } from "@/components/Markdown";
 import { SEO, generateCategoryJsonLd } from "@/components/SEO";
-import { Button } from "@/components/ui/button";
-import { toolInSubcategory } from "@/lib/toolFilters";
+import { carryFilters, toolInSubcategory } from "@/lib/toolFilters";
 import { getSubcategoryContent } from "@/lib/content";
-import type { Tool, Category } from "@/lib/types";
+import type { Tool, Category, UseCase } from "@/lib/types";
 
 import toolsData from "@/data/tools.json";
 import categoriesData from "@/data/categories.json";
 import subcategoryDescriptions from "@/data/subcategoryDescriptions.json";
+import useCasesData from "@/data/useCases.json";
 
 interface SubcategoryDescription {
   title: string;
@@ -22,12 +26,10 @@ interface SubcategoryDescription {
   keywords: string[];
 }
 
-const TOOLS_PER_PAGE = 15;
 
 export default function SubcategoryPage() {
   const params = useParams<{ slug: string; subcategory: string }>();
   const [, setLocation] = useLocation();
-  const [currentPage, setCurrentPage] = useState(1);
 
   const tools = toolsData as Tool[];
   const categories = categoriesData as Category[];
@@ -42,23 +44,14 @@ export default function SubcategoryPage() {
   );
   const meta = descriptions[params.subcategory || ""];
 
-  useEffect(() => {
-    setCurrentPage(1);
-  }, [params.slug, params.subcategory]);
 
   const subcategoryTools = useMemo(() => {
     if (!category || !subcategory) return [];
-    return tools.filter((tool) =>
-      toolInSubcategory(tool, category.id, subcategory.id),
-    );
+    return editorialOrder(tools.filter((tool) => toolInSubcategory(tool, category.id, subcategory.id)));
   }, [tools, category, subcategory]);
 
-  const paginatedTools = useMemo(() => {
-    const startIndex = (currentPage - 1) * TOOLS_PER_PAGE;
-    return subcategoryTools.slice(startIndex, startIndex + TOOLS_PER_PAGE);
-  }, [subcategoryTools, currentPage]);
-
-  const totalPages = Math.ceil(subcategoryTools.length / TOOLS_PER_PAGE);
+  const list = useToolList(subcategoryTools, `${params.slug}/${params.subcategory}`);
+  const carry = carryFilters(useSearch());
 
   const handleToolClick = (tool: Tool) => {
     setLocation(`/tools/${tool.slug}`);
@@ -67,21 +60,9 @@ export default function SubcategoryPage() {
   if (!category || !subcategory) {
     return (
       <div className="flex min-h-screen flex-col">
-        <SEO title="Subcategory Not Found" noindex />
+        <SEO title="Job not found" noindex />
         <Header />
-        <main className="flex flex-1 items-center justify-center">
-          <div className="text-center">
-            <h1 className="text-2xl font-bold">Subcategory Not Found</h1>
-            <p className="mt-2 text-muted-foreground">
-              The subcategory you're looking for doesn't exist.
-            </p>
-            <Link href="/">
-              <Button variant="outline" className="mt-4">
-                Back to Home
-              </Button>
-            </Link>
-          </div>
-        </main>
+        <NotFoundBody title="This job isn't in the Index" text="It may have been renamed or folded into another job." />
         <Footer />
       </div>
     );
@@ -90,7 +71,7 @@ export default function SubcategoryPage() {
   const title = meta?.title ?? `${subcategory.name} Tools`;
   const description =
     meta?.description ??
-    `Browse ${subcategory.name} tools in the ${category.name} category on HYPD.`;
+    `Browse ${subcategory.name} tools in the ${category.name} category of the AI Marketing Index.`;
 
   const body = getSubcategoryContent(subcategory.id);
 
@@ -114,37 +95,20 @@ export default function SubcategoryPage() {
       />
       <Header />
 
-      <section className="border-b bg-background py-12 md:py-16">
-        <div className="mx-auto max-w-7xl px-4 md:px-6">
-          <Link href={`/category/${category.id}`}>
-            <Button
-              variant="ghost"
-              size="sm"
-              className="mb-6"
-              data-testid="button-back-category"
-            >
-              <ArrowLeft className="mr-2 h-4 w-4" />
-              Back to {category.name}
-            </Button>
-          </Link>
-
-          <div className="max-w-3xl">
-            <p
-              className="text-sm font-medium text-muted-foreground"
-              data-testid="text-parent-category"
-            >
-              {category.name}
-            </p>
-            <h1
-              className="mt-1 text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl"
-              data-testid="text-subcategory-title"
-            >
+      <section style={{ borderBottom: "1px solid var(--rule)" }}>
+        <div className="ix-wrap py-12 md:py-16">
+          <div>
+            <Crumbs
+              items={[
+                { label: "Index", href: `/${carry}` },
+                { label: category.name, href: `/category/${category.id}${carry}`, stage: category.id },
+                { label: sentenceCase(subcategory.name) },
+              ]}
+            />
+            <h1 className="headline-1 mt-3" style={{ fontSize: "clamp(32px, 5vw, 44px)" }} data-testid="text-subcategory-title">
               {title}
             </h1>
-            <p
-              className="mt-4 text-lg text-muted-foreground"
-              data-testid="text-subcategory-description"
-            >
+            <p className="body ix-measure mt-4" style={{ color: "var(--graphite)", fontSize: 17 }} data-testid="text-subcategory-description">
               {description}
             </p>
           </div>
@@ -152,78 +116,37 @@ export default function SubcategoryPage() {
       </section>
 
       <main className="flex-1">
-        <div className="mx-auto max-w-7xl px-4 py-8 md:px-6">
-          <div className="mb-6">
-            <ResultsCounter
-              showing={paginatedTools.length}
-              total={subcategoryTools.length}
-            />
-          </div>
-
-          <ToolGrid
-            tools={paginatedTools}
-            categories={categories}
-            onToolClick={handleToolClick}
+        <div className="ix-wrap py-8" id="results">
+          <FilterBar
+            useCases={useCasesData as UseCase[]}
+            filters={list.filters}
+            onFilterChange={list.setFilters}
+            toolCounts={list.counts}
+            showing={list.filtered.length}
+            total={subcategoryTools.length}
           />
-
-          {totalPages > 1 && (
-            <div
-              className="mt-8 flex items-center justify-center gap-2"
-              data-testid="pagination-controls"
-            >
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
-                disabled={currentPage === 1}
-                data-testid="button-prev-page"
-              >
-                Previous
-              </Button>
-              <div className="flex items-center gap-1">
-                {Array.from({ length: totalPages }, (_, i) => i + 1).map(
-                  (page) => (
-                    <Button
-                      key={page}
-                      variant={page === currentPage ? "default" : "ghost"}
-                      size="sm"
-                      onClick={() => setCurrentPage(page)}
-                      data-testid={`button-page-${page}`}
-                    >
-                      {page}
-                    </Button>
-                  ),
-                )}
-              </div>
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
-                disabled={currentPage === totalPages}
-                data-testid="button-next-page"
-              >
-                Next
-              </Button>
-            </div>
-          )}
+          <div className="mt-5">
+            <ToolGrid tools={list.paginated} categories={categories} onToolClick={handleToolClick} onClear={list.clearAll} scope="job" />
+            <Pager page={list.page} totalPages={list.totalPages} onPage={list.setPage} />
+          </div>
 
           {category.subcategories.length > 1 && (
             <nav
               aria-label={`More ${category.name} tools`}
-              className="mt-12 border-t pt-8"
+              className="mt-12 pt-6" style={{ borderTop: "1px solid var(--rule-strong)" }}
               data-testid="nav-sibling-subcategories"
             >
-              <h2 className="text-lg font-semibold">More {category.name} tools</h2>
-              <div className="mt-4 flex flex-wrap gap-2">
+              <h2 className="headline-3">More {category.name} tools</h2>
+              <div className="ix-chips mt-4">
                 {category.subcategories
                   .filter((s) => s.id !== subcategory.id)
                   .map((s) => (
                     <Link
                       key={s.id}
-                      href={`/category/${category.id}/${s.id}`}
-                      className="rounded-full border px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
+                      href={`/category/${category.id}/${s.id}${carry}`}
+                      className="ix-chip"
                     >
-                      {s.name}
+                      {sentenceCase(s.name)}
                     </Link>
                   ))}
               </div>
@@ -232,7 +155,7 @@ export default function SubcategoryPage() {
 
           {body && (
             <section
-              className="mt-12 border-t pt-10"
+              className="ix-measure mt-14 pt-10" style={{ borderTop: "2px solid var(--ink)" }}
               data-testid="section-subcategory-content"
             >
               <Markdown content={body} />

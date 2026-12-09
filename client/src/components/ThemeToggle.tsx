@@ -1,20 +1,21 @@
-import { Moon, Sun, TreePalm } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Moon, Sun } from "lucide-react";
 import { useTheme } from "./ThemeProvider";
 
 export function ThemeToggle() {
   const { theme, toggleTheme } = useTheme();
+  const label = theme === "dark" ? "Switch to the Paper (light) theme" : "Switch to the Night (dark) theme";
 
   return (
-    <Button
-      variant="ghost"
-      size="icon"
+    <button
+      type="button"
       onClick={toggleTheme}
+      className="ix-btn ix-btn--secondary ix-btn--sm"
+      style={{ width: 32, padding: 0, justifyContent: "center" }}
+      aria-label={label}
+      title={label}
       data-testid="button-theme-toggle"
     >
-      {theme === "light" && <Sun className="h-5 w-5" />}
-      {theme === "dark" && <Moon className="h-5 w-5" />}
-      {theme === "summer" && <TreePalm className="h-5 w-5" />}
-    </Button>
+      {theme === "dark" ? <Sun size={16} strokeWidth={1.5} /> : <Moon size={16} strokeWidth={1.5} />}
+    </button>
   );
 }

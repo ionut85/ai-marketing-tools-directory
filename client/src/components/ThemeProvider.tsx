@@ -1,6 +1,7 @@
 import { createContext, useContext, useEffect, useState } from "react";
 
-type Theme = "light" | "dark" | "summer";
+/** Paper (light) is the Index's default; Night (dark) is the reader's choice. */
+type Theme = "light" | "dark";
 
 interface ThemeContextType {
   theme: Theme;
@@ -8,43 +9,33 @@ interface ThemeContextType {
   toggleTheme: () => void;
 }
 
+const STORAGE_KEY = "ix-theme";
+
 const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
-  const [theme, setTheme] = useState<Theme>(() => {
-    if (typeof window !== "undefined") {
-      const stored = localStorage.getItem("theme");
-      if (stored === "light" || stored === "dark" || stored === "summer") {
-        return stored;
-      }
-      // Graceful fallback: legacy seasonal themes (hidden from switcher) → light
-      if (stored === "christmas" || stored === "easter") return "light";
-      return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-    }
-    return "light";
-  });
+  // Saved under a new key, and only when the reader toggles: the old "theme" key was written on every
+  // visit, so it can't tell a real choice from the old Night default.
+  const [theme, setTheme] = useState<Theme>(() =>
+    typeof window !== "undefined" && localStorage.getItem(STORAGE_KEY) === "dark" ? "dark" : "light",
+  );
 
   useEffect(() => {
     const root = document.documentElement;
-    root.classList.remove("dark", "christmas", "easter", "summer");
-    if (theme === "dark") {
-      root.classList.add("dark");
-    } else if (theme === "summer") {
-      root.classList.add("summer");
-    }
-    localStorage.setItem("theme", theme);
+    root.classList.remove("christmas", "easter", "summer");
+    root.classList.toggle("dark", theme === "dark");
+    root.dataset.theme = theme;
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", theme === "dark" ? "#0b0a08" : "#f4efe6");
   }, [theme]);
 
-  const toggleTheme = () => {
-    setTheme((current) => {
-      if (current === "light") return "dark";
-      if (current === "dark") return "summer";
-      return "light";
-    });
+  const choose = (next: Theme) => {
+    localStorage.setItem(STORAGE_KEY, next);
+    setTheme(next);
   };
+  const toggleTheme = () => choose(theme === "dark" ? "light" : "dark");
 
   return (
-    <ThemeContext.Provider value={{ theme, setTheme, toggleTheme }}>
+    <ThemeContext.Provider value={{ theme, setTheme: choose, toggleTheme }}>
       {children}
     </ThemeContext.Provider>
   );
