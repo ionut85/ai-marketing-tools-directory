@@ -6,6 +6,7 @@ import { Crumbs } from "./StageTabs";
 import { getToolContent } from "@/lib/content";
 import { displayName, indexNumber, isAcquired, isAgency, pricingLabel, useCaseLabel, sentenceCase, COMPANY_LABELS } from "@/lib/ledger";
 import type { Tool, Category } from "@/lib/types";
+import { ArrowUpRight } from "lucide-react";
 
 interface ToolDetailProps {
   tool: Tool;
@@ -63,7 +64,7 @@ export function ToolDetail({ tool, categories, relatedTools, onRelatedToolClick 
         <span className="flex flex-wrap gap-x-3 gap-y-1">
           {links.map((l) => (
             <a key={l.label} href={l.href} target="_blank" rel={l.label === "Website" ? "noopener" : "noopener noreferrer"}>
-              {l.label} ↗
+              {l.label} <ArrowUpRight size={14} strokeWidth={1.5} aria-hidden="true" className="inline-block align-[-2px]" />
             </a>
           ))}
           {authorName && (links.some((l) => l.label.includes("author")) ? <span className="ix-muted">by {authorName}</span> : null)}
@@ -96,7 +97,7 @@ export function ToolDetail({ tool, categories, relatedTools, onRelatedToolClick 
           </div>
         </div>
         <a href={tool.website} target="_blank" rel="noopener" className="ix-btn ix-btn--secondary" data-testid="button-visit-website">
-          Visit website ↗
+          Visit website <ArrowUpRight size={14} strokeWidth={1.5} aria-hidden="true" className="inline-block align-[-2px]" />
         </a>
       </div>
 
