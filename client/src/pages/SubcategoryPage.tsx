@@ -1,10 +1,10 @@
 import { useState, useMemo, useEffect } from "react";
 import { useLocation, useParams, Link } from "wouter";
-import { ArrowLeft } from "lucide-react";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ToolGrid } from "@/components/ToolGrid";
-import { ResultsCounter } from "@/components/ResultsCounter";
+import { Pager } from "@/components/Pager";
+import { StageKicker } from "@/components/StageTabs";
 import { Markdown } from "@/components/Markdown";
 import { SEO, generateCategoryJsonLd } from "@/components/SEO";
 import { Button } from "@/components/ui/button";
@@ -90,7 +90,7 @@ export default function SubcategoryPage() {
   const title = meta?.title ?? `${subcategory.name} Tools`;
   const description =
     meta?.description ??
-    `Browse ${subcategory.name} tools in the ${category.name} category on HYPD.`;
+    `Browse ${subcategory.name} tools in the ${category.name} category of the AI Marketing Index.`;
 
   const body = getSubcategoryContent(subcategory.id);
 
@@ -114,37 +114,16 @@ export default function SubcategoryPage() {
       />
       <Header />
 
-      <section className="border-b bg-background py-12 md:py-16">
-        <div className="mx-auto max-w-7xl px-4 md:px-6">
-          <Link href={`/category/${category.id}`}>
-            <Button
-              variant="ghost"
-              size="sm"
-              className="mb-6"
-              data-testid="button-back-category"
-            >
-              <ArrowLeft className="mr-2 h-4 w-4" />
-              Back to {category.name}
-            </Button>
-          </Link>
-
-          <div className="max-w-3xl">
-            <p
-              className="text-sm font-medium text-muted-foreground"
-              data-testid="text-parent-category"
-            >
-              {category.name}
-            </p>
-            <h1
-              className="mt-1 text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl"
-              data-testid="text-subcategory-title"
-            >
+      <section style={{ borderBottom: "1px solid var(--rule)" }}>
+        <div className="ix-wrap py-12 md:py-16">
+          <div style={{ maxWidth: "var(--layout-text)" }}>
+            <Link href={`/category/${category.id}`} className="no-underline" data-testid="button-back-category">
+              <StageKicker category={category} subcategory={subcategory.name} />
+            </Link>
+            <h1 className="headline-1 mt-3" style={{ fontSize: "clamp(32px, 5vw, 44px)" }} data-testid="text-subcategory-title">
               {title}
             </h1>
-            <p
-              className="mt-4 text-lg text-muted-foreground"
-              data-testid="text-subcategory-description"
-            >
+            <p className="body mt-4" style={{ color: "var(--graphite)", fontSize: 17 }} data-testid="text-subcategory-description">
               {description}
             </p>
           </div>
@@ -152,13 +131,8 @@ export default function SubcategoryPage() {
       </section>
 
       <main className="flex-1">
-        <div className="mx-auto max-w-7xl px-4 py-8 md:px-6">
-          <div className="mb-6">
-            <ResultsCounter
-              showing={paginatedTools.length}
-              total={subcategoryTools.length}
-            />
-          </div>
+        <div className="ix-wrap py-8">
+          <p className="field-label ix-tnum mb-3 uppercase" style={{ color: "var(--graphite)" }} data-testid="text-results-count">{subcategoryTools.length} tools</p>
 
           <ToolGrid
             tools={paginatedTools}
@@ -166,62 +140,23 @@ export default function SubcategoryPage() {
             onToolClick={handleToolClick}
           />
 
-          {totalPages > 1 && (
-            <div
-              className="mt-8 flex items-center justify-center gap-2"
-              data-testid="pagination-controls"
-            >
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
-                disabled={currentPage === 1}
-                data-testid="button-prev-page"
-              >
-                Previous
-              </Button>
-              <div className="flex items-center gap-1">
-                {Array.from({ length: totalPages }, (_, i) => i + 1).map(
-                  (page) => (
-                    <Button
-                      key={page}
-                      variant={page === currentPage ? "default" : "ghost"}
-                      size="sm"
-                      onClick={() => setCurrentPage(page)}
-                      data-testid={`button-page-${page}`}
-                    >
-                      {page}
-                    </Button>
-                  ),
-                )}
-              </div>
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
-                disabled={currentPage === totalPages}
-                data-testid="button-next-page"
-              >
-                Next
-              </Button>
-            </div>
-          )}
+          <Pager page={currentPage} totalPages={totalPages} onPage={setCurrentPage} />
 
           {category.subcategories.length > 1 && (
             <nav
               aria-label={`More ${category.name} tools`}
-              className="mt-12 border-t pt-8"
+              className="mt-12 pt-6" style={{ borderTop: "1px solid var(--rule-strong)" }}
               data-testid="nav-sibling-subcategories"
             >
-              <h2 className="text-lg font-semibold">More {category.name} tools</h2>
-              <div className="mt-4 flex flex-wrap gap-2">
+              <h2 className="headline-3">More {category.name} tools</h2>
+              <div className="ix-chips mt-4">
                 {category.subcategories
                   .filter((s) => s.id !== subcategory.id)
                   .map((s) => (
                     <Link
                       key={s.id}
                       href={`/category/${category.id}/${s.id}`}
-                      className="rounded-full border px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
+                      className="ix-chip"
                     >
                       {s.name}
                     </Link>
@@ -232,7 +167,7 @@ export default function SubcategoryPage() {
 
           {body && (
             <section
-              className="mt-12 border-t pt-10"
+              className="mt-14 pt-10" style={{ borderTop: "2px solid var(--ink)", maxWidth: "var(--layout-text)" }}
               data-testid="section-subcategory-content"
             >
               <Markdown content={body} />

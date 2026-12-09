@@ -14,36 +14,31 @@ export default function Landscape() {
   const tools = toolsData as Tool[];
   const categories = categoriesData as Category[];
 
-  const handleToolClick = (tool: Tool) => {
-    setLocation(`/tools/${tool.slug}`);
-  };
-
   return (
     <div className="flex min-h-screen flex-col">
       <SEO
-        title="GenAI Marketing Overview"
-        description="Explore the complete AI x Marketing ecosystem organized by category. Visual overview of creative, analytics, media, and data tools."
+        title="The AI marketing landscape, by stage"
+        description="Every tool in the AI Marketing Index on one map, grouped by stage and job: plan, create, activate and measure."
         keywords={["AI marketing landscape", "marketing technology map", "martech ecosystem", "AI advertising landscape"]}
         canonicalUrl="/landscape"
       />
       <Header />
 
       <main className="flex-1">
-        <div className="mx-auto max-w-7xl px-4 py-12 md:px-6">
-          <div className="mb-8 text-center">
-            <h1 className="text-3xl font-bold tracking-tight sm:text-4xl" data-testid="text-landscape-title">
-              GenAI x Marketing Landscape
+        <div className="ix-wrap py-12">
+          <div className="mb-10" style={{ maxWidth: "var(--layout-text)" }}>
+            <p className="kicker uppercase" style={{ color: "var(--graphite)" }}>
+              The map · <span className="ix-tnum">{tools.length}</span> tools
+            </p>
+            <h1 className="headline-1 mt-3" style={{ fontSize: "clamp(32px, 5vw, 44px)" }} data-testid="text-landscape-title">
+              The AI marketing landscape
             </h1>
-            <p className="mt-2 text-muted-foreground">
-              Explore the ecosystem of GenAI-powered marketing tools by category
+            <p className="body mt-3" style={{ color: "var(--graphite)" }}>
+              Every tool in the Index on one page, grouped by stage and by the job it does. Select a logo to open its profile.
             </p>
           </div>
 
-          <LandscapeGrid
-            tools={tools}
-            categories={categories}
-            onToolClick={handleToolClick}
-          />
+          <LandscapeGrid tools={tools} categories={categories} onToolClick={(tool) => setLocation(`/tools/${tool.slug}`)} />
         </div>
       </main>
 

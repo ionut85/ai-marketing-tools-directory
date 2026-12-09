@@ -12,8 +12,8 @@ interface SEOProps {
   noindex?: boolean;
 }
 
-const BASE_TITLE = "GenAI Marketing Landscape";
-const BASE_DESCRIPTION = "Explore the GenAI Marketing Landscape - your comprehensive directory of AI-powered marketing tools for planning, creating, activating, and measuring campaigns.";
+const BASE_TITLE = "The AI Marketing Index";
+const BASE_DESCRIPTION = "The AI Marketing Index is the independent reference for choosing AI in marketing: tools to plan, create, activate and measure campaigns.";
 const BASE_URL = typeof window !== "undefined" ? window.location.origin : "";
 
 export function SEO({

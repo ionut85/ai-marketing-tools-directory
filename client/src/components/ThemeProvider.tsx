@@ -1,6 +1,7 @@
 import { createContext, useContext, useEffect, useState } from "react";
 
-type Theme = "light" | "dark" | "summer";
+/** Night (dark) is the Index's default; Paper (light) is the reader's choice. */
+type Theme = "light" | "dark";
 
 interface ThemeContextType {
   theme: Theme;
@@ -12,36 +13,20 @@ const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
   const [theme, setTheme] = useState<Theme>(() => {
-    if (typeof window !== "undefined") {
-      const stored = localStorage.getItem("theme");
-      if (stored === "light" || stored === "dark" || stored === "summer") {
-        return stored;
-      }
-      // Graceful fallback: legacy seasonal themes (hidden from switcher) → light
-      if (stored === "christmas" || stored === "easter") return "light";
-      return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-    }
-    return "light";
+    // Only an explicit Paper choice leaves Night; old seasonal values fall back to Night.
+    if (typeof window !== "undefined" && localStorage.getItem("theme") === "light") return "light";
+    return "dark";
   });
 
   useEffect(() => {
     const root = document.documentElement;
-    root.classList.remove("dark", "christmas", "easter", "summer");
-    if (theme === "dark") {
-      root.classList.add("dark");
-    } else if (theme === "summer") {
-      root.classList.add("summer");
-    }
+    root.classList.remove("christmas", "easter", "summer");
+    root.classList.toggle("dark", theme === "dark");
+    root.dataset.theme = theme;
     localStorage.setItem("theme", theme);
   }, [theme]);
 
-  const toggleTheme = () => {
-    setTheme((current) => {
-      if (current === "light") return "dark";
-      if (current === "dark") return "summer";
-      return "light";
-    });
-  };
+  const toggleTheme = () => setTheme((current) => (current === "dark" ? "light" : "dark"));
 
   return (
     <ThemeContext.Provider value={{ theme, setTheme, toggleTheme }}>

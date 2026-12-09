@@ -114,7 +114,7 @@ export async function registerRoutes(
   app.get("/robots.txt", (req, res) => {
     const baseUrl = getBaseUrl(req);
 
-    const robots = `# GenAI Marketing Landscape
+    const robots = `# The AI Marketing Index
 # ${baseUrl}
 
 User-agent: *
@@ -138,9 +138,9 @@ Sitemap: ${baseUrl}/sitemap.xml
     const categories = loadJsonData<Category[]>("categories.json");
     const categoryDescriptions = loadJsonData<Record<string, CategoryDescription>>("categoryDescriptions.json");
     
-    let llms = `# GenAI Marketing Landscape
+    let llms = `# The AI Marketing Index
 
-> A comprehensive directory of GenAI marketing tools helping marketers discover solutions across Plan, Create, Activate, and Measure categories.
+> The independent reference for choosing AI in marketing: tools filed under Plan, Create, Activate and Measure, published by HYPD.
 
 This directory helps marketing professionals find and evaluate AI tools across four main categories. Each tool listing includes pricing information, use cases, and direct links to the tool's website.
 

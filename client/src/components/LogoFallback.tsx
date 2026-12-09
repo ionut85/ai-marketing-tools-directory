@@ -6,46 +6,32 @@ interface LogoFallbackProps {
   className?: string;
 }
 
-const colorPalette = [
-  "bg-zinc-800",
-  "bg-zinc-700",
-  "bg-zinc-600",
-  "bg-zinc-500",
-  "bg-neutral-800",
-  "bg-neutral-700",
-  "bg-stone-700",
-  "bg-stone-600",
-];
-
-function getColorFromName(name: string): string {
-  let hash = 0;
-  for (let i = 0; i < name.length; i++) {
-    hash = name.charCodeAt(i) + ((hash << 5) - hash);
-  }
-  return colorPalette[Math.abs(hash) % colorPalette.length];
-}
-
 const sizeClasses = {
-  sm: "h-6 w-6 text-[10px]",
-  md: "h-8 w-8 text-xs",
-  lg: "h-12 w-12 text-base",
+  sm: "h-6 w-6 text-[11px]",
+  md: "h-10 w-10 text-[15px]",
+  lg: "h-16 w-16 text-2xl",
 };
 
+/** The vendor's initial in Newsreader, used only when no logo is on file. */
 export function LogoFallback({ name, size = "md", className }: LogoFallbackProps) {
-  const bgColor = getColorFromName(name);
-  const initial = name.charAt(0).toUpperCase();
-
   return (
     <div
-      className={cn(
-        "flex items-center justify-center rounded-md font-semibold text-white",
-        bgColor,
-        sizeClasses[size],
-        className
-      )}
+      className={cn("ix-row__logo", sizeClasses[size], className)}
+      aria-hidden="true"
       data-testid={`logo-fallback-${name.toLowerCase().replace(/\s/g, "-")}`}
     >
-      {initial}
+      {name.charAt(0).toUpperCase()}
     </div>
+  );
+}
+
+/** Vendor logo at row size on a sunken tile with a hairline; falls back to the initial. */
+export function ToolLogo({ tool, size = "md" }: { tool: { name: string; logo: string | null }; size?: "md" | "lg" }) {
+  const px = size === "lg" ? 64 : 40;
+  if (!tool.logo) return <LogoFallback name={tool.name} size={size} />;
+  return (
+    <span className="ix-row__logo overflow-hidden" style={{ width: px, height: px }}>
+      <img src={tool.logo} alt="" width={px - 8} height={px - 8} className="object-contain" loading="lazy" />
+    </span>
   );
 }
