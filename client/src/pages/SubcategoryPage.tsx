@@ -1,10 +1,12 @@
-import { useState, useMemo, useEffect } from "react";
+import { useMemo } from "react";
 import { useLocation, useParams, Link } from "wouter";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ToolGrid } from "@/components/ToolGrid";
 import { Pager } from "@/components/Pager";
-import { StageKicker } from "@/components/StageTabs";
+import { Crumbs } from "@/components/StageTabs";
+import { useUrlPage } from "@/lib/urlState";
+import { sentenceCase } from "@/lib/ledger";
 import { Markdown } from "@/components/Markdown";
 import { SEO, generateCategoryJsonLd } from "@/components/SEO";
 import { Button } from "@/components/ui/button";
@@ -27,7 +29,6 @@ const TOOLS_PER_PAGE = 15;
 export default function SubcategoryPage() {
   const params = useParams<{ slug: string; subcategory: string }>();
   const [, setLocation] = useLocation();
-  const [currentPage, setCurrentPage] = useState(1);
 
   const tools = toolsData as Tool[];
   const categories = categoriesData as Category[];
@@ -42,9 +43,7 @@ export default function SubcategoryPage() {
   );
   const meta = descriptions[params.subcategory || ""];
 
-  useEffect(() => {
-    setCurrentPage(1);
-  }, [params.slug, params.subcategory]);
+  const [currentPage, setCurrentPage] = useUrlPage(`${params.slug}/${params.subcategory}`);
 
   const subcategoryTools = useMemo(() => {
     if (!category || !subcategory) return [];
@@ -116,14 +115,18 @@ export default function SubcategoryPage() {
 
       <section style={{ borderBottom: "1px solid var(--rule)" }}>
         <div className="ix-wrap py-12 md:py-16">
-          <div style={{ maxWidth: "var(--layout-text)" }}>
-            <Link href={`/category/${category.id}`} className="no-underline" data-testid="button-back-category">
-              <StageKicker category={category} subcategory={subcategory.name} />
-            </Link>
+          <div>
+            <Crumbs
+              items={[
+                { label: "Index", href: "/" },
+                { label: category.name, href: `/category/${category.id}`, stage: category.id },
+                { label: sentenceCase(subcategory.name) },
+              ]}
+            />
             <h1 className="headline-1 mt-3" style={{ fontSize: "clamp(32px, 5vw, 44px)" }} data-testid="text-subcategory-title">
               {title}
             </h1>
-            <p className="body mt-4" style={{ color: "var(--graphite)", fontSize: 17 }} data-testid="text-subcategory-description">
+            <p className="body ix-measure mt-4" style={{ color: "var(--graphite)", fontSize: 17 }} data-testid="text-subcategory-description">
               {description}
             </p>
           </div>
@@ -131,7 +134,7 @@ export default function SubcategoryPage() {
       </section>
 
       <main className="flex-1">
-        <div className="ix-wrap py-8">
+        <div className="ix-wrap py-8" id="results">
           <p className="field-label ix-tnum mb-3 uppercase" style={{ color: "var(--graphite)" }} data-testid="text-results-count">{subcategoryTools.length} tools</p>
 
           <ToolGrid
@@ -158,7 +161,7 @@ export default function SubcategoryPage() {
                       href={`/category/${category.id}/${s.id}`}
                       className="ix-chip"
                     >
-                      {s.name}
+                      {sentenceCase(s.name)}
                     </Link>
                   ))}
               </div>
@@ -167,7 +170,7 @@ export default function SubcategoryPage() {
 
           {body && (
             <section
-              className="mt-14 pt-10" style={{ borderTop: "2px solid var(--ink)", maxWidth: "var(--layout-text)" }}
+              className="ix-measure mt-14 pt-10" style={{ borderTop: "2px solid var(--ink)" }}
               data-testid="section-subcategory-content"
             >
               <Markdown content={body} />

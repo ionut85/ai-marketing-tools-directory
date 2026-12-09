@@ -37,9 +37,10 @@ export function LandscapeGrid({ tools, categories, onToolClick }: LandscapeGridP
             <Link
               href={`/category/${category.id}`}
               className="mb-3 flex items-center gap-2 px-3 py-2 text-sm font-semibold no-underline"
-              style={{ background: `var(--stage-${category.id}-tint)`, color: "var(--ink)", boxShadow: `inset 4px 0 0 var(--stage-${category.id})`, borderRadius: 2 }}
+              style={{ background: `var(--stage-${category.id}-tint)`, color: "var(--ink)", borderRadius: "var(--radius-sm)" }}
               data-testid={`landscape-category-${category.id}`}
             >
+              <span className="ix-swatch" style={{ background: `var(--stage-${category.id})` }} aria-hidden="true" />
               {category.name}
             </Link>
 
@@ -119,7 +120,7 @@ export function LandscapeGrid({ tools, categories, onToolClick }: LandscapeGridP
             <Link
               href="/category/general"
               className="mb-3 flex items-center px-3 py-2 text-sm font-semibold no-underline"
-              style={{ background: "var(--surface-sunken)", color: "var(--ink)", boxShadow: "inset 4px 0 0 var(--rule-strong)", borderRadius: 2 }}
+              style={{ background: "var(--surface-sunken)", color: "var(--ink)", borderRadius: "var(--radius-sm)" }}
             >
               {generalCategory.name}
             </Link>

@@ -27,14 +27,12 @@ export default function Landscape() {
       <main className="flex-1">
         <div className="ix-wrap py-12">
           <div className="mb-10" style={{ maxWidth: "var(--layout-text)" }}>
-            <p className="kicker uppercase" style={{ color: "var(--graphite)" }}>
-              The map · <span className="ix-tnum">{tools.length}</span> tools
-            </p>
-            <h1 className="headline-1 mt-3" style={{ fontSize: "clamp(32px, 5vw, 44px)" }} data-testid="text-landscape-title">
+            <h1 className="headline-1" style={{ fontSize: "clamp(32px, 5vw, 44px)" }} data-testid="text-landscape-title">
               The AI marketing landscape
             </h1>
             <p className="body mt-3" style={{ color: "var(--graphite)" }}>
-              Every tool in the Index on one page, grouped by stage and by the job it does. Select a logo to open its profile.
+              All <span className="ix-tnum">{tools.length}</span> tools in the Index on one page, grouped by stage and by the job
+              they do. Select a logo to open its profile.
             </p>
           </div>
 

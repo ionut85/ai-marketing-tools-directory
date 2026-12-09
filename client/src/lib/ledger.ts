@@ -40,3 +40,13 @@ export const useCaseLabel = (id: string) => {
   const s = id.replace(/-/g, " ");
   return s.charAt(0).toUpperCase() + s.slice(1);
 };
+
+/** "Email & Outreach" -> "Email & outreach"; keeps acronyms and mixed-case words (SEO, AI, GenAI). */
+export const sentenceCase = (s: string) =>
+  s
+    .split(" ")
+    .map((w, i) => (i === 0 || /[A-Z].*[A-Z]/.test(w) ? w : w.toLowerCase()))
+    .join(" ");
+
+/** 12 entries share a sparkle emoji as a stand-in logo; show the initial instead. */
+export const isPlaceholderLogo = (url: string | null) => !url || /emoji-sparkles/.test(url);

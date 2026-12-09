@@ -24,13 +24,13 @@ export default function ToolDetailPage() {
   if (!tool) {
     return (
       <div className="flex min-h-screen flex-col">
-        <SEO title="Tool Not Found" noindex />
+        <SEO title="Tool not found" noindex />
         <Header />
-        <main className="flex flex-1 items-center justify-center">
-          <div className="text-center">
-            <h1 className="text-2xl font-bold">Tool Not Found</h1>
-            <p className="mt-2 text-muted-foreground">
-              The tool you're looking for doesn't exist.
+        <main className="flex-1">
+          <div className="ix-wrap ix-measure py-20">
+            <h1 className="headline-1">This tool isn't in the Index</h1>
+            <p className="body mt-4" style={{ color: "var(--graphite)" }}>
+              It may have been renamed or removed. <a href="/">Browse all tools</a>.
             </p>
           </div>
         </main>
@@ -59,7 +59,7 @@ export default function ToolDetailPage() {
           pricing: tool.pricing,
         })}
       />
-      <Header />
+      <Header stage={tool.category} />
       <main className="flex-1">
         <ToolDetail
           tool={tool}

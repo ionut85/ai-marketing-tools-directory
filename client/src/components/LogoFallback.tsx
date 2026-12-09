@@ -1,3 +1,5 @@
+import { useState } from "react";
+import { isPlaceholderLogo } from "@/lib/ledger";
 import { cn } from "@/lib/utils";
 
 interface LogoFallbackProps {
@@ -25,13 +27,14 @@ export function LogoFallback({ name, size = "md", className }: LogoFallbackProps
   );
 }
 
-/** Vendor logo at row size on a sunken tile with a hairline; falls back to the initial. */
+/** Vendor logo at row size on a sunken tile with a hairline; the initial when there's no real logo or it fails to load. */
 export function ToolLogo({ tool, size = "md" }: { tool: { name: string; logo: string | null }; size?: "md" | "lg" }) {
+  const [failed, setFailed] = useState(false);
   const px = size === "lg" ? 64 : 40;
-  if (!tool.logo) return <LogoFallback name={tool.name} size={size} />;
+  if (failed || isPlaceholderLogo(tool.logo)) return <LogoFallback name={tool.name} size={size} />;
   return (
     <span className="ix-row__logo overflow-hidden" style={{ width: px, height: px }}>
-      <img src={tool.logo} alt="" width={px - 8} height={px - 8} className="object-contain" loading="lazy" />
+      <img src={tool.logo!} alt="" width={px - 8} height={px - 8} className="object-contain" loading="lazy" onError={() => setFailed(true)} />
     </span>
   );
 }

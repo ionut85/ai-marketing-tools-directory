@@ -2,9 +2,9 @@ import { Link } from "wouter";
 import { ToolLogo } from "./LogoFallback";
 import { Markdown } from "./Markdown";
 import { ToolGrid } from "./ToolGrid";
-import { StageKicker } from "./StageTabs";
+import { Crumbs } from "./StageTabs";
 import { getToolContent } from "@/lib/content";
-import { indexNumber, pricingLabel, useCaseLabel, COMPANY_LABELS } from "@/lib/ledger";
+import { indexNumber, pricingLabel, useCaseLabel, sentenceCase, COMPANY_LABELS } from "@/lib/ledger";
 import type { Tool, Category } from "@/lib/types";
 
 interface ToolDetailProps {
@@ -48,7 +48,7 @@ export function ToolDetail({ tool, categories, relatedTools, onRelatedToolClick 
       label: "Job",
       value: subcategory ? (
         <Link href={`/category/${tool.category}/${subcategory.id}`} data-testid="link-tool-subcategory">
-          {subcategory.name}
+          {sentenceCase(subcategory.name)}
         </Link>
       ) : (
         "General"
@@ -77,10 +77,13 @@ export function ToolDetail({ tool, categories, relatedTools, onRelatedToolClick 
         <div className="flex min-w-0 items-start gap-4">
           <ToolLogo tool={tool} size="lg" />
           <div className="min-w-0">
-            <div className="flex flex-wrap items-center gap-3">
-              <span className="index-number" style={{ color: "var(--graphite)" }}>{indexNumber(tool)}</span>
-              <StageKicker category={category} subcategory={subcategory?.name} />
-            </div>
+            <Crumbs
+              items={[
+                { label: "Index", href: "/" },
+                ...(category ? [{ label: category.name, href: `/category/${category.id}`, stage: category.id }] : []),
+                ...(category && subcategory ? [{ label: sentenceCase(subcategory.name), href: `/category/${category.id}/${subcategory.id}` }] : []),
+              ]}
+            />
             <h1 className="headline-1 mt-2" style={{ fontSize: "clamp(30px, 4.5vw, 44px)" }} data-testid="text-tool-detail-name">
               {tool.headline ?? tool.name}
             </h1>
@@ -95,7 +98,7 @@ export function ToolDetail({ tool, categories, relatedTools, onRelatedToolClick 
       </div>
 
       <div className="mt-8 grid gap-10 lg:grid-cols-[minmax(0,1fr)_340px]">
-        <div className="min-w-0" style={{ maxWidth: "var(--layout-text)" }}>
+        <div className="ix-measure min-w-0">
           {review ? (
             <Markdown content={review} />
           ) : (

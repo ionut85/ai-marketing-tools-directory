@@ -44,8 +44,7 @@ export default function About() {
       <main className="flex-1">
         <div className="ix-wrap py-12">
           <div style={{ maxWidth: "var(--layout-text)" }}>
-            <p className="kicker uppercase" style={{ color: "var(--graphite)" }}>About</p>
-            <h1 className="headline-1 mt-3" style={{ fontSize: "clamp(32px, 5vw, 44px)" }} data-testid="text-about-title">
+            <h1 className="headline-1" style={{ fontSize: "clamp(32px, 5vw, 44px)" }} data-testid="text-about-title">
               About The AI Marketing Index
             </h1>
 

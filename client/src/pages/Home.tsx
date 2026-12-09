@@ -3,11 +3,13 @@ import { useLocation } from "wouter";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SearchBar } from "@/components/SearchBar";
-import { FilterBar } from "@/components/FilterBar";
+import { FilterBar, type Facet } from "@/components/FilterBar";
+import { JobIndex } from "@/components/JobIndex";
 import { ToolGrid } from "@/components/ToolGrid";
 import { Pager } from "@/components/Pager";
 import { SEO, generateDirectoryJsonLd } from "@/components/SEO";
 import { useDebounce } from "@/hooks/use-debounce";
+import { getList, getParam, setParams, useUrlPage } from "@/lib/urlState";
 import type { Tool, Category, UseCase, FilterState } from "@/lib/types";
 
 import toolsData from "@/data/tools.json";
@@ -15,76 +17,94 @@ import categoriesData from "@/data/categories.json";
 import useCasesData from "@/data/useCases.json";
 
 const TOOLS_PER_PAGE = 15;
+const tools = toolsData as Tool[];
+const categories = categoriesData as Category[];
+const useCases = useCasesData as UseCase[];
+
+const jobName = new Map(
+  categories.flatMap((c) => c.subcategories.map((s) => [`${c.id}/${s.id}`, s.name.toLowerCase()] as const)),
+);
+
+/** Name hits first, then the job or use case, then the tagline, then the long description. */
+function searchScore(tool: Tool, q: string) {
+  const name = tool.name.toLowerCase();
+  if (name.startsWith(q)) return 5;
+  if (name.includes(q)) return 4;
+  if ((jobName.get(`${tool.category}/${tool.subcategory}`) ?? "").includes(q) || tool.category.includes(q)) return 3.5;
+  if (tool.useCases.some((u) => u.includes(q))) return 3;
+  if (tool.tagline.toLowerCase().includes(q)) return 2;
+  if (tool.description.toLowerCase().includes(q)) return 1;
+  return 0;
+}
+
+const facetValue: Record<Facet, (t: Tool) => string[]> = {
+  categories: (t) => [t.category],
+  useCases: (t) => t.useCases,
+  pricing: (t) => [t.pricing],
+  companyType: (t) => [t.companyType],
+};
+
+/** True when the tool passes every facet except `skip` (used for live chip counts). */
+const passes = (tool: Tool, f: FilterState, skip?: Facet) =>
+  (Object.keys(facetValue) as Facet[]).every(
+    (facet) => facet === skip || f[facet].length === 0 || facetValue[facet](tool).some((v) => f[facet].includes(v)),
+  );
 
 export default function Home() {
   const [, setLocation] = useLocation();
-  const [currentPage, setCurrentPage] = useState(1);
   const searchInput = useRef<HTMLInputElement>(null);
-  // ?search= comes from the header search form and the WebSite SearchAction in the JSON-LD.
   const [filters, setFilters] = useState<FilterState>(() => ({
-    categories: [],
-    useCases: [],
-    pricing: [],
-    companyType: [],
-    search: typeof window !== "undefined" ? new URLSearchParams(window.location.search).get("search") ?? "" : "",
+    categories: getList("stage"),
+    pricing: getList("pricing"),
+    useCases: getList("use"),
+    companyType: getList("company"),
+    search: getParam("search") ?? "",
   }));
+  const debouncedSearch = useDebounce(filters.search.trim().toLowerCase(), 300);
+
+  const filterKey = JSON.stringify([filters.categories, filters.pricing, filters.useCases, filters.companyType, debouncedSearch]);
+  const [currentPage, setCurrentPage] = useUrlPage(filterKey);
 
   useEffect(() => {
-    if (new URLSearchParams(window.location.search).has("focus")) searchInput.current?.focus();
+    if (getParam("focus") === "search") searchInput.current?.focus();
   }, []);
 
-  const tools = toolsData as Tool[];
-  const categories = categoriesData as Category[];
-  const useCases = useCasesData as UseCase[];
-
-  const debouncedSearch = useDebounce(filters.search, 300);
-
   useEffect(() => {
-    setCurrentPage(1);
-  }, [filters.categories, filters.useCases, filters.pricing, filters.companyType, debouncedSearch]);
-
-  const filteredTools = useMemo(() => {
-    return tools.filter((tool) => {
-      if (filters.categories.length > 0 && !filters.categories.includes(tool.category)) return false;
-      if (filters.useCases.length > 0 && !filters.useCases.some((uc) => tool.useCases.includes(uc))) return false;
-      if (filters.pricing.length > 0 && !filters.pricing.includes(tool.pricing)) return false;
-      if (filters.companyType.length > 0 && !filters.companyType.includes(tool.companyType)) return false;
-
-      if (debouncedSearch) {
-        const q = debouncedSearch.toLowerCase();
-        const hit =
-          tool.name.toLowerCase().includes(q) ||
-          tool.tagline.toLowerCase().includes(q) ||
-          tool.description.toLowerCase().includes(q) ||
-          tool.category.toLowerCase().includes(q) ||
-          tool.useCases.some((uc) => uc.toLowerCase().includes(q));
-        if (!hit) return false;
-      }
-      return true;
+    setParams({
+      stage: filters.categories,
+      pricing: filters.pricing,
+      use: filters.useCases,
+      company: filters.companyType,
+      search: debouncedSearch || undefined,
+      focus: undefined,
     });
-  }, [tools, filters.categories, filters.useCases, filters.pricing, filters.companyType, debouncedSearch]);
+  }, [filterKey]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const paginatedTools = useMemo(() => {
-    const startIndex = (currentPage - 1) * TOOLS_PER_PAGE;
-    return filteredTools.slice(startIndex, startIndex + TOOLS_PER_PAGE);
-  }, [filteredTools, currentPage]);
+  const searched = useMemo(() => {
+    if (!debouncedSearch) return tools.map((tool) => ({ tool, score: 0 }));
+    return tools
+      .map((tool) => ({ tool, score: searchScore(tool, debouncedSearch) }))
+      .filter((x) => x.score > 0)
+      .sort((a, b) => b.score - a.score);
+  }, [debouncedSearch]);
 
-  const totalPages = Math.ceil(filteredTools.length / TOOLS_PER_PAGE);
+  const filteredTools = useMemo(() => searched.filter((x) => passes(x.tool, filters)).map((x) => x.tool), [searched, filters]);
 
   const toolCounts = useMemo(() => {
-    const counts = { categories: {}, useCases: {}, pricing: {}, companyType: {} } as Record<
-      "categories" | "useCases" | "pricing" | "companyType",
-      Record<string, number>
-    >;
-    const bump = (m: Record<string, number>, k: string) => (m[k] = (m[k] || 0) + 1);
-    tools.forEach((tool) => {
-      bump(counts.categories, tool.category);
-      tool.useCases.forEach((uc) => bump(counts.useCases, uc));
-      bump(counts.pricing, tool.pricing);
-      bump(counts.companyType, tool.companyType);
-    });
+    const counts = { categories: {}, useCases: {}, pricing: {}, companyType: {} } as Record<Facet, Record<string, number>>;
+    for (const facet of Object.keys(facetValue) as Facet[]) {
+      for (const { tool } of searched) {
+        if (!passes(tool, filters, facet)) continue;
+        for (const v of facetValue[facet](tool)) counts[facet][v] = (counts[facet][v] || 0) + 1;
+      }
+    }
     return counts;
-  }, [tools]);
+  }, [searched, filters]);
+
+  const totalPages = Math.ceil(filteredTools.length / TOOLS_PER_PAGE);
+  const page = Math.min(currentPage, Math.max(1, totalPages));
+  const paginatedTools = filteredTools.slice((page - 1) * TOOLS_PER_PAGE, page * TOOLS_PER_PAGE);
+  const clearAll = () => setFilters({ categories: [], useCases: [], pricing: [], companyType: [], search: "" });
 
   return (
     <div className="flex min-h-screen flex-col">
@@ -98,25 +118,28 @@ export default function Home() {
       <Header />
 
       <section className="ix-glow" style={{ borderBottom: "1px solid var(--rule)" }}>
-        <div className="ix-wrap py-14 md:py-20">
-          <p className="kicker uppercase" style={{ color: "var(--graphite)" }}>
-            The Index · <span className="ix-tnum">{tools.length}</span> tools · Four stages
-          </p>
-          <h1 className="display mt-4 max-w-3xl" style={{ fontSize: "clamp(40px, 7vw, 64px)" }} data-testid="text-hero-title">
-            AI tools for marketing, sorted by the job they do.
-          </h1>
-          <p className="body mt-5 max-w-xl" style={{ color: "var(--graphite)", fontSize: 17 }} data-testid="text-hero-subtitle">
-            The independent reference for choosing AI in marketing: what each tool does, what it costs and where it
-            fits, filed under plan, create, activate or measure.
-          </p>
-          <div className="mt-8">
-            <SearchBar ref={searchInput} value={filters.search} onChange={(search) => setFilters((f) => ({ ...f, search }))} />
+        <div className="ix-wrap grid gap-10 py-10 md:py-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,500px)] lg:items-start">
+          <div>
+            <h1 className="display" style={{ fontSize: "clamp(36px, 5vw, 56px)" }} data-testid="text-hero-title">
+              AI tools for marketing, sorted by the job they do.
+            </h1>
+            <p className="body mt-4 max-w-xl" style={{ color: "var(--graphite)", fontSize: 17 }} data-testid="text-hero-subtitle">
+              The independent reference for choosing AI in marketing: <span className="ix-tnum">{tools.length}</span> tools,
+              each filed under the stage and the job it does, with what it costs.
+            </p>
+            <div className="mt-6">
+              <SearchBar ref={searchInput} value={filters.search} onChange={(search) => setFilters((f) => ({ ...f, search }))} />
+            </div>
+          </div>
+          <div className="hidden lg:block">
+            <JobIndex categories={categories} tools={tools} />
           </div>
         </div>
       </section>
 
       <main className="flex-1">
-        <div className="ix-wrap py-8">
+        <div className="ix-wrap py-6 md:py-8" id="results">
+          <h2 className="sr-only">All tools</h2>
           <FilterBar
             categories={categories}
             useCases={useCases}
@@ -126,10 +149,14 @@ export default function Home() {
             showing={filteredTools.length}
             total={tools.length}
           />
-          <div className="mt-6">
-            <ToolGrid tools={paginatedTools} categories={categories} onToolClick={(tool) => setLocation(`/tools/${tool.slug}`)} />
-            <Pager page={currentPage} totalPages={totalPages} onPage={setCurrentPage} />
+          <div className="mt-5">
+            <ToolGrid tools={paginatedTools} categories={categories} onToolClick={(tool) => setLocation(`/tools/${tool.slug}`)} onClear={clearAll} />
+            <Pager page={page} totalPages={totalPages} onPage={setCurrentPage} />
           </div>
+        </div>
+        <div className="ix-wrap pb-12 lg:hidden">
+          <h2 className="headline-3 mb-4">Browse by job</h2>
+          <JobIndex categories={categories} tools={tools} />
         </div>
       </main>
 

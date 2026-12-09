@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import categoriesData from "@/data/categories.json";
 import type { Category } from "@/lib/types";
+import { sentenceCase } from "@/lib/ledger";
 
 const categories = (categoriesData as Category[]).sort((a, b) => a.order - b.order);
 
@@ -22,7 +23,8 @@ const reading = [
 export function Footer() {
   return (
     <footer style={{ background: "var(--surface)" }}>
-      <div className="ix-footer ix-wrap" style={{ paddingLeft: undefined, paddingRight: undefined }}>
+      <div className="ix-wrap">
+      <div className="ix-footer">
         <div>
           <img src="/brand/lockup-horizontal-reversed.svg" alt="The AI Marketing Index" className="logo-night h-6 w-auto" width={429} height={48} loading="lazy" />
           <img src="/brand/lockup-horizontal.svg" alt="The AI Marketing Index" className="logo-paper h-6 w-auto" width={429} height={48} loading="lazy" />
@@ -71,6 +73,7 @@ export function Footer() {
         </div>
       </div>
 
+      </div>
       <div className="ix-wrap pb-10">
         <div className="grid grid-cols-2 gap-6 pt-6 sm:grid-cols-4" style={{ borderTop: "1px solid var(--rule)" }}>
           {categories
@@ -84,7 +87,7 @@ export function Footer() {
                   {c.subcategories.map((s) => (
                     <li key={s.id}>
                       <Link href={`/category/${c.id}/${s.id}`} className="caption" style={{ color: "var(--graphite)", textDecoration: "none" }} data-testid={`link-footer-subcategory-${s.id}`}>
-                        {s.name}
+                        {sentenceCase(s.name)}
                       </Link>
                     </li>
                   ))}

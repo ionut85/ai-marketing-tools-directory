@@ -17,16 +17,18 @@ function stageFrom(location: string) {
 }
 
 export function Header({ stage }: { stage?: string }) {
-  const [location] = useLocation();
+  const [location, navigate] = useLocation();
   const search = useRef<HTMLInputElement>(null);
+  // The home page has its own live search box; one search per page.
+  const onHome = location === "/";
 
-  // "/" focuses search, as the design system asks.
+  // "/" focuses search, as the design system asks: the home box on home, the header box elsewhere.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement;
       if (e.key !== "/" || t.isContentEditable || /INPUT|TEXTAREA|SELECT/.test(t.tagName)) return;
       e.preventDefault();
-      search.current?.focus();
+      (document.getElementById("home-search") ?? search.current)?.focus();
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -40,7 +42,17 @@ export function Header({ stage }: { stage?: string }) {
           <img src="/brand/lockup-horizontal.svg" alt="The AI Marketing Index" className="logo-paper h-6 w-auto sm:h-7" width={429} height={48} />
         </Link>
 
-        <form action="/" method="get" role="search" className="ix-search hidden md:flex" onSubmit={() => search.current?.blur()}>
+        <form
+          action="/"
+          method="get"
+          role="search"
+          className={`ix-search ${onHome ? "!hidden" : "hidden md:flex"}`}
+          onSubmit={(e) => {
+            e.preventDefault();
+            const q = search.current?.value.trim() ?? "";
+            navigate(q ? `/?search=${encodeURIComponent(q)}` : "/");
+          }}
+        >
           <Search size={16} strokeWidth={1.5} aria-hidden="true" />
           <label htmlFor="header-search" className="sr-only">Search the Index</label>
           <input
@@ -69,17 +81,20 @@ export function Header({ stage }: { stage?: string }) {
               </Link>
             ))}
           </nav>
-          <Link href="/?focus=search" className="ix-btn ix-btn--secondary ix-btn--sm md:hidden" style={{ width: 32, padding: 0, justifyContent: "center" }} aria-label="Search the Index">
-            <Search size={16} strokeWidth={1.5} />
-          </Link>
+          {!onHome && (
+            <Link href="/?focus=search" className="ix-btn ix-btn--secondary ix-btn--sm md:hidden" style={{ width: 40, height: 40, padding: 0, justifyContent: "center" }} aria-label="Search the Index">
+              <Search size={16} strokeWidth={1.5} />
+            </Link>
+          )}
           <ThemeToggle />
         </div>
       </div>
-      <div className="ix-wrap flex items-center justify-between gap-4">
+      {/* On narrow screens the tabs and the other destinations share one row that scrolls sideways. */}
+      <div className="ix-wrap ix-noscrollbar flex items-center gap-6 overflow-x-auto">
         <StageTabs current={stage ?? stageFrom(location)} />
-        <nav aria-label="More" className="ix-header__nav hidden gap-4 text-[13px] sm:flex lg:hidden">
+        <nav aria-label="More" className="ix-header__nav ml-auto flex shrink-0 gap-4 pr-1 text-[13px] lg:hidden">
           {destinations.map((d) => (
-            <Link key={d.href} href={d.href} className="whitespace-nowrap">
+            <Link key={d.href} href={d.href} aria-current={location === d.href ? "page" : undefined} className="whitespace-nowrap">
               {d.label}
             </Link>
           ))}
