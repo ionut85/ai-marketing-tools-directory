@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { ToolLogo } from "./LogoFallback";
-import { indexNumber, pricingLabel, sentenceCase } from "@/lib/ledger";
+import { displayName, indexNumber, isAcquired, isReviewed, pricingLabel, sentenceCase } from "@/lib/ledger";
 import type { Tool, Category } from "@/lib/types";
 
 interface ToolGridProps {
@@ -9,10 +9,12 @@ interface ToolGridProps {
   onToolClick: (tool: Tool) => void;
   /** Shown as a one-click way out of an empty result. */
   onClear?: () => void;
+  /** The page's own place: "stage" drops the stage from each row, "job" drops stage and job. */
+  scope?: "stage" | "job";
 }
 
 /** Ledger rows: every list in the Index shows a tool the same way. */
-export function ToolGrid({ tools, categories, onToolClick, onClear }: ToolGridProps) {
+export function ToolGrid({ tools, categories, onToolClick, onClear, scope }: ToolGridProps) {
   if (tools.length === 0) {
     return (
       <div className="ix-rows py-12 text-center">
@@ -48,14 +50,21 @@ export function ToolGrid({ tools, categories, onToolClick, onClear }: ToolGridPr
                 onClick={(e) => e.stopPropagation()}
                 data-testid={`text-tool-name-${tool.slug}`}
               >
-                {tool.name}
+                {displayName(tool)}
               </Link>
-              <div className="ix-row__vendor uppercase" style={{ letterSpacing: "0.04em" }}>
-                <span style={{ color: category && category.id !== "general" ? `var(--stage-${category.id})` : undefined }}>
-                  {category?.name}
-                </span>
-                {subcategory ? ` · ${sentenceCase(subcategory.name)}` : ""}
-              </div>
+              {isReviewed(tool) && <span className="ix-tag ix-tag--reviewed">Reviewed</span>}
+              {isAcquired(tool) && <span className="ix-tag">Acquired</span>}
+              {scope !== "job" && (
+                <div className="ix-row__vendor uppercase" style={{ letterSpacing: "0.04em" }}>
+                  {scope !== "stage" && (
+                    <span style={{ color: category && category.id !== "general" ? `var(--stage-${category.id})` : undefined }}>
+                      {category?.name}
+                      {subcategory ? " · " : ""}
+                    </span>
+                  )}
+                  {subcategory ? sentenceCase(subcategory.name) : ""}
+                </div>
+              )}
               <p className="ix-row__desc" data-testid={`text-tool-tagline-${tool.slug}`}>{tool.tagline}</p>
             </div>
             {/* A figure when the vendor publishes one; otherwise only the pricing model, set quieter so it doesn't read as a price. */}

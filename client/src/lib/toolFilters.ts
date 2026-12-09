@@ -26,3 +26,27 @@ export function toolInSubcategory(
     (s) => s.category === categoryId && s.subcategory === subcategoryId,
   );
 }
+
+/** Facets a reader filters by. Stage and job are places (pages), not facets. */
+export type Facet = "useCases" | "pricing" | "companyType";
+
+export const facetValue: Record<Facet, (t: Tool) => string[]> = {
+  useCases: (t) => t.useCases,
+  pricing: (t) => [t.pricing],
+  companyType: (t) => [t.companyType],
+};
+
+/** URL keys for each filter; the same keys on every list page so filters follow the reader. */
+export const FILTER_PARAMS = { pricing: "pricing", useCases: "use", companyType: "company", reviewed: "reviewed" } as const;
+
+/** The filter part of a query string, to carry onto links between stage and job pages. */
+export function carryFilters(search: string): string {
+  const from = new URLSearchParams(search);
+  const kept = new URLSearchParams();
+  for (const key of Object.values(FILTER_PARAMS)) {
+    const v = from.get(key);
+    if (v) kept.set(key, v);
+  }
+  const q = kept.toString();
+  return q ? `?${q}` : "";
+}

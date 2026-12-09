@@ -6,6 +6,7 @@ import { ToolDetail } from "@/components/ToolDetail";
 import { SEO, generateToolJsonLd } from "@/components/SEO";
 import type { Tool, Category } from "@/lib/types";
 import { relatedTools as pickRelated } from "@shared/relatedTools";
+import { isAcquired } from "@/lib/ledger";
 
 import toolsData from "@/data/tools.json";
 import categoriesData from "@/data/categories.json";
@@ -19,7 +20,11 @@ export default function ToolDetailPage() {
 
   const tool = tools.find((t) => t.slug === params.slug);
 
-  const relatedTools = useMemo(() => (tool ? pickRelated(tool, tools) : []), [tool, tools]);
+  // Acquired products stay in the list but never lead it.
+  const relatedTools = useMemo(
+    () => (tool ? pickRelated(tool, tools).sort((a, b) => Number(isAcquired(a)) - Number(isAcquired(b))) : []),
+    [tool, tools],
+  );
 
   if (!tool) {
     return (

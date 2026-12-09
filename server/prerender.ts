@@ -303,7 +303,7 @@ function renderTool(slug: string, c: Catalogue, baseUrl: string): RenderedPage {
           ? ` › <a href="/category/${escapeHtml(category.id)}/${escapeHtml(subcategory.id)}">${escapeHtml(subcategory.name)}</a>`
           : ""
       }</li>`,
-    useCaseNames.length && `<li>Use cases: ${escapeHtml(useCaseNames.join(", "))}</li>`,
+    useCaseNames.length && `<li>Capabilities: ${escapeHtml(useCaseNames.join(", "))}</li>`,
     `<li>Pricing: ${escapeHtml(PRICING_LABELS[tool.pricing] ?? tool.pricing)}${tool.priceFrom ? ` (${escapeHtml(tool.priceFrom)})` : ""}</li>`,
     tool.founded && `<li>Founded: ${tool.founded}</li>`,
     `<li>Website: <a href="${escapeHtml(tool.website)}" rel="noopener">${escapeHtml(tool.website)}</a></li>`,
@@ -452,7 +452,7 @@ function renderHome(c: Catalogue, baseUrl: string): RenderedPage {
         "query-input": "required name=search_term_string",
       },
     },
-    bodyHtml: `${siteNav(c.categories)}<main><h1>AI tools for marketing, sorted by the job they do.</h1><p>The independent reference for choosing AI in marketing: what each tool does, what it costs and where it fits. ${
+    bodyHtml: `${siteNav(c.categories)}<main><h1>AI tools for marketing, sorted by the job they do.</h1><p>The independent reference for choosing AI in marketing: what each tool does, how it is priced and where it fits. ${
       c.tools.length
     } tools across ${c.categories.length} categories.</p>${categoryOverview(c)}</main>`,
   };

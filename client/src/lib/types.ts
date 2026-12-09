@@ -23,7 +23,7 @@ export interface Tool {
    */
   secondaryCategories?: { category: string; subcategory: string | null }[];
   useCases: string[];
-  pricing: "free" | "freemium" | "subscription" | "usage-based" | "enterprise" | "unknown";
+  pricing: "free" | "freemium" | "subscription" | "usage-based" | "enterprise" | "performance" | "unknown";
   companyType: "indie" | "startup" | "private" | "public" | "established" | "oss";
   founded: number | null;
   social: {
@@ -65,9 +65,10 @@ export interface UseCase {
 }
 
 export interface FilterState {
-  categories: string[];
   useCases: string[];
   pricing: string[];
   companyType: string[];
+  /** Only tools with a written review. */
+  reviewed: boolean;
   search: string;
 }

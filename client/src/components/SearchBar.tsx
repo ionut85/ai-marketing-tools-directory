@@ -26,6 +26,11 @@ export const SearchBar = forwardRef<HTMLInputElement, SearchBarProps>(function S
         className="min-w-0 flex-1 bg-transparent text-[15px] text-[color:var(--ink)] outline-none placeholder:text-[color:var(--graphite)]"
         data-testid="input-search"
       />
+      {!value && (
+        <kbd aria-hidden="true" className="hidden md:inline-block">
+          /
+        </kbd>
+      )}
       {value && (
         <button type="button" onClick={() => onChange("")} aria-label="Clear search" className="ix-muted" data-testid="button-clear-search">
           <X size={16} strokeWidth={1.5} />

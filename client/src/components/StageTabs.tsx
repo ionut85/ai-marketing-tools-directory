@@ -1,4 +1,5 @@
-import { Link } from "wouter";
+import { Link, useSearch } from "wouter";
+import { carryFilters } from "@/lib/toolFilters";
 import type { Category } from "@/lib/types";
 import { isStage } from "@/lib/ledger";
 import categoriesData from "@/data/categories.json";
@@ -7,12 +8,14 @@ const stages = (categoriesData as Category[]).filter((c) => isStage(c.id)).sort(
 
 /** The thumb index: all four stages, always in order, the current one underlined in amber. */
 export function StageTabs({ current }: { current?: string }) {
+  // Pricing, capability, company and reviewed filters follow the reader from stage to stage.
+  const carry = carryFilters(useSearch());
   return (
     <nav aria-label="Stages" className="ix-tabs shrink-0" style={{ borderBottom: 0 }}>
       {stages.map((s) => (
         <Link
           key={s.id}
-          href={`/category/${s.id}`}
+          href={`/category/${s.id}${carry}`}
           className="ix-tab shrink-0"
           data-stage={s.id}
           aria-current={current === s.id ? "page" : undefined}

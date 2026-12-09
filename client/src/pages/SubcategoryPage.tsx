@@ -1,22 +1,24 @@
 import { useMemo } from "react";
-import { useLocation, useParams, Link } from "wouter";
+import { useLocation, useParams, useSearch, Link } from "wouter";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ToolGrid } from "@/components/ToolGrid";
 import { Pager } from "@/components/Pager";
 import { Crumbs } from "@/components/StageTabs";
-import { useUrlPage } from "@/lib/urlState";
-import { sentenceCase } from "@/lib/ledger";
+import { FilterBar } from "@/components/FilterBar";
+import { NotFoundBody } from "@/components/NotFoundBody";
+import { useToolList } from "@/hooks/use-tool-list";
+import { editorialOrder, sentenceCase } from "@/lib/ledger";
 import { Markdown } from "@/components/Markdown";
 import { SEO, generateCategoryJsonLd } from "@/components/SEO";
-import { Button } from "@/components/ui/button";
-import { toolInSubcategory } from "@/lib/toolFilters";
+import { carryFilters, toolInSubcategory } from "@/lib/toolFilters";
 import { getSubcategoryContent } from "@/lib/content";
-import type { Tool, Category } from "@/lib/types";
+import type { Tool, Category, UseCase } from "@/lib/types";
 
 import toolsData from "@/data/tools.json";
 import categoriesData from "@/data/categories.json";
 import subcategoryDescriptions from "@/data/subcategoryDescriptions.json";
+import useCasesData from "@/data/useCases.json";
 
 interface SubcategoryDescription {
   title: string;
@@ -24,7 +26,6 @@ interface SubcategoryDescription {
   keywords: string[];
 }
 
-const TOOLS_PER_PAGE = 15;
 
 export default function SubcategoryPage() {
   const params = useParams<{ slug: string; subcategory: string }>();
@@ -43,21 +44,14 @@ export default function SubcategoryPage() {
   );
   const meta = descriptions[params.subcategory || ""];
 
-  const [currentPage, setCurrentPage] = useUrlPage(`${params.slug}/${params.subcategory}`);
 
   const subcategoryTools = useMemo(() => {
     if (!category || !subcategory) return [];
-    return tools.filter((tool) =>
-      toolInSubcategory(tool, category.id, subcategory.id),
-    );
+    return editorialOrder(tools.filter((tool) => toolInSubcategory(tool, category.id, subcategory.id)));
   }, [tools, category, subcategory]);
 
-  const paginatedTools = useMemo(() => {
-    const startIndex = (currentPage - 1) * TOOLS_PER_PAGE;
-    return subcategoryTools.slice(startIndex, startIndex + TOOLS_PER_PAGE);
-  }, [subcategoryTools, currentPage]);
-
-  const totalPages = Math.ceil(subcategoryTools.length / TOOLS_PER_PAGE);
+  const list = useToolList(subcategoryTools, `${params.slug}/${params.subcategory}`);
+  const carry = carryFilters(useSearch());
 
   const handleToolClick = (tool: Tool) => {
     setLocation(`/tools/${tool.slug}`);
@@ -66,21 +60,9 @@ export default function SubcategoryPage() {
   if (!category || !subcategory) {
     return (
       <div className="flex min-h-screen flex-col">
-        <SEO title="Subcategory Not Found" noindex />
+        <SEO title="Job not found" noindex />
         <Header />
-        <main className="flex flex-1 items-center justify-center">
-          <div className="text-center">
-            <h1 className="text-2xl font-bold">Subcategory Not Found</h1>
-            <p className="mt-2 text-muted-foreground">
-              The subcategory you're looking for doesn't exist.
-            </p>
-            <Link href="/">
-              <Button variant="outline" className="mt-4">
-                Back to Home
-              </Button>
-            </Link>
-          </div>
-        </main>
+        <NotFoundBody title="This job isn't in the Index" text="It may have been renamed or folded into another job." />
         <Footer />
       </div>
     );
@@ -118,8 +100,8 @@ export default function SubcategoryPage() {
           <div>
             <Crumbs
               items={[
-                { label: "Index", href: "/" },
-                { label: category.name, href: `/category/${category.id}`, stage: category.id },
+                { label: "Index", href: `/${carry}` },
+                { label: category.name, href: `/category/${category.id}${carry}`, stage: category.id },
                 { label: sentenceCase(subcategory.name) },
               ]}
             />
@@ -135,15 +117,18 @@ export default function SubcategoryPage() {
 
       <main className="flex-1">
         <div className="ix-wrap py-8" id="results">
-          <p className="field-label ix-tnum mb-3 uppercase" style={{ color: "var(--graphite)" }} data-testid="text-results-count">{subcategoryTools.length} tools</p>
-
-          <ToolGrid
-            tools={paginatedTools}
-            categories={categories}
-            onToolClick={handleToolClick}
+          <FilterBar
+            useCases={useCasesData as UseCase[]}
+            filters={list.filters}
+            onFilterChange={list.setFilters}
+            toolCounts={list.counts}
+            showing={list.filtered.length}
+            total={subcategoryTools.length}
           />
-
-          <Pager page={currentPage} totalPages={totalPages} onPage={setCurrentPage} />
+          <div className="mt-5">
+            <ToolGrid tools={list.paginated} categories={categories} onToolClick={handleToolClick} onClear={list.clearAll} scope="job" />
+            <Pager page={list.page} totalPages={list.totalPages} onPage={list.setPage} />
+          </div>
 
           {category.subcategories.length > 1 && (
             <nav
@@ -158,7 +143,7 @@ export default function SubcategoryPage() {
                   .map((s) => (
                     <Link
                       key={s.id}
-                      href={`/category/${category.id}/${s.id}`}
+                      href={`/category/${category.id}/${s.id}${carry}`}
                       className="ix-chip"
                     >
                       {sentenceCase(s.name)}

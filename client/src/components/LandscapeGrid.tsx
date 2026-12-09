@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
-import { LogoFallback } from "./LogoFallback";
+import { ToolLogo } from "./LogoFallback";
 import type { Tool, Category } from "@/lib/types";
 
 interface LandscapeGridProps {
@@ -74,18 +74,11 @@ export function LandscapeGrid({ tools, categories, onToolClick }: LandscapeGridP
                             <TooltipTrigger asChild>
                               <button
                                 onClick={() => onToolClick(tool)}
+                                aria-label={tool.name}
                                 className="focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 rounded-md"
                                 data-testid={`landscape-tool-${tool.slug}`}
                               >
-                                {tool.logo ? (
-                                  <img
-                                    src={tool.logo}
-                                    alt={tool.name}
-                                    className="h-8 w-8 rounded-[var(--radius-sm)] object-contain"
-                                  />
-                                ) : (
-                                  <LogoFallback name={tool.name} size="md" />
-                                )}
+                                <ToolLogo tool={tool} />
                               </button>
                             </TooltipTrigger>
                             <TooltipContent>
@@ -133,18 +126,11 @@ export function LandscapeGrid({ tools, categories, onToolClick }: LandscapeGridP
                     <TooltipTrigger asChild>
                       <button
                         onClick={() => onToolClick(tool)}
+                                aria-label={tool.name}
                         className="focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 rounded-md"
                         data-testid={`landscape-tool-${tool.slug}`}
                       >
-                        {tool.logo ? (
-                          <img
-                            src={tool.logo}
-                            alt={tool.name}
-                            className="h-8 w-8 rounded-[var(--radius-sm)] object-contain"
-                          />
-                        ) : (
-                          <LogoFallback name={tool.name} size="md" />
-                        )}
+                        <ToolLogo tool={tool} />
                       </button>
                     </TooltipTrigger>
                     <TooltipContent>

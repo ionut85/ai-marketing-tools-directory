@@ -4,7 +4,7 @@ import { Markdown } from "./Markdown";
 import { ToolGrid } from "./ToolGrid";
 import { Crumbs } from "./StageTabs";
 import { getToolContent } from "@/lib/content";
-import { indexNumber, pricingLabel, useCaseLabel, sentenceCase, COMPANY_LABELS } from "@/lib/ledger";
+import { displayName, indexNumber, isAcquired, pricingLabel, useCaseLabel, sentenceCase, COMPANY_LABELS } from "@/lib/ledger";
 import type { Tool, Category } from "@/lib/types";
 
 interface ToolDetailProps {
@@ -34,8 +34,9 @@ export function ToolDetail({ tool, categories, relatedTools, onRelatedToolClick 
   ].filter((l): l is { href: string; label: string } => Boolean(l.href));
 
   const facts: { label: string; value: React.ReactNode }[] = [
-    { label: "Price from", value: tool.priceFrom ?? NOT_STATED },
+    // The model is always known (or "Not stated"); a figure shows only when the vendor publishes one.
     { label: "Pricing model", value: pricingLabel(tool.pricing) },
+    ...(tool.priceFrom ? [{ label: "Price from", value: tool.priceFrom }] : []),
     {
       label: "Stage",
       value: category ? (
@@ -54,7 +55,7 @@ export function ToolDetail({ tool, categories, relatedTools, onRelatedToolClick 
         "General"
       ),
     },
-    { label: "Use cases", value: tool.useCases.length ? tool.useCases.map(useCaseLabel).join(", ") : NOT_STATED },
+    { label: "Capabilities", value: tool.useCases.length ? tool.useCases.map(useCaseLabel).join(", ") : NOT_STATED },
     { label: "Company", value: `${COMPANY_LABELS[tool.companyType] ?? tool.companyType}${tool.founded ? `, founded ${tool.founded}` : ""}` },
     {
       label: "Links",
@@ -85,7 +86,8 @@ export function ToolDetail({ tool, categories, relatedTools, onRelatedToolClick 
               ]}
             />
             <h1 className="headline-1 mt-2" style={{ fontSize: "clamp(30px, 4.5vw, 44px)" }} data-testid="text-tool-detail-name">
-              {tool.headline ?? tool.name}
+              {tool.headline ?? displayName(tool)}
+              {isAcquired(tool) && <span className="ix-tag">Acquired</span>}
             </h1>
             <p className="body mt-2 max-w-2xl" style={{ color: "var(--graphite)" }} data-testid="text-tool-detail-tagline">
               {tool.tagline}
@@ -132,7 +134,7 @@ export function ToolDetail({ tool, categories, relatedTools, onRelatedToolClick 
 
       {relatedTools.length > 0 && (
         <section className="mt-14">
-          <h2 className="headline-2 mb-4">Similar to {tool.name}</h2>
+          <h2 className="headline-2 mb-4">Similar to {displayName(tool)}</h2>
           <ToolGrid tools={relatedTools} categories={categories} onToolClick={onRelatedToolClick} />
         </section>
       )}

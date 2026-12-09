@@ -276,8 +276,8 @@ a.ix-chip:hover, button.ix-chip:hover { border-color: var(--ink); }
 .ix-jobindex__stage { display: flex; align-items: center; gap: var(--space-2); font: 600 15px/1.3 var(--font-ui); color: var(--ink); text-decoration: none; padding-bottom: var(--space-2); border-bottom: 1px solid var(--rule); }
 .ix-jobindex__stage:hover { text-decoration: underline; text-underline-offset: 4px; }
 .ix-jobindex__count { margin-left: auto; font: 400 12px/1 var(--font-mono); color: var(--graphite); }
-.ix-jobindex ul { list-style: none; margin: var(--space-2) 0 0; padding: 0; display: grid; gap: 2px; }
-.ix-jobindex li a { display: block; padding: 3px 0; font: 400 14px/1.4 var(--font-ui); color: var(--graphite); text-decoration: none; }
+.ix-jobindex ul { list-style: none; margin: var(--space-2) 0 0; padding: 0; display: grid; gap: 0; }
+.ix-jobindex li a { display: block; padding: 2px 0; font: 400 14px/1.4 var(--font-ui); color: var(--graphite); text-decoration: none; }
 .ix-jobindex li a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
 .ix-measure { max-width: min(var(--layout-text), 33em); }
 p, li { text-wrap: pretty; }
@@ -299,3 +299,17 @@ h1[tabindex="-1"]:focus { outline: none; }
 .ix-crumbs span[aria-current] { color: var(--ink); }
 .ix-wrap > .ix-footer { padding-left: 0; padding-right: 0; }
 h1, h2, h3 { text-wrap: balance; }
+.ix-sheet__footer { position: sticky; bottom: 0; display: flex; align-items: center; justify-content: space-between; gap: var(--space-3);
+  margin: var(--space-5) calc(-1 * var(--space-5)) 0; padding: var(--space-3) var(--space-5) calc(var(--space-3) + env(safe-area-inset-bottom));
+  background: var(--surface-raised, var(--surface)); border-top: 1px solid var(--rule); }
+ul.ix-chips { list-style: none; margin-left: 0; padding-left: 0; }
+.ix-tag { display: inline-flex; align-items: center; gap: 5px; margin-left: var(--space-2); padding: 2px 6px; vertical-align: 3px;
+  font: 500 11px/1.3 var(--font-mono); letter-spacing: 0.04em; text-transform: uppercase; white-space: nowrap;
+  color: var(--graphite); border: var(--stroke-hairline) solid var(--rule-strong); border-radius: var(--radius-sm); }
+.ix-tag--reviewed { color: var(--signal-text); border-color: var(--signal); }
+.ix-tag--reviewed::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent-fill); }
+@media (max-width: 640px) {
+  .ix-row--ledger { row-gap: var(--space-2); }
+  /* The tab row scrolls sideways with no scrollbar; fade its right edge so the cut-off items read as "more". */
+  .ix-header .ix-noscrollbar { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent); padding-right: 32px; }
+}

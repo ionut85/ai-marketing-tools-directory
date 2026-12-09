@@ -1,3 +1,4 @@
+import { getToolContent } from "./content";
 import toolsData from "@/data/tools.json";
 import type { Tool } from "@/lib/types";
 
@@ -22,6 +23,7 @@ export const PRICING_LABELS: Record<string, string> = {
   subscription: "Subscription",
   "usage-based": "Usage-based",
   enterprise: "Enterprise contract",
+  performance: "Pay for performance",
   unknown: "Not stated",
   paid: "Paid",
 };
@@ -50,3 +52,15 @@ export const sentenceCase = (s: string) =>
 
 /** 12 entries share a sparkle emoji as a stand-in logo; show the initial instead. */
 export const isPlaceholderLogo = (url: string | null) => !url || /emoji-sparkles/.test(url);
+
+/** Acquired products are still listed, but the status is a tag, not part of the name. */
+export const isAcquired = (tool: { name: string }) => /\(acquired\)/i.test(tool.name);
+export const displayName = (tool: { name: string }) => tool.name.replace(/\s*\(acquired\)\s*/i, "").trim();
+
+/** True when the tool has a written review (content/tools/<slug>.md). */
+export const isReviewed = (tool: { slug: string }) => getToolContent(tool.slug) !== null;
+
+const rank = (t: { name: string; slug: string; priceFrom?: string }) => (isAcquired(t) ? 3 : isReviewed(t) ? 0 : t.priceFrom ? 1 : 2);
+/** Default order everywhere: reviewed tools, then tools with a published price, then the rest; acquired products last. */
+export const editorialOrder = <T extends { name: string; slug: string; priceFrom?: string }>(list: T[]) =>
+  [...list].sort((a, b) => rank(a) - rank(b));
