@@ -34,7 +34,7 @@ export function Markdown({ content, className }: MarkdownProps) {
                 <a
                   href={href}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className={`${buttonVariants()} not-prose mr-4 no-underline`}
                   {...props}
                 >
@@ -49,7 +49,7 @@ export function Markdown({ content, className }: MarkdownProps) {
                 href={href}
                 {...(isInternal
                   ? {}
-                  : { target: "_blank", rel: "noopener noreferrer" })}
+                  : { target: "_blank", rel: "noopener" })}
                 {...props}
               >
                 {children}

@@ -29,6 +29,14 @@ export default function About() {
             </p>
 
             <p>
+              HYPD built and maintains this index. See{" "}
+              <a href="https://www.hypd.ai/" target="_blank" rel="noopener" className="text-foreground underline underline-offset-4">
+                HYPD
+              </a>{" "}
+              for what we make.
+            </p>
+
+            <p>
               We started by reviewing tools across startups, indies, scale-ups, and publicly listed companies,
               and organizing them into a practical taxonomy. The current version is an MVP and will keep evolving.
             </p>

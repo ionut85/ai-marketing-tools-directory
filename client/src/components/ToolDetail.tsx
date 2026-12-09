@@ -49,7 +49,7 @@ export function ToolDetail({
           Back to Directory
         </Link>
         <Button asChild data-testid="button-visit-website">
-          <a href={tool.website} target="_blank" rel="noopener noreferrer">
+          <a href={tool.website} target="_blank" rel="noopener">
             Visit Website
             <ExternalLink className="ml-2 h-4 w-4" />
           </a>
@@ -99,7 +99,7 @@ export function ToolDetail({
               <a
                 href={`https://app.hypd.ai/start?utm_source=tools&utm_content=${encodeURIComponent(tool.slug)}&utm_term=sidebar`}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
               >
                 Try HYPD free
                 <ArrowRight />

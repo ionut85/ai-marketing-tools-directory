@@ -253,7 +253,7 @@ function toolLinkList(tools: Tool[]): string {
 function siteNav(categories: Category[]): string {
   return `<nav aria-label="Main"><a href="/">${escapeHtml(BASE_TITLE)}</a> · <a href="/landscape">Landscape</a> · <a href="/about">About</a> · ${categories
     .map((c) => `<a href="/category/${escapeHtml(c.id)}">${escapeHtml(c.name)}</a>`)
-    .join(" · ")} · <a href="https://www.hypd.ai/">HYPD</a></nav>`;
+    .join(" · ")}</nav>`;
 }
 
 function itemListJsonLd(name: string, description: string, tools: Tool[], baseUrl: string) {
@@ -487,6 +487,7 @@ function renderAbout(c: Catalogue): RenderedPage {
     noindex: false,
     bodyHtml: `${siteNav(c.categories)}<main><h1>About GenAI Marketing Landscape</h1>
 <p>The GenAI Marketing Landscape is a curated directory of GenAI-powered tools for marketing. The goal is to help marketers, agencies, and businesses discover the right tools to plan, create, activate, and measure marketing—faster and with less manual work.</p>
+<p>HYPD built and maintains this index. See <a href="https://www.hypd.ai/">HYPD</a> for what we make.</p>
 <p>We started by reviewing tools across startups, indies, scale-ups, and publicly listed companies, and organizing them into a practical taxonomy. The current version is an MVP and will keep evolving.</p>
 <h2>What you'll find</h2><ul><li><strong>Directory view:</strong> searchable tool cards with categories and use-cases</li><li><strong>Landscape view:</strong> a category map to understand where tools cluster and how the ecosystem is shifting</li><li><strong>Coverage:</strong> primarily the application layer (marketing workflows and tooling), not infrastructure/LLM stack</li></ul>
 <h2>What we cover</h2><ul><li><strong>Plan:</strong> market research, audience intelligence, competitive analysis, AI assistants</li><li><strong>Create:</strong> ad creative, copywriting &amp; SEO, landing pages, social &amp; influencers</li><li><strong>Activate:</strong> campaign management, email &amp; outreach, AI ad platforms, shopping assistants</li><li><strong>Measure:</strong> attribution, analytics, GenAI Visibility (GEO)</li></ul>
@@ -506,7 +507,7 @@ function siteFooter(categories: Category[]): string {
           .join("")}</ul></li>`,
     )
     .join("");
-  return `<footer><nav aria-label="Footer"><ul>${groups}</ul><p><a href="/landscape">Landscape</a> · <a href="/about">About</a> · <a href="https://www.hypd.ai/">HYPD</a></p></nav></footer>`;
+  return `<footer><nav aria-label="Footer"><ul>${groups}</ul><p><a href="/landscape">Landscape</a> · <a href="/about">About</a> · Built by <a href="https://www.hypd.ai/">HYPD</a></p></nav></footer>`;
 }
 
 /** Resolve a request path to its server-rendered page. */

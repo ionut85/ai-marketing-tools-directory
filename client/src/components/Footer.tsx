@@ -172,15 +172,15 @@ export function Footer() {
 
         <div className="mt-8 border-t pt-6">
           <p className="text-center text-xs text-muted-foreground">
-            Built for marketers navigating the GenAI stack ·{" "}
+            Built for marketers navigating the GenAI stack · Built by{" "}
             <a
-              href="https://www.hypd.ai/?utm_source=tools&utm_content=footer"
+              href="https://www.hypd.ai/"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="underline-offset-4 hover:text-foreground hover:underline"
               data-testid="link-footer-hypd"
             >
-              HYPD AI
+              HYPD
             </a>
           </p>
         </div>

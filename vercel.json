@@ -1,0 +1,7 @@
+{
+  "framework": null,
+  "buildCommand": "npm run build && npx tsx script/export-static.ts",
+  "outputDirectory": "dist/site",
+  "cleanUrls": true,
+  "trailingSlash": false
+}

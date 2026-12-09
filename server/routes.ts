@@ -115,7 +115,7 @@ export async function registerRoutes(
     const baseUrl = getBaseUrl(req);
 
     const robots = `# GenAI Marketing Landscape
-# https://tools.hypd.ai
+# ${baseUrl}
 
 User-agent: *
 Content-Signal: ai-train=yes, search=yes, ai-input=yes
