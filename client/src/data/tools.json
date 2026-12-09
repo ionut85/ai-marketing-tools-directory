@@ -780,7 +780,7 @@
     "slug": "hypd-ai",
     "name": "HYPD.ai",
     "tagline": "AI assistant for performance marketers",
-    "description": "AI Co-Pilot for performance marketers that connects to Google and Meta ad accounts to analyze performance, find wasted spend, run account audits, and generate reports through natural language conversations, automating analytical workflows for freelancers and agencies.",
+    "description": "AI Co-Pilot for performance marketers that connects to Google and Meta ad accounts to analyze performance, find wasted spend, run account audits, and generate reports through natural language conversations, automating analytical workflows for freelancers and agencies. HYPD built and maintains this index.",
     "logo": "https://cdn.brandfetch.io/idm2q43zvK/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://www.hypd.ai/",
@@ -3213,10 +3213,10 @@
     "seoDescription": "A free, open-source MCP server that lets Claude, Cursor and VS Code read your OpenAI (ChatGPT) Ads campaigns. What it does, what it can't do yet, and alternatives.",
     "headline": "OpenAI Ads MCP by HYPD",
     "priceFrom": "Free, open source (MIT)",
-    "description": "An open-source MCP server from HYPD that lets Claude Desktop, Cursor and VS Code read your OpenAI (ChatGPT) Ads campaigns, ad groups, ads and performance insights. It has 11 read-only tools, so it can't change campaigns or spend budget. It runs locally through Node.js and isn't part of HYPD's hosted connector yet.",
+    "description": "An open-source MCP server from HYPD that lets Claude Desktop, Cursor and VS Code read your OpenAI (ChatGPT) Ads campaigns, ad groups, ads and performance insights. It has 11 read-only tools, so it can't change campaigns or spend budget. It runs locally through Node.js and isn't part of HYPD's hosted connector yet. HYPD built and maintains this index.",
     "logo": "https://www.google.com/s2/favicons?domain=hypd.ai&sz=128",
     "screenshot": null,
-    "website": "https://github.com/hypd-ai/openai-ads-mcp",
+    "website": "https://www.hypd.ai/openai-ads-mcp",
     "category": "activate",
     "subcategory": "ai-ad-platforms",
     "useCases": [
@@ -3252,6 +3252,66 @@
     "founded": null,
     "social": {
       "linkedin": "https://www.linkedin.com/company/velocityofficial/"
+    }
+  },
+  {
+    "id": "hypd-google-ads-mcp",
+    "slug": "hypd-google-ads-mcp",
+    "name": "HYPD Google Ads MCP",
+    "tagline": "Hosted Google Ads MCP server for Claude and ChatGPT",
+    "description": "A hosted MCP server from HYPD that connects Google Ads to Claude, ChatGPT and Cursor with one-click OAuth, with no Google Cloud project or OAuth credentials to set up. It reports across accounts, audits account structure, finds wasted spend and pulls keyword and competitor ad data. It is read-only by default; with write access on, it drafts each change and waits for your approval. HYPD built and maintains this index.",
+    "logo": "https://www.google.com/s2/favicons?domain=hypd.ai&sz=128",
+    "screenshot": null,
+    "website": "https://www.hypd.ai/google-ads-mcp",
+    "category": "measure",
+    "subcategory": "analytics",
+    "secondaryCategories": [
+      {
+        "category": "activate",
+        "subcategory": "campaign-management"
+      }
+    ],
+    "useCases": [
+      "reporting",
+      "campaign-automation",
+      "ai-agents"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/wearehypd/",
+      "twitter": "https://x.com/hypdai"
+    }
+  },
+  {
+    "id": "hypd-meta-ads-mcp",
+    "slug": "hypd-meta-ads-mcp",
+    "name": "HYPD Meta Ads MCP",
+    "tagline": "Hosted Meta Ads MCP server for ChatGPT, Claude and Cursor",
+    "description": "A hosted MCP server from HYPD that brings Facebook and Instagram ad data into ChatGPT, Claude and Cursor, with no developer app to register. It reports across ad accounts, audits structure, compares creative performance, reviews audiences and checks pixel and Conversions API health, next to Google Ads and GA4. It is read-only by default; with write access on, it drafts budget, bid and status changes and waits for your approval. HYPD built and maintains this index.",
+    "logo": "https://www.google.com/s2/favicons?domain=hypd.ai&sz=128",
+    "screenshot": null,
+    "website": "https://www.hypd.ai/meta-ads-mcp",
+    "category": "measure",
+    "subcategory": "analytics",
+    "secondaryCategories": [
+      {
+        "category": "activate",
+        "subcategory": "campaign-management"
+      }
+    ],
+    "useCases": [
+      "reporting",
+      "campaign-automation",
+      "ai-agents"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/wearehypd/",
+      "twitter": "https://x.com/hypdai"
     }
   }
 ]

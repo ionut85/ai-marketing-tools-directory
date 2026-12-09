@@ -7,7 +7,6 @@ import logoUrl from "@assets/logos/logo.png";
 import categoriesData from "@/data/categories.json";
 import type { Category } from "@/lib/types";
 
-const HYPD_HOME = "https://www.hypd.ai/?utm_source=tools&utm_content=header";
 const HYPD_SIGNUP = "https://app.hypd.ai/start?utm_source=tools&utm_content=header&utm_term=header";
 
 export function Header() {
@@ -30,15 +29,6 @@ export function Header() {
               GenAI Marketing Landscape
             </span>
           </Link>
-          <a
-            href={HYPD_HOME}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="whitespace-nowrap rounded-full border px-2.5 py-0.5 text-xs font-medium text-muted-foreground transition-colors hover:text-foreground"
-            data-testid="link-hypd-home"
-          >
-            by HYPD
-          </a>
         </div>
 
         <nav aria-label="Main" className="hidden items-center gap-1 xl:flex">
@@ -70,7 +60,7 @@ export function Header() {
           </Link>
           <ThemeToggle />
           <Button asChild size="sm" className="hidden sm:inline-flex" data-testid="button-header-cta">
-            <a href={HYPD_SIGNUP} target="_blank" rel="noopener noreferrer">
+            <a href={HYPD_SIGNUP} target="_blank" rel="noopener">
               Try HYPD free
               <ArrowRight />
             </a>
