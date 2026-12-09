@@ -110,7 +110,9 @@
 .ix :focus-visible { outline: var(--stroke-heavy) solid var(--signal); outline-offset: 2px; }
 /* HYPD's amber glow: hero, masthead and social cards in Night only, one per view */
 .ix-glow { background-image: radial-gradient(ellipse 60% 70% at 85% 40%, rgba(255, 180, 0, 0.16), rgba(255, 180, 0, 0.05) 45%, rgba(255, 180, 0, 0) 72%); }
-[data-theme="light"] .ix-glow, [data-theme="light"].ix-glow { background-image: none; }
+/* Paper: the opening section sits on the lighter sheet with the same amber warmth as Night, turned down for daylight. */
+[data-theme="light"] .ix-glow, [data-theme="light"].ix-glow { background-color: var(--surface-raised);
+  background-image: radial-gradient(ellipse 55% 75% at 88% 30%, rgba(255, 180, 0, 0.13), rgba(255, 180, 0, 0.04) 50%, rgba(255, 180, 0, 0) 75%); }
 
 /* ---------- Symbol (CSS version for UI use; the SVG files are the master) ---------- */
 .ix-symbol { position: relative; display: inline-block; width: 38px; height: 48px; background: var(--ink); flex: none; }

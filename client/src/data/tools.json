@@ -63,6 +63,7 @@
     ],
     "pricing": "enterprise",
     "companyType": "private",
+    "agency": true,
     "founded": 2019,
     "social": {
       "linkedin": "https://www.linkedin.com/company/nogood/",
@@ -370,6 +371,7 @@
     ],
     "pricing": "enterprise",
     "companyType": "private",
+    "agency": true,
     "founded": 2019,
     "social": {
       "linkedin": "https://www.linkedin.com/company/omniperform/",
@@ -557,6 +559,7 @@
     ],
     "pricing": "enterprise",
     "companyType": "private",
+    "agency": true,
     "founded": 2020,
     "social": {
       "linkedin": "https://www.linkedin.com/company/boringads/",

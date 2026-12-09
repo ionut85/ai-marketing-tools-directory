@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { ToolLogo } from "./LogoFallback";
-import { displayName, indexNumber, isAcquired, isReviewed, pricingLabel, sentenceCase } from "@/lib/ledger";
+import { displayName, indexNumber, isAcquired, isAgency, isReviewed, pricingLabel, sentenceCase } from "@/lib/ledger";
 import type { Tool, Category } from "@/lib/types";
 
 interface ToolGridProps {
@@ -54,6 +54,7 @@ export function ToolGrid({ tools, categories, onToolClick, onClear, scope }: Too
               </Link>
               {isReviewed(tool) && <span className="ix-tag ix-tag--reviewed">Reviewed</span>}
               {isAcquired(tool) && <span className="ix-tag">Acquired</span>}
+              {isAgency(tool) && <span className="ix-tag">Agency</span>}
               {scope !== "job" && (
                 <div className="ix-row__vendor uppercase" style={{ letterSpacing: "0.04em" }}>
                   {scope !== "stage" && (

@@ -60,7 +60,9 @@ export const displayName = (tool: { name: string }) => tool.name.replace(/\s*\(a
 /** True when the tool has a written review (content/tools/<slug>.md). */
 export const isReviewed = (tool: { slug: string }) => getToolContent(tool.slug) !== null;
 
-const rank = (t: { name: string; slug: string; priceFrom?: string }) => (isAcquired(t) ? 3 : isReviewed(t) ? 0 : t.priceFrom ? 1 : 2);
+/** Agencies sell done-for-you services, not a self-serve tool. */
+export const isAgency = (tool: { agency?: boolean }) => tool.agency === true;
+const rank = (t: { name: string; slug: string; priceFrom?: string; agency?: boolean }) => (isAcquired(t) || isAgency(t) ? 3 : isReviewed(t) ? 0 : t.priceFrom ? 1 : 2);
 /** Default order everywhere: reviewed tools, then tools with a published price, then the rest; acquired products last. */
-export const editorialOrder = <T extends { name: string; slug: string; priceFrom?: string }>(list: T[]) =>
+export const editorialOrder = <T extends { name: string; slug: string; priceFrom?: string; agency?: boolean }>(list: T[]) =>
   [...list].sort((a, b) => rank(a) - rank(b));

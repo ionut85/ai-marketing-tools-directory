@@ -4,7 +4,7 @@ import { Markdown } from "./Markdown";
 import { ToolGrid } from "./ToolGrid";
 import { Crumbs } from "./StageTabs";
 import { getToolContent } from "@/lib/content";
-import { displayName, indexNumber, isAcquired, pricingLabel, useCaseLabel, sentenceCase, COMPANY_LABELS } from "@/lib/ledger";
+import { displayName, indexNumber, isAcquired, isAgency, pricingLabel, useCaseLabel, sentenceCase, COMPANY_LABELS } from "@/lib/ledger";
 import type { Tool, Category } from "@/lib/types";
 
 interface ToolDetailProps {
@@ -88,6 +88,7 @@ export function ToolDetail({ tool, categories, relatedTools, onRelatedToolClick 
             <h1 className="headline-1 mt-2" style={{ fontSize: "clamp(30px, 4.5vw, 44px)" }} data-testid="text-tool-detail-name">
               {tool.headline ?? displayName(tool)}
               {isAcquired(tool) && <span className="ix-tag">Acquired</span>}
+              {isAgency(tool) && <span className="ix-tag">Agency</span>}
             </h1>
             <p className="body mt-2 max-w-2xl" style={{ color: "var(--graphite)" }} data-testid="text-tool-detail-tagline">
               {tool.tagline}
