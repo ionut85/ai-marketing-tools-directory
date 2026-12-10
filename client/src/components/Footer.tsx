@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import categoriesData from "@/data/categories.json";
 import type { Category } from "@/lib/types";
 import { sentenceCase } from "@/lib/ledger";
+import { ArrowUpRight } from "lucide-react";
 
 const categories = (categoriesData as Category[]).sort((a, b) => a.order - b.order);
 
@@ -56,7 +57,7 @@ export function Footer() {
           <ul>
             {reading.map((r) => (
               <li key={r.href}>
-                <a href={r.href} target="_blank" rel="noopener noreferrer">{r.label} ↗</a>
+                <a href={r.href} target="_blank" rel="noopener noreferrer">{r.label} <ArrowUpRight size={14} strokeWidth={1.5} aria-hidden="true" className="inline-block align-[-2px]" /></a>
               </li>
             ))}
           </ul>
