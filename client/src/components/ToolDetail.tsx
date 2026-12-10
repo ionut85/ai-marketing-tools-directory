@@ -101,12 +101,13 @@ export function ToolDetail({ tool, categories, relatedTools, onRelatedToolClick 
         </a>
       </div>
 
-      <div className="mt-8 grid gap-10 lg:grid-cols-[minmax(0,1fr)_340px]">
-        <div className="ix-measure min-w-0">
+      {/* The text column holds a readable measure; the facts panel takes the rest, so no empty gutter opens between them. */}
+      <div className="mt-8 grid gap-10 lg:grid-cols-[minmax(0,640px)_minmax(320px,1fr)] lg:gap-16">
+        <div className="min-w-0">
           {review ? (
-            <Markdown content={review} />
+            <Markdown content={review} className="text-[17px]" />
           ) : (
-            <div className="prose max-w-none">
+            <div className="prose max-w-none text-[17px]">
               <p data-testid="text-tool-description">{displayDescription}</p>
             </div>
           )}
