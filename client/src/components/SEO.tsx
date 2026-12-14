@@ -5,7 +5,6 @@ interface SEOProps {
   description?: string;
   keywords?: string[];
   ogType?: "website" | "article" | "product";
-  ogImage?: string;
   canonicalUrl?: string;
   jsonLd?: object;
   /** Keep the page out of search results (not-found states). */
@@ -21,7 +20,6 @@ export function SEO({
   description = BASE_DESCRIPTION,
   keywords = [],
   ogType = "website",
-  ogImage,
   canonicalUrl,
   jsonLd,
   noindex = false,
@@ -64,16 +62,10 @@ export function SEO({
     updateMeta("og:description", description, true);
     updateMeta("og:type", ogType, true);
     updateMeta("og:url", fullUrl, true);
-    if (ogImage) {
-      updateMeta("og:image", ogImage, true);
-    }
 
     updateMeta("twitter:card", "summary_large_image");
     updateMeta("twitter:title", fullTitle);
     updateMeta("twitter:description", description);
-    if (ogImage) {
-      updateMeta("twitter:image", ogImage);
-    }
 
     let canonical = document.querySelector('link[rel="canonical"]');
     if (!canonical) {
@@ -101,7 +93,7 @@ export function SEO({
         jsonLdScript.remove();
       }
     };
-  }, [fullTitle, description, keywords, ogType, ogImage, fullUrl, jsonLd, noindex]);
+  }, [fullTitle, description, keywords, ogType, fullUrl, jsonLd, noindex]);
 
   return null;
 }
