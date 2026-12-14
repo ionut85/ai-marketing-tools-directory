@@ -53,7 +53,6 @@ export default function ToolDetailPage() {
         description={tool.seoDescription ?? (tool.tagline || tool.description.slice(0, 160))}
         keywords={[tool.name, ...tool.useCases, category?.name || "", "AI marketing tool"]}
         ogType="product"
-        ogImage={tool.logo || undefined}
         canonicalUrl={`/tools/${tool.slug}`}
         jsonLd={generateToolJsonLd({
           name: tool.name,

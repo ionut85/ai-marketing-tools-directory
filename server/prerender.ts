@@ -84,7 +84,6 @@ export interface RenderedPage {
   /** Path only, e.g. "/tools/gomarble". Omitted on 404s. */
   canonicalPath?: string;
   ogType: "website" | "product";
-  ogImage?: string;
   noindex: boolean;
   jsonLd?: object;
   bodyHtml: string;
@@ -318,7 +317,6 @@ function renderTool(slug: string, c: Catalogue, baseUrl: string): RenderedPage {
     description: tool.seoDescription ?? (tool.tagline || truncate(description, 160)),
     canonicalPath: `/tools/${tool.slug}`,
     ogType: "product",
-    ogImage: tool.logo ?? undefined,
     noindex: false,
     jsonLd: {
       "@context": "https://schema.org",
@@ -542,7 +540,6 @@ export function injectPage(template: string, page: RenderedPage, baseUrl: string
     `<meta property="og:description" content="${escapeHtml(page.description)}" />`,
     `<meta property="og:type" content="${page.ogType}" />`,
     url ? `<meta property="og:url" content="${escapeHtml(url)}" />` : "",
-    page.ogImage ? `<meta property="og:image" content="${escapeHtml(page.ogImage)}" />` : "",
     `<meta name="twitter:card" content="summary_large_image" />`,
     `<meta name="twitter:title" content="${escapeHtml(page.title)}" />`,
     `<meta name="twitter:description" content="${escapeHtml(page.description)}" />`,
