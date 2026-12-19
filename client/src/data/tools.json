@@ -7,7 +7,7 @@
     "description": "Artificial Societies builds networks of interconnected AI personas to simulate how a market or audience reacts before you spend. Marketers and strategists use it to pressure-test messaging, positioning, and concepts against a simulated population, and to survey hard-to-reach groups like executives and specialists. Each project runs on purpose-built networks of hundreds to thousands of personas grounded in real-world social behavior data.",
     "logo": "https://www.google.com/s2/favicons?domain=societies.io&sz=128",
     "screenshot": null,
-    "website": "https://societies.io/",
+    "website": "https://societies.ai/",
     "category": "plan",
     "subcategory": "market-research",
     "useCases": [
@@ -121,9 +121,9 @@
   {
     "id": "cldr-ai",
     "slug": "cldr-ai",
-    "name": "cldr.ai",
-    "tagline": "AI-powered media planning and optimization",
-    "description": "AI-driven marketing platform focused on automating media planning and optimization by using data-driven insights and predictive models for performance marketing teams (archived product).",
+    "name": "Collider AI (cldr.ai)",
+    "tagline": "AI that solves marketing",
+    "description": "Collider AI, at cldr.ai, is no longer online, so the link here goes to an archived copy from July 2023. It generated personalized ads, landing pages and emails from a short pitch and a website link sent to its Discord bot, then used the results to improve the next round. At the time it was open to early-access requests only, and it planned for Google Search, Facebook, LinkedIn and X ads.",
     "logo": null,
     "screenshot": null,
     "website": "https://web.archive.org/web/20230723034149/https://cldr.ai/",
@@ -240,10 +240,10 @@
     "slug": "fyli-ai",
     "name": "Fyli.ai",
     "tagline": "AI marketing automation for startups",
-    "description": "AI marketing automation platform for startups that uses AI agents to automate content posting across multiple platforms, find high-intent leads through internet scraping, optimize paid advertising campaigns, and analyze performance to maximize ROI.",
+    "description": "Fyli.ai appears to have closed. As of December 2026 its domain redirects to a page offering the name for sale, so the link here goes to an archived copy from December 2025. It offered startups AI agents that posted content to several social platforms, looked for potential customers on Reddit, X and LinkedIn, and analyzed how content performed. Managing paid ads was listed as coming soon.",
     "logo": null,
     "screenshot": null,
-    "website": "https://fyli.ai/",
+    "website": "https://web.archive.org/web/20251211143907/https://fyli.ai/",
     "category": "create",
     "subcategory": "social-influencers",
     "useCases": [
@@ -251,7 +251,7 @@
       "audience-discovery",
       "social-content"
     ],
-    "pricing": "free",
+    "pricing": "unknown",
     "companyType": "startup",
     "founded": 2023,
     "social": {
@@ -262,16 +262,16 @@
   {
     "id": "mycofoundr-ai",
     "slug": "mycofoundr-ai",
-    "name": "MyCoFoundr.ai",
-    "tagline": "AI McKinsey for entrepreneurs",
-    "description": "AI business advisor for founders, freelancers, and SMBs offering expert guidance on funding, sales, and strategy through conversational AI interface.",
-    "logo": null,
+    "name": "MyFoundr (formerly MyCoFoundr.ai)",
+    "tagline": "White-label community platform",
+    "description": "MyFoundr is a white-label platform for running a branded community, with member profiles, direct messages, groups, events and courses. It was previously listed here as MyCoFoundr.ai, an AI business advisor for founders, and it now sells community software instead. The plans are Launchpad for up to 500 members, Growth for up to 2,000 and Enterprise for unlimited members. Launchpad includes an AI mentor, and Enterprise adds a custom AI persona. No prices are published, and new communities join through a waitlist.",
+    "logo": "https://www.google.com/s2/favicons?domain=myfoundr.com&sz=128",
     "screenshot": null,
     "website": "https://www.myfoundr.com/",
     "category": "plan",
     "subcategory": "ai-assistants",
     "useCases": [
-      "research"
+      "chatbots"
     ],
     "pricing": "subscription",
     "companyType": "startup",
@@ -716,7 +716,7 @@
     "description": "Europe's AI engineering powerhouse providing agentic marketing solutions that automate workflows, personalize customer touchpoints, optimize campaigns autonomously across channels, and turn data into predictive insights through integrated AI systems.",
     "logo": "https://cdn.brandfetch.io/idBafSF1Zi/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
-    "website": "https://www.ml6.eu/autonomous-ai/autonomous-marketing",
+    "website": "https://www.ml6.eu/en/superintelligence/agentic-ai/marketing",
     "category": "activate",
     "subcategory": "campaign-management",
     "useCases": [
@@ -740,7 +740,7 @@
     "description": "AI marketing platform for Fortune 500 brands providing GEO (Generative Engine Optimization) to gain visibility and control over brand presence in AI assistants, analyzing millions of AI responses and delivering daily optimization recommendations ranked by impact.",
     "logo": "https://cdn.brandfetch.io/idulhWkJti/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
-    "website": "https://www.bluefishai.com/Platform",
+    "website": "https://www.bluefishai.com/",
     "category": "measure",
     "subcategory": "ai-visibility",
     "useCases": [
@@ -1460,7 +1460,7 @@
     "description": "AI product analyst built into PostHog that answers questions about product analytics, user behavior, and feature usage through conversational interface, helping teams make data-driven product decisions without SQL knowledge.",
     "logo": "https://cdn.brandfetch.io/id2veLU_gI/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
-    "website": "https://posthog.com/max",
+    "website": "https://posthog.com/ai",
     "category": "measure",
     "subcategory": "analytics",
     "useCases": [
@@ -1766,19 +1766,20 @@
   {
     "id": "buyer-agent-scope3",
     "slug": "buyer-agent-scope3",
-    "name": "Buyer Agent by Scope3",
-    "tagline": "The platform for agentic advertising.",
-    "description": "Ultimate control to grow your brand.\nYour brand is unique—your agent should be too.\nWe empower you to build custom brand agents that manage your brand across all media touchpoints, collaborating with you and your advertising partners to translate your marketing strategy into media decisions that drive measurable brand lift.",
-    "logo": "https://cdn.brandfetch.io/id0NT-J8F-/w/400/h/400/theme/dark/icon.jpeg",
+    "name": "Apostra (formerly Scope3)",
+    "tagline": "The gateway to agentic advertising",
+    "priceFrom": "$5 per unit of completed work",
+    "description": "Apostra, called Scope3 until September 2026, is a marketplace where AI agents buy and sell advertising for brands and media companies. Advertisers can use an Apostra agent or connect their own, and reach social, CTV, audio, display, retail media and out-of-home in one place. It takes no percentage of media spend. Work is billed in Intelligence Units at $5 each, and a media buy uses one unit per billing period. The company's carbon measurement product continues as Scope3 by Apostra.",
+    "logo": "https://www.google.com/s2/favicons?domain=apostra.com&sz=128",
     "screenshot": null,
-    "website": "https://scope3.com/",
+    "website": "https://apostra.com/",
     "category": "activate",
     "subcategory": "ai-ad-platforms",
     "useCases": [
       "campaign-automation",
-      "personalization"
+      "ai-agents"
     ],
-    "pricing": "unknown",
+    "pricing": "usage-based",
     "companyType": "startup",
     "founded": null,
     "social": {
@@ -1887,7 +1888,7 @@
     "slug": "morphiq",
     "name": "Morphiq",
     "tagline": "Meet your performance marketer agent.",
-    "description": "Performance marketer agent generating insights, reports, and recommendations from ad account data",
+    "description": "Morphiq was listed as an AI agent for performance marketers that turned ad account data into insights, reports and recommendations. As of December 2026 its website does not load, and we could not confirm whether the product is still available. Its second tool in this index, the Council of Marketeer LLMs, is offline too.",
     "logo": null,
     "screenshot": null,
     "website": "https://morphiq.xyz/",
@@ -1954,17 +1955,19 @@
     "id": "olyzon",
     "slug": "olyzon",
     "name": "Olyzon",
-    "tagline": "Thrive With All Eyes On TV",
-    "description": "Transforming CTV into the most powerful advertising channel, Olyzon empowers leading global brands with impactful agentic media solutions that deliver automation, transparency, and scalability.",
+    "tagline": "Welcome to agentic advertising",
+    "description": "Olyzon runs media buying with AI agents, from the brief through planning, activation and monitoring to the final report. It works on top of the accounts a brand or agency already has, including The Trade Desk, DV360, Amazon DSP, Google Ads, Meta and OpenAI Ads, as well as Roku, Samsung Ads, YouTube and Spotify inventory. Where a seller has no API, an email agent handles insertion orders. A person approves every action that spends money, either one by one or through rules set in advance. Pricing is not published.",
     "logo": "https://olyzon.tv/favicon.ico",
     "screenshot": null,
-    "website": "https://olyzon.tv/",
-    "category": "create",
-    "subcategory": "ad-creative",
+    "website": "https://www.olyzon.tv/",
+    "category": "activate",
+    "subcategory": "campaign-management",
     "useCases": [
-      "campaign-automation"
+      "campaign-automation",
+      "reporting",
+      "ai-agents"
     ],
-    "pricing": "unknown",
+    "pricing": "enterprise",
     "companyType": "startup",
     "founded": null,
     "social": {
@@ -1976,17 +1979,19 @@
     "id": "swivel-ad-server",
     "slug": "swivel-ad-server",
     "name": "Swivel AI",
-    "tagline": "Operate agentically.",
-    "description": "Swivel is an AI-powered platform designed to turn operator intent into continuous, intelligent action for ad operations. It orchestrates every phase of monetization, from creation to optimization, with precision and control, enhancing human capacity and efficiency in complex advertising environments.",
-    "logo": null,
+    "tagline": "Agentic execution for modern ad operations",
+    "description": "Swivel automates ad operations for television and streaming sellers. The seller sets the rules, and Swivel's agents carry them out across the ad systems the team already uses, watching live conditions and acting when a threshold is met. Each agent handles one revenue task, so a team can start with a single workflow and add more later. Every action can be explained and audited. It is built for the sell side, not for advertisers buying media, and pricing is not published.",
+    "logo": "https://www.google.com/s2/favicons?domain=swivel.ai&sz=128",
     "screenshot": null,
     "website": "https://swivel.ai/",
     "category": "activate",
     "subcategory": "campaign-management",
     "useCases": [
-      "campaign-automation"
+      "campaign-automation",
+      "ai-agents",
+      "workflow-automation"
     ],
-    "pricing": "unknown",
+    "pricing": "enterprise",
     "companyType": "startup",
     "founded": null,
     "social": {
@@ -2022,8 +2027,9 @@
     "id": "alison-ai",
     "slug": "alison-ai",
     "name": "Alison",
-    "tagline": "The Intelligence to Guide Your Creative",
-    "description": "Alison provides AI-powered predictive insights, creative scores, and competitor benchmarks to help generate high-impact creatives and optimize campaigns faster. It shifts the advantage from creative ability to the intelligence guiding creation.",
+    "tagline": "Creative intelligence for performance marketers",
+    "priceFrom": "From $494/mo, billed annually",
+    "description": "Alison breaks ad creatives into their elements, such as hooks, scenes and calls to action, and scores which ones drive results. It works with Meta, TikTok, Google and YouTube, LinkedIn and mobile ad networks, tracks competitor creatives, and can produce briefs, banners, storyboards and videos from what it finds. Its read-only MCP server brings the data into Claude, ChatGPT, Gemini and Cursor. Plans run on monthly credits, with a 14-day free trial that needs a card.",
     "logo": "https://alison.ai/wp-content/uploads/cropped-icon-logo-32x32.png",
     "screenshot": null,
     "website": "https://alison.ai/",
@@ -2031,11 +2037,12 @@
     "subcategory": "ad-creative",
     "useCases": [
       "ad-creative",
-      "competitive-analysis"
+      "competitive-analysis",
+      "reporting"
     ],
-    "pricing": "unknown",
+    "pricing": "subscription",
     "companyType": "startup",
-    "founded": null,
+    "founded": 2022,
     "social": {
       "linkedin": "https://www.linkedin.com/company/alison-ai/",
       "twitter": "https://x.com/AlisonAi_"
@@ -2096,23 +2103,23 @@
     "id": "upside",
     "slug": "upside",
     "name": "Upside",
-    "tagline": "Every team has a story. None of them match.",
-    "description": "Upside is a GTM intelligence layer that unifies and structures go-to-market data using AI. It reconstructs customer journeys, identifies deal-influencing moments, and reveals patterns of success across the entire sales funnel.",
+    "tagline": "The data layer for the age of agentic GTM",
+    "description": "Upside rebuilds the full history of each B2B deal from your CRM, call transcripts, emails and marketing data. It finds the touchpoints nobody logged, such as a recommendation mentioned on a call, and links each one to the place it was found. Sales and marketing teams use it for revenue attribution, and AI agents can read the same data through its MCP server. It is sold as an annual contract priced on the data you connect, with no charge per user.",
     "logo": "https://cdn.prod.website-files.com/684721fe6fefeb7e9320b880/68475f24599b93b781ab09eb_upside-logo.svg",
     "screenshot": null,
     "website": "https://www.upside.tech/",
     "category": "measure",
     "subcategory": "analytics",
     "useCases": [
-      "reporting",
-      "attribution"
+      "attribution",
+      "reporting"
     ],
-    "pricing": "unknown",
+    "pricing": "enterprise",
     "companyType": "startup",
     "founded": null,
     "social": {
       "linkedin": "https://www.linkedin.com/company/upsidelabs/",
-      "twitter": null
+      "twitter": "https://x.com/upsidegtm"
     }
   },
   {
@@ -2188,20 +2195,22 @@
     "id": "pomelli-google",
     "slug": "pomelli-google",
     "name": "Pomelli by Google Labs",
-    "tagline": "Generate on-brand content with AI",
-    "description": "Easily generate on-brand content for your business. Pomelli uses AI to help businesses create consistent, branded content that maintains their unique voice and visual identity.",
+    "tagline": "Easily generate on-brand content for your business",
+    "description": "Pomelli is a free Google Labs experiment that makes marketing content for small and medium-sized businesses. It reads your website to build a profile of your brand, called Business DNA, then suggests campaigns and creates images and videos to download for social media. Google added an agent, brand books and a website builder in May 2026. It works in English only, for users aged 18 and over in supported countries, and Google says each user can create several hundred images and videos.",
     "logo": "https://cdn.brandfetch.io/id6O2oGzv-/w/400/h/400/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&t=1731911483528",
     "screenshot": null,
     "website": "https://labs.google.com/pomelli/about/",
     "category": "create",
     "subcategory": "copywriting-seo",
     "useCases": [
-      "seo-content",
-      "social-content"
+      "social-content",
+      "image-generation",
+      "video-generation",
+      "landing-pages"
     ],
     "pricing": "free",
     "companyType": "established",
-    "founded": null,
+    "founded": 2025,
     "social": {
       "linkedin": null,
       "twitter": null
@@ -2306,19 +2315,20 @@
   {
     "id": "agent-ai-hubspot",
     "slug": "agent-ai-hubspot",
-    "name": "Agent AI by HubSpot",
-    "tagline": "Professional Network for AI Agents",
-    "description": "The #1 professional network where professionals build, find, and use AI agents that get real work done. Agent AI connects business users with purpose-built AI agents for various workflows and use cases.",
-    "logo": "https://cdn.brandfetch.io/idc2-z6XNk/w/400/h/400/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&t=1760882859928",
+    "name": "BuilderPack (formerly Agent.ai)",
+    "tagline": "AI actions for HubSpot Agent Builder",
+    "description": "BuilderPack adds 19 AI actions to HubSpot for researching companies, looking up LinkedIn, X, YouTube and news activity, and generating text and images. Each one works as a step in a HubSpot workflow or as a tool for an agent in HubSpot's Agent Builder. It needs a HubSpot Professional or Enterprise plan, and its site does not list a price. It comes from HubSpot Labs. Agent.ai, the marketplace for AI agents started by HubSpot's co-founder, has been wound down, and its address now leads here.",
+    "logo": null,
     "screenshot": null,
-    "website": "https://agent.ai/",
+    "website": "https://www.builderpack.com/",
     "category": "general",
     "subcategory": null,
     "useCases": [
       "ai-agents",
-      "workflow-automation"
+      "workflow-automation",
+      "research"
     ],
-    "pricing": "free",
+    "pricing": "unknown",
     "companyType": "established",
     "founded": null,
     "social": {
@@ -2428,7 +2438,7 @@
     "description": "CloudX is an ad infrastructure platform designed for the intelligence era, serving as a supply-side platform for mobile and AI publishers. It aims to boost publisher revenue through AI-powered workflows and a liquid marketplace, offering transparent auctions and enhanced control over ad operations.",
     "logo": "https://www.cloudx.io/cloudx-logo.svg",
     "screenshot": null,
-    "website": "https://www.cloudx.io/",
+    "website": "https://www.cloudx.ai/",
     "category": "activate",
     "subcategory": "ai-ad-platforms",
     "useCases": [
@@ -2446,9 +2456,12 @@
   {
     "id": "gojiberry-ai",
     "slug": "gojiberry-ai",
-    "name": "Gojiberry AI Agent",
-    "tagline": "The new way to do outreach",
-    "description": "Gojiberry is an AI-powered outreach automation platform that helps businesses streamline their sales and marketing communications. The platform uses artificial intelligence to personalize and automate outreach campaigns, enabling teams to scale their prospecting efforts while maintaining authenticity and relevance in their messaging.",
+    "name": "Gojiberry AI",
+    "tagline": "Your AI sales agent finds high-intent prospects and contacts them for you",
+    "seoTitle": "Gojiberry AI: Pricing, Features and How It Works (2026)",
+    "seoDescription": "What Gojiberry AI does, what it costs ($99 a month for Pro) and how it finds and contacts B2B leads on LinkedIn and email.",
+    "priceFrom": "From $99/mo, or $79.20 billed annually",
+    "description": "Gojiberry is an AI sales agent for B2B teams. It watches for buying signals, such as people engaging with a competitor, changing jobs or visiting your site, then scores each lead and contacts the best ones by LinkedIn and email. The Pro plan costs $99 a month and includes 2 agents, up to 1,800 prospects contacted a month, and links to HubSpot, Pipedrive, Attio and Claude. You can start for free. The company is based in Paris and went through Y Combinator in spring 2026.",
     "logo": "https://framerusercontent.com/images/YiudC3aNfp2EvSLur9HAMZdWk.png?scale-down-to=512&width=1568&height=479",
     "screenshot": null,
     "website": "https://gojiberry.ai/",
@@ -2456,16 +2469,16 @@
     "subcategory": "email-outreach",
     "useCases": [
       "outreach",
-      "email-marketing",
+      "sales-automation",
       "personalization",
-      "sales-automation"
+      "ai-agents"
     ],
     "pricing": "subscription",
     "companyType": "startup",
-    "founded": null,
+    "founded": 2025,
     "social": {
       "linkedin": "https://www.linkedin.com/company/gojiberryai",
-      "twitter": null
+      "twitter": "https://x.com/gojiberryai"
     }
   },
   {
@@ -2546,7 +2559,7 @@
     "description": "Newton Research offers AI-powered marketing analytics agents that help businesses supercharge their analytics workflows and improve marketing outcomes. Companies can deploy Newton's pre-trained agents or build and train custom AI agents in days, not months.",
     "logo": "https://cdn.prod.website-files.com/675abf0afaec64b833d93565/675ede0f321ce7c467a85554_Logo.svg",
     "screenshot": null,
-    "website": "https://newtonresearch.ai/",
+    "website": "https://www.newton.ai/",
     "category": "measure",
     "subcategory": "analytics",
     "useCases": [
@@ -2589,17 +2602,16 @@
     "id": "teknalab-ai",
     "slug": "teknalab-ai",
     "name": "TeknaLab.ai",
-    "tagline": "The Future of AI-Powered Media Intelligence",
-    "description": "All-in-one marketing intelligence platform that unifies AI Visibility tracking (how AI platforms mention your brand), AI Benchmarking (competitive positioning), and AI Media Activation (autonomous agents for media buying) into one intelligent workflow.",
+    "tagline": "AI agents for agentic media buying",
+    "description": "TeknaLab is a French company behind AIYA, a set of AI agents that plan and buy TV, radio, out-of-home and digital ads from a plain-language brief. The buyer's agent negotiates with the media owner's agent over two open protocols, MCP and AdCP, and a person approves the budget, slots and signature before anything runs. With the agency Values Media and the sales house Adtlas, it ran what it calls France's first AI-run TV campaign. Agencies and media owners can also offer AIYA under their own brand.",
     "logo": null,
     "screenshot": null,
     "website": "https://teknalab.ai/",
-    "category": "measure",
-    "subcategory": "ai-visibility",
+    "category": "activate",
+    "subcategory": "ai-ad-platforms",
     "useCases": [
-      "competitive-analysis",
-      "research",
-      "campaign-automation"
+      "campaign-automation",
+      "ai-agents"
     ],
     "pricing": "enterprise",
     "companyType": "startup",
@@ -2734,7 +2746,7 @@
     "slug": "llm-council",
     "name": "Council of Marketeer LLMs",
     "tagline": "A diagnosis—produced by a system that argues before it advises",
-    "description": "Creative performance diagnosis tool for performance marketers. Upload an ad creative and get a score plus detailed diagnosis powered by a Council-of-LLMs. Multiple AI models analyze your creative independently through different lenses (copy clarity, CTA intent, visuals, format/platform fit), then deliberate—challenging weak reasoning and down-ranking overconfident takes—before a Chairman model synthesizes everything into one verdict.",
+    "description": "The Council of Marketeer LLMs was a free tool from Morphiq that scored an ad creative and explained what was holding it back. Several AI models reviewed the ad separately, looking at copy, call to action, visuals and platform fit, then challenged each other's reasoning before a final model wrote one verdict. As of December 2026 its web address no longer works, and Morphiq's main site does not load either.",
     "logo": "https://www.google.com/s2/favicons?domain=morphiq.xyz&sz=128",
     "screenshot": null,
     "website": "https://llmcouncil.morphiq.xyz/",
@@ -2816,7 +2828,7 @@
     "description": "Anthropic's official plugin system for Claude Code, Cowork, and related Claude products. Plugins bundle MCP servers, skills, and tools into installable units, and are quickly becoming a core distribution channel for marketing-focused Claude tooling.",
     "logo": null,
     "screenshot": null,
-    "website": "https://claude.com/plugins/marketing",
+    "website": "https://claude.com/marketplace/plugins/marketing",
     "category": "general",
     "subcategory": null,
     "useCases": [
@@ -2918,7 +2930,7 @@
     "description": "A free, MIT-licensed GitHub library of 20 marketing Agent Skills by Brian Wagner, built for Claude Code and usable in Cursor, Windsurf, GitHub Copilot and Codex, or by pasting into ChatGPT or Claude.ai. It covers positioning, LinkedIn, content ideas, brand voice, competitor teardowns, homepage and AI-discoverability audits, cold outreach and case studies. The skills are instructions only and don't connect to ad accounts or analytics.",
     "logo": "/logos/brian-wagner-ai-marketing-skills.png",
     "screenshot": null,
-    "website": "https://github.com/BrianRWagner/ai-marketing-claude-code-skills",
+    "website": "https://github.com/BrianRWagner/ai-marketing-skills",
     "category": "general",
     "subcategory": null,
     "useCases": [
@@ -3030,19 +3042,20 @@
     "id": "signal-stack",
     "slug": "signal-stack",
     "name": "Signal Stack",
-    "tagline": "Measurement and signal tooling for growth teams",
-    "description": "Signal Stack, built by Evgeny Popov, sits in the measurement and analytics space. Full tagline and long-form copy are pending a follow-up scraping pass (signal-stack.io currently blocks automated requests). Listed here as a stub so the author-level profile is discoverable; details will be backfilled in a later Cowork session.",
+    "tagline": "Know every deal. Before every call.",
+    "priceFrom": "From $10/mo",
+    "description": "Signal-Stack writes a briefing before each sales call, drawing on Gong, Gmail, Outlook, Salesforce, HubSpot, Slack, LinkedIn and Clay. Each brief covers the health of the deal, who the decision makers are, competitor threats and suggested next steps, and can arrive by email before the first call of the day. It also connects to Claude through MCP. The free plan covers 5 briefs a month, and paid plans run from $10 to $199 a month. A separate tool for finding warm introductions in LinkedIn exports starts at $9 a month.",
     "logo": null,
     "screenshot": null,
     "website": "https://www.signal-stack.io/",
     "category": "general",
     "subcategory": null,
     "useCases": [
-      "reporting",
-      "attribution",
-      "ai-visibility"
+      "sales-automation",
+      "research",
+      "outreach"
     ],
-    "pricing": "unknown",
+    "pricing": "freemium",
     "companyType": "startup",
     "founded": 2025,
     "social": {
@@ -3239,8 +3252,8 @@
     "id": "velocity-io",
     "slug": "velocity-io",
     "name": "Velocity",
-    "tagline": "Ad monetization and intent-matching infrastructure for AI apps",
-    "description": "Velocity is an adtech platform that lets conversational AI applications monetize through native, intent-driven advertising. It analyzes user prompts to match relevant advertisers, generates contextual ad creative, and delivers it natively inside AI conversations through an ad network, a mediation and auction layer, and a conversation-intelligence layer for privacy-safe intent signals.",
+    "tagline": "The growth engine for the AI era",
+    "description": "Velocity places ads inside conversations in AI apps. It reads what the user asks, picks a matching advertiser and generates a native ad in real time. App makers get an ad network, an auction that lets several demand sources compete for each placement, and a tool that filters out personal information before any signal is shared. The founders previously built ad platforms at ironSource and Unity, and the company raised $27 million in July 2026. Pricing is not published.",
     "logo": "https://www.google.com/s2/favicons?domain=velocity.io&sz=128",
     "screenshot": null,
     "website": "https://velocity.io/",
@@ -3254,7 +3267,8 @@
     "companyType": "startup",
     "founded": null,
     "social": {
-      "linkedin": "https://www.linkedin.com/company/velocityofficial/"
+      "linkedin": "https://www.linkedin.com/company/velocityofficial/",
+      "twitter": "https://x.com/GetVelocityIO"
     }
   },
   {
