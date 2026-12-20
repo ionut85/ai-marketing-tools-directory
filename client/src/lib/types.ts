@@ -25,6 +25,8 @@ export interface Tool {
   useCases: string[];
   pricing: "free" | "freemium" | "subscription" | "usage-based" | "enterprise" | "performance" | "unknown";
   companyType: "indie" | "startup" | "private" | "public" | "established" | "oss";
+  /** The page body is a desk-researched profile, not a review: no Reviewed tag, filter or sort boost. */
+  profile?: boolean;
   /** Sells services (done-for-you work), not a self-serve tool. */
   agency?: boolean;
   founded: number | null;
