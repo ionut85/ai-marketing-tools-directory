@@ -933,12 +933,14 @@
   {
     "id": "google-ads-advisor",
     "slug": "google-ads-advisor",
-    "name": "Google Ads Advisor",
-    "tagline": "AI assistant in Google Ads",
-    "description": "Conversational AI assistant in Google Ads that provides campaign insights, recommendations, and answers through natural language in the Google Ads interface, helping advertisers optimize campaigns without leaving the platform (Beta).",
+    "name": "Google Ads Advisor (now Ask Advisor)",
+    "tagline": "Your new AI-powered collaborator",
+    "seoTitle": "Google Ads Advisor (Now Ask Advisor): What It Can Do",
+    "seoDescription": "Google Ads Advisor is now Ask Advisor, a beta AI assistant in Google Ads. See who can use it, what it can change, its limits and alternatives.",
+    "description": "Ask Advisor, formerly Ads Advisor, is the AI assistant built into Google Ads. It explains campaign results, helps fix rejected ads, suggests keywords and creative, and makes changes once you approve them. It is in beta for English-language accounts and does not work in manager accounts.",
     "logo": "https://cdn.brandfetch.io/id6O2oGzv-/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
-    "website": "https://support.google.com/google-ads/answer/16574983",
+    "website": "https://business.google.com/us/ad-tools/ask-advisor/",
     "category": "plan",
     "subcategory": "ai-assistants",
     "secondaryCategories": [
@@ -949,11 +951,15 @@
     ],
     "useCases": [
       "reporting",
-      "campaign-automation"
+      "campaign-automation",
+      "ad-creative",
+      "keyword-research",
+      "ai-agents"
     ],
     "pricing": "free",
     "companyType": "public",
-    "founded": 2024,
+    "profile": true,
+    "founded": 2025,
     "social": {
       "linkedin": null,
       "twitter": null
@@ -962,21 +968,20 @@
   {
     "id": "google-analytics-advisor",
     "slug": "google-analytics-advisor",
-    "name": "Google Analytics Advisor",
+    "name": "Google Analytics Advisor (now Ask Advisor)",
     "tagline": "AI assistant for Google Analytics",
-    "description": "AI-powered conversational assistant in Google Analytics that provides data insights, answers analytical questions, and helps users understand their website and app performance through natural language queries within the Analytics interface.",
+    "description": "Ask Advisor, launched as Analytics Advisor, is the AI assistant built into Google Analytics. It answers questions about your property in plain language, with charts and links to the right reports. It is in beta and works only in eligible properties set to English.",
     "logo": "https://cdn.brandfetch.io/id6O2oGzv-/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://support.google.com/analytics/answer/16675569",
     "category": "measure",
     "subcategory": "analytics",
     "useCases": [
-      "reporting",
-      "attribution"
+      "reporting"
     ],
     "pricing": "free",
     "companyType": "public",
-    "founded": 2024,
+    "founded": 2025,
     "social": {
       "linkedin": null,
       "twitter": null
@@ -1008,22 +1013,23 @@
   {
     "id": "meta-business-ai",
     "slug": "meta-business-ai",
-    "name": "Meta Business AI",
-    "tagline": "AI tools for Meta advertising",
-    "description": "Suite of AI-powered tools for Facebook and Instagram advertisers including Advantage+ shopping campaigns, AI-generated ad variations, automated audience targeting, and predictive analytics to help businesses maximize ad performance and reach.",
+    "name": "Meta Business Agent (formerly Business AI)",
+    "tagline": "Be there for every customer",
+    "description": "Meta Business Agent is an AI agent that replies to a business's customers on WhatsApp, Messenger and Instagram. It can answer questions, recommend products from a catalogue, book appointments, qualify leads and hand over to a person. Meta said in June 2026 that getting started is free and that paid subscriptions would follow.",
     "logo": "https://cdn.brandfetch.io/idpKX136kp/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
-    "website": "https://www.facebook.com/business/ai/business-ai",
+    "website": "https://www.facebook.com/business/ai",
     "category": "activate",
-    "subcategory": "ai-ad-platforms",
+    "subcategory": "shopping-assistants",
     "useCases": [
-      "campaign-automation",
-      "ad-creative",
-      "audience-discovery"
+      "chatbots",
+      "agentic-commerce",
+      "sales-automation",
+      "ai-agents"
     ],
-    "pricing": "free",
+    "pricing": "freemium",
     "companyType": "public",
-    "founded": 2023,
+    "founded": null,
     "social": {
       "linkedin": null,
       "twitter": null
@@ -1032,9 +1038,11 @@
   {
     "id": "meta-business-assistant",
     "slug": "meta-business-assistant",
-    "name": "Meta Business Assistant",
-    "tagline": "AI assistant for Meta Business Suite",
-    "description": "Conversational AI assistant for Meta advertisers that helps manage campaigns, provides recommendations, answers questions about ad performance, and assists with campaign setup through chat interface integrated into Meta Business Suite.",
+    "name": "Meta AI business assistant",
+    "tagline": "The AI assistant that works alongside you",
+    "seoTitle": "Meta AI Business Assistant: What It Does and Who Has It",
+    "seoDescription": "Meta AI business assistant is a beta chat helper in Ads Manager and Business Suite. See what it can do, how to get access and its limits.",
+    "description": "Meta AI business assistant is a chat helper inside Ads Manager, Meta Business Suite and Business Support Home. It explains ad results, recommends changes and helps fix some account problems. It is in beta and separate from Meta Business Agent, which talks to customers.",
     "logo": "https://cdn.brandfetch.io/idpKX136kp/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://www.facebook.com/business/ai/business-assistant",
@@ -1052,7 +1060,8 @@
     ],
     "pricing": "free",
     "companyType": "public",
-    "founded": 2024,
+    "profile": true,
+    "founded": 2025,
     "social": {
       "linkedin": null,
       "twitter": null
@@ -1161,9 +1170,12 @@
   {
     "id": "appsflyer-agentic-ai",
     "slug": "appsflyer-agentic-ai",
-    "name": "AppsFlyer Agentic AI",
-    "tagline": "Agentic AI for mobile marketing",
-    "description": "Agentic AI suite for mobile app marketers that provides autonomous campaign optimization, predictive analytics, and intelligent automation for user acquisition, attribution, and marketing measurement across the mobile app ecosystem.",
+    "name": "AppsFlyer Agentic AI Suite",
+    "tagline": "Put AI to work across your marketing",
+    "seoTitle": "AppsFlyer Agentic AI Suite: Cost, Agents and Limits",
+    "seoDescription": "What the AppsFlyer Agentic AI Suite does, what it costs, which agents need paid add-ons, what is still in beta, and if it is worth it for a growing app.",
+    "priceFrom": "From $0.07 per conversion",
+    "description": "AppsFlyer's Agentic AI Suite adds an AI assistant, ready-made agents and an MCP server to its mobile ad measurement platform. It reads your AppsFlyer data, explains changes and suggests next steps, and anything it creates or edits needs your approval. There is no separate price: AppsFlyer charges $0.07 per conversion after a free allowance, and some agents need paid add-ons.",
     "logo": "https://cdn.brandfetch.io/idfRPs1zxg/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://www.appsflyer.com/products/agentic-ai/",
@@ -1171,15 +1183,16 @@
     "subcategory": "attribution",
     "useCases": [
       "attribution",
-      "campaign-automation",
-      "reporting"
+      "reporting",
+      "ai-agents"
     ],
-    "pricing": "enterprise",
+    "pricing": "usage-based",
     "companyType": "private",
-    "founded": 2023,
+    "profile": true,
+    "founded": 2025,
     "social": {
-      "linkedin": "https://www.linkedin.com/company/appsflyer/",
-      "twitter": null
+      "linkedin": "https://www.linkedin.com/company/appsflyerhq/",
+      "twitter": "https://twitter.com/AppsFlyer"
     }
   },
   {
@@ -1385,21 +1398,26 @@
   {
     "id": "ppc-io-mcp",
     "slug": "ppc-io-mcp",
-    "name": "PPC.io Google Ads MCP",
-    "tagline": "Google Ads MCP server for AI agents",
-    "description": "MCP server implementation for Google Ads developed by PPC.io that enables conversational access to Google Ads data through Model Context Protocol, allowing AI agents to query campaign performance and metrics through standardized interfaces.",
+    "name": "PPC.io MCP (Postclick)",
+    "tagline": "Give your AI a landing page expert",
+    "seoTitle": "PPC.io MCP (Postclick): What It Does, Pricing and Limits",
+    "seoDescription": "PPC.io's MCP server audits and builds landing pages from Claude or ChatGPT. It does not connect to Google Ads. See prices, access and limits.",
+    "priceFrom": "From $40/mo",
+    "description": "PPC.io's MCP server lets AI assistants such as Claude and ChatGPT audit, rewrite and build landing pages through its Postclick tool. It does not connect to a Google Ads account. The first page audit is free.",
     "logo": "https://cdn.brandfetch.io/idTG1CmA1t/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
-    "website": "https://ppc.io/blog/google-ads-mcp",
-    "category": "measure",
-    "subcategory": "analytics",
+    "website": "https://ppc.io/postclick/mcp",
+    "category": "create",
+    "subcategory": "landing-pages",
     "useCases": [
-      "reporting",
-      "attribution"
+      "landing-pages",
+      "competitive-analysis",
+      "ai-agents"
     ],
-    "pricing": "free",
+    "pricing": "freemium",
     "companyType": "startup",
-    "founded": 2024,
+    "profile": true,
+    "founded": null,
     "social": {
       "linkedin": "https://www.linkedin.com/company/ppc-io/",
       "twitter": null
@@ -1520,24 +1538,30 @@
   {
     "id": "nex-ad",
     "slug": "nex-ad",
-    "name": "Nex.ad",
-    "tagline": "AI-powered programmatic advertising",
-    "description": "Programmatic advertising platform that combines human expertise with AI-powered optimization for display, video, and native advertising campaigns, providing automated bidding, creative optimization, and performance analytics for digital advertisers.",
-    "logo": "https://cdn.brandfetch.io/id9paZ8Dd8/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
+    "name": "Nexad",
+    "tagline": "We build AI that runs your marketing",
+    "seoTitle": "Nexad (nex.ad): Soku AI, Pricing and What Changed",
+    "seoDescription": "Nexad, at nex.ad, now makes Soku AI, an agent that runs Google, Meta, TikTok and ChatGPT ads. See plans, data risks and similarly named companies.",
+    "priceFrom": "From $19/mo",
+    "description": "Nexad is the company behind Soku AI, an AI agent that reports on, creates and manages ads on Google, Meta, TikTok and ChatGPT. It started as an ad network for AI apps and has since moved to this product. There is a free plan, and paid plans start at $19 a month.",
+    "logo": "https://www.google.com/s2/favicons?domain=nex.ad&sz=128",
     "screenshot": null,
-    "website": "https://www.nex.ad/",
+    "website": "https://nex.ad/",
     "category": "activate",
-    "subcategory": "ai-ad-platforms",
+    "subcategory": "campaign-management",
     "useCases": [
       "campaign-automation",
-      "ad-creative"
+      "ad-creative",
+      "ai-agents",
+      "reporting"
     ],
-    "pricing": "enterprise",
-    "companyType": "private",
-    "founded": 2020,
+    "pricing": "freemium",
+    "companyType": "startup",
+    "profile": true,
+    "founded": null,
     "social": {
-      "linkedin": "https://www.linkedin.com/company/nex-ad/",
-      "twitter": null
+      "linkedin": "https://www.linkedin.com/company/nexadhq",
+      "twitter": "https://x.com/nexadhq"
     }
   },
   {
@@ -1614,20 +1638,19 @@
   {
     "id": "koah-labs",
     "slug": "koah-labs",
-    "name": "Koah Labs",
-    "tagline": "AI marketing automation and customer engagement",
-    "description": "AI-powered marketing automation platform that combines conversational AI with workflow automation to help businesses optimize customer engagement, lead nurturing, and campaign performance through intelligent automation and data-driven insights.",
+    "name": "Koah",
+    "tagline": "The ad network built for AI",
+    "description": "Koah is an ad network for AI apps. Advertisers use it to show sponsored messages inside AI chats, matched to what the person is asking about. Makers of AI apps add its code to earn money from those ads. Pricing is not published.",
     "logo": "https://cdn.brandfetch.io/idbrI5Z0Py/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://www.koahlabs.com/",
     "category": "activate",
-    "subcategory": "campaign-management",
+    "subcategory": "ai-ad-platforms",
     "useCases": [
-      "campaign-automation",
-      "chatbots",
-      "personalization"
+      "ai-native-media",
+      "campaign-automation"
     ],
-    "pricing": "subscription",
+    "pricing": "unknown",
     "companyType": "startup",
     "founded": 2022,
     "social": {
@@ -2198,12 +2221,14 @@
     "slug": "pomelli-google",
     "name": "Pomelli by Google Labs",
     "tagline": "Easily generate on-brand content for your business",
-    "description": "Pomelli is a free Google Labs experiment that makes marketing content for small and medium-sized businesses. It reads your website to build a profile of your brand, called Business DNA, then suggests campaigns and creates images and videos to download for social media. Google added an agent, brand books and a website builder in May 2026. It works in English only, for users aged 18 and over in supported countries, and Google says each user can create several hundred images and videos.",
+    "seoTitle": "Google Pomelli: What It Is, Is It Free, and Limits",
+    "seoDescription": "Pomelli is a free Google Labs AI tool that makes on-brand posts, photos and videos. See how Business DNA works, countries, limits and who owns the output.",
+    "description": "Pomelli is a free Google Labs experiment that makes marketing content for small and medium-sized businesses. It builds a profile of your brand from your website, then creates campaigns, product photos, short videos, brand books and simple websites. It works in English only, for users aged 18 and over, and Google caps use at several hundred images and videos.",
     "logo": "https://cdn.brandfetch.io/id6O2oGzv-/w/400/h/400/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&t=1731911483528",
     "screenshot": null,
     "website": "https://labs.google.com/pomelli/about/",
     "category": "create",
-    "subcategory": "copywriting-seo",
+    "subcategory": "ad-creative",
     "useCases": [
       "social-content",
       "image-generation",
@@ -2211,7 +2236,8 @@
       "landing-pages"
     ],
     "pricing": "free",
-    "companyType": "established",
+    "companyType": "public",
+    "profile": true,
     "founded": 2025,
     "social": {
       "linkedin": null,
@@ -2388,21 +2414,24 @@
   {
     "id": "criteo-mcp-server",
     "slug": "criteo-mcp-server",
-    "name": "Criteo MCP Server",
-    "tagline": "For the love of commerce.",
-    "description": "Criteo MCP Server is a Model Context Protocol implementation that enables AI assistants and agents to interact with Criteo's advertising and commerce platform APIs. The server provides tools for managing advertising campaigns, accessing commerce data, and leveraging Criteo's commerce intelligence through standardized MCP protocols, making it easier to integrate Criteo's advertising capabilities into AI-powered workflows.",
+    "name": "Criteo MCP",
+    "tagline": "Connect an approved AI environment to Criteo through the Model Context Protocol.",
+    "seoTitle": "Criteo MCP: What It Does, Access, Cost and Limits",
+    "seoDescription": "Criteo MCP links Claude and ChatGPT to Criteo retail media data. See which servers exist, what they can change, how to get access and what is in beta.",
+    "description": "Criteo MCP connects AI apps such as Claude and ChatGPT to Criteo data. The retail media server reports on campaigns, keywords and share of voice but cannot create or change campaigns, and separate servers cover audience briefs and product help. It is in closed beta, access goes through a Criteo representative, and no price is published.",
     "logo": "https://www.criteo.com/wp-content/themes/criteo2017/img/criteo-logo-orange.svg",
     "screenshot": null,
-    "website": "https://www.criteo.com/",
-    "category": "activate",
-    "subcategory": "shopping-assistants",
+    "website": "https://developers.criteo.com/mcp/docs/criteos-model-context-protocol-mcp",
+    "category": "measure",
+    "subcategory": "analytics",
     "useCases": [
-      "agentic-commerce",
-      "campaign-automation",
-      "personalization"
+      "reporting",
+      "audience-discovery",
+      "agentic-commerce"
     ],
-    "pricing": "free",
+    "pricing": "unknown",
     "companyType": "public",
+    "profile": true,
     "founded": null,
     "social": {
       "linkedin": "https://www.linkedin.com/company/criteo",
@@ -2511,8 +2540,10 @@
     "id": "thrad",
     "slug": "thrad",
     "name": "Thrad",
-    "tagline": "Building bullet proof Marketing For the AI Era",
-    "description": "Thrad is a performance marketing platform that integrates ads into live AI conversations. It enables chatbots to act as brand ambassadors and serves ads contextually within user interactions, aiming to outperform traditional ad formats with highly engaging ad experiences and improved click-through rates.",
+    "tagline": "The DSP and SSP for LLMs",
+    "seoTitle": "Thrad (thrad.ai): Ads in AI Chats, Pricing and Privacy",
+    "seoDescription": "What Thrad is, how its ads in ChatGPT and other AI apps work, what it costs, and where its privacy claims and developer docs disagree.",
+    "description": "Thrad is an advertising platform that places paid ads in AI chat apps. It says it covers ChatGPT as well as its own network of apps. Advertisers pay per click or per 1,000 views through an auction, with no minimum on self-serve. Makers of AI apps can show the ads and earn a share of the revenue.",
     "logo": "https://framerusercontent.com/images/gPH6ltgXqaTwN2paE8Z0YjlzRQY.jpeg?width=200&height=200",
     "screenshot": null,
     "website": "https://www.thrad.ai/",
@@ -2520,15 +2551,16 @@
     "subcategory": "ai-ad-platforms",
     "useCases": [
       "ai-native-media",
-      "chatbots",
+      "campaign-automation",
       "personalization"
     ],
-    "pricing": "performance",
+    "pricing": "usage-based",
     "companyType": "startup",
-    "founded": null,
+    "profile": true,
+    "founded": 2025,
     "social": {
-      "linkedin": "https://www.linkedin.com/company/thrads/",
-      "twitter": "https://x.com/thrad_ai?s=11"
+      "linkedin": "https://www.linkedin.com/company/thrad-ai",
+      "twitter": "https://x.com/Thrad_ai"
     }
   },
   {
@@ -2714,7 +2746,7 @@
       "reporting"
     ],
     "pricing": "enterprise",
-    "companyType": "enterprise",
+    "companyType": "public",
     "founded": 2011,
     "social": {
       "linkedin": "https://www.linkedin.com/company/toast-inc",
@@ -2830,25 +2862,28 @@
     "id": "claude-plugins",
     "slug": "claude-plugins",
     "name": "Claude Plugins",
-    "tagline": "Official plugin ecosystem for Claude Code & Cowork",
-    "description": "Anthropic's official plugin system for Claude Code, Cowork, and related Claude products. Plugins bundle MCP servers, skills, and tools into installable units, and are quickly becoming a core distribution channel for marketing-focused Claude tooling.",
+    "tagline": "Bring the tools you already use into every Claude conversation",
+    "seoTitle": "Claude Plugins: How They Work, Plans and Safety",
+    "seoDescription": "Claude plugins for marketers: how they differ from skills, connectors and extensions, where they work, how to add one, and what to check for safety.",
+    "description": "Plugins are packages that add skills, connectors, commands and helper agents to Claude in one step. They work in Claude chat, Cowork and Claude Code. Anthropic makes some, including a free marketing plugin, and other companies and developers make most of the rest.",
     "logo": null,
     "screenshot": null,
-    "website": "https://claude.com/marketplace/plugins/marketing",
+    "website": "https://claude.com/marketplace/plugins",
     "category": "general",
     "subcategory": null,
     "useCases": [
       "ai-agents",
       "workflow-automation",
-      "ai-native-media"
+      "seo-content"
     ],
     "pricing": "free",
     "companyType": "private",
+    "profile": true,
     "founded": 2025,
     "social": {
       "linkedin": "https://www.linkedin.com/company/anthropicresearch",
       "twitter": "https://x.com/AnthropicAI",
-      "github": null
+      "github": "https://github.com/anthropics/claude-plugins-official"
     }
   },
   {
@@ -2963,56 +2998,63 @@
     "slug": "corey-haines-marketingskills",
     "name": "Marketing Skills by Corey Haines",
     "tagline": "Marketing skills for Claude Code and AI agents — CRO, copywriting, SEO, analytics, growth engineering",
-    "description": "40+ markdown-based skills for conversion optimization, content creation, SEO, paid advertising, analytics, and growth engineering. Built by Corey Haines of Conversion Factory (agency) and Swipe Files (newsletter). Related product: Magister, an autonomous AI CMO using these skills. MIT licensed.",
+    "seoTitle": "Corey Haines' Marketing Skills: 53 Free AI Skills",
+    "seoDescription": "What Corey Haines' 53 free marketing skills for Claude Code, Codex and Cursor cover, how to install them, who pays for the library, and the limits.",
+    "description": "A free, open-source library of 53 marketing skills for AI assistants such as Claude Code, Codex and Cursor. It covers copywriting, SEO, conversion, paid ads, email, pricing and launches. Corey Haines, who runs the agency Conversion Factory, maintains it with money from sponsors and partners.",
     "logo": "/logos/corey-haines-marketingskills.png",
     "screenshot": null,
-    "website": "https://github.com/coreyhaines31/marketingskills",
+    "website": "https://marketing-skills.com/",
     "category": "general",
     "subcategory": null,
     "useCases": [
       "seo-content",
       "ad-creative",
-      "reporting",
+      "landing-pages",
+      "email-marketing",
       "ai-agents"
     ],
     "pricing": "free",
     "companyType": "indie",
+    "profile": true,
     "founded": 2026,
     "social": {
       "linkedin": null,
       "twitter": null,
       "github": "https://github.com/coreyhaines31/marketingskills",
       "authorName": "Corey Haines",
-      "authorLinkedin": null,
-      "authorTwitter": null,
+      "authorLinkedin": "https://linkedin.com/in/corey-haines",
+      "authorTwitter": "https://x.com/coreyhainesco",
       "authorGithub": "https://github.com/coreyhaines31"
     }
   },
   {
     "id": "gooseworks",
     "slug": "gooseworks",
-    "name": "Gooseworks",
-    "tagline": "AI Coworkers That Run Your GTM",
-    "description": "YC-backed startup offering autonomous \"Goose\" AI coworkers, each with their own filesystem, mailbox, and memory. Unlike chat-only assistants, Geese run GTM workflows end-to-end: SEO management, content creation at scale, lead gen, outbound campaigns, competitor research, and email sequencing. Communication happens via Slack, Telegram, WhatsApp, email, or the web app. Companion repo goose-skills is a public library of GTM skills for Claude Code, Codex, and Cursor.",
+    "name": "GooseWorks",
+    "tagline": "Your proactive revenue agent",
+    "seoTitle": "GooseWorks Goose: What It Does, Pricing and Limits",
+    "seoDescription": "GooseWorks now makes Goose, an AI agent that watches online stores for lost sales. What it checks, what it can change, how pricing works and free options.",
+    "description": "GooseWorks makes Goose, an AI agent that watches an online store for lost sales. It reads your ads, store and email accounts each day, flags problems such as ads for sold-out products or emails that stopped sending, and estimates what each one costs you. Pricing is by quote. A separate creative agent makes static and video ads, and its marketing skills for AI assistants are open source.",
     "logo": "/logos/gooseworks.png",
     "screenshot": null,
     "website": "https://gooseworks.ai",
-    "category": "activate",
-    "subcategory": "campaign-management",
+    "category": "plan",
+    "subcategory": "ai-assistants",
     "useCases": [
       "ai-agents",
-      "outreach",
-      "seo-content",
-      "workflow-automation",
-      "campaign-automation"
+      "reporting",
+      "ad-creative",
+      "video-generation",
+      "competitive-analysis"
     ],
-    "pricing": "freemium",
+    "pricing": "enterprise",
     "companyType": "startup",
-    "founded": 2025,
+    "profile": true,
+    "founded": 2022,
     "social": {
       "linkedin": "https://www.linkedin.com/company/gooseworks-ai",
-      "twitter": "https://x.com/notaigoose",
-      "github": "https://github.com/athina-ai/goose-skills"
+      "twitter": "https://x.com/GooseworksAI",
+      "github": "https://github.com/gooseworks-ai/goose-skills"
     }
   },
   {
