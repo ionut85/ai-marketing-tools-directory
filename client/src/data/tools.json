@@ -74,8 +74,11 @@
     "id": "ask-bosco",
     "slug": "ask-bosco",
     "name": "ASK BOSCO",
-    "tagline": "AI analytics for better reporting and forecasting",
-    "description": "AI-powered reporting and forecasting platform for retailers and agencies that unifies performance marketing data across channels, provides budget allocation recommendations, and delivers predictive analytics with 96% accuracy for media spend optimization.",
+    "tagline": "AI marketing analytics that shows what's driving profit",
+    "seoTitle": "ASK BOSCO: What It Is, Pricing and the 96% Claim",
+    "seoDescription": "What ASK BOSCO does for retailers and agencies, how its ad budget forecasting works, what the Shopify app costs, who owns it, and its accuracy claim.",
+    "priceFrom": "From $199/mo (Shopify app)",
+    "description": "ASK BOSCO is a reporting and ad budget forecasting tool for online retailers and marketing agencies. It brings shop, ad and analytics data together, answers questions in plain English and suggests how to split a budget between channels. The Shopify app has a free plan and a $199 a month launch offer; the web platform is priced by quote.",
     "logo": "https://cdn.brandfetch.io/id5ybZSOkb/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://askbosco.io/",
@@ -84,13 +87,14 @@
     "useCases": [
       "reporting",
       "attribution",
-      "campaign-automation"
+      "competitive-analysis"
     ],
-    "pricing": "subscription",
+    "pricing": "freemium",
     "companyType": "private",
+    "profile": true,
     "founded": 2020,
     "social": {
-      "linkedin": "https://www.linkedin.com/company/ask-bosco/",
+      "linkedin": "https://www.linkedin.com/company/askbosco/",
       "twitter": "https://x.com/AskBOSCOai"
     }
   },
@@ -382,7 +386,7 @@
     "id": "viant-ai",
     "slug": "viant-ai",
     "name": "ViantAI",
-    "tagline": "World's first fully autonomous ad platform",
+    "tagline": "The first fully autonomous ad platform for the open internet",
     "description": "First fully autonomous advertising platform and programmatic DSP that creates data-driven media plans across CTV, mobile, desktop, streaming audio, and DOOH in seconds using AI-powered automation for campaign planning, bidding, optimization, and execution.",
     "logo": "https://cdn.brandfetch.io/id8N_aJ3du/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
@@ -476,23 +480,26 @@
     "id": "swydo",
     "slug": "swydo",
     "name": "Swydo",
-    "tagline": "Marketing reporting platform for agencies",
-    "description": "Marketing reporting and monitoring platform for agencies that automates client reporting, provides real-time dashboards, and streamlines workflow management for digital marketing performance data across multiple channels.",
+    "tagline": "Simple reporting & monitoring for agencies",
+    "seoTitle": "Swydo pricing, integrations and support explained",
+    "seoDescription": "Swydo costs from €29 a month for Connect or €69 for Pro, with 10 data sources included. See extra source prices, integrations, support and cancelling.",
+    "priceFrom": "From €29/mo (reports from €69/mo)",
+    "description": "Swydo is client reporting software for marketing agencies. It turns data from 41+ ad, search and social platforms into branded reports, dashboards and scheduled emails, priced by the number of connected accounts. A cheaper plan, Connect, only feeds client data to AI tools and other software.",
     "logo": "https://cdn.brandfetch.io/idTJ9Y_VlW/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://www.swydo.com/",
     "category": "measure",
     "subcategory": "analytics",
     "useCases": [
-      "reporting",
-      "attribution"
+      "reporting"
     ],
     "pricing": "subscription",
     "companyType": "private",
-    "founded": 2019,
+    "profile": true,
+    "founded": 2011,
     "social": {
       "linkedin": "https://www.linkedin.com/company/swydo/",
-      "twitter": null
+      "twitter": "https://x.com/swydo"
     }
   },
   {
@@ -736,8 +743,10 @@
     "id": "bluefish-ai",
     "slug": "bluefish-ai",
     "name": "Bluefish AI",
-    "tagline": "AI marketing platform for the agentic era",
-    "description": "AI marketing platform for Fortune 500 brands providing GEO (Generative Engine Optimization) to gain visibility and control over brand presence in AI assistants, analyzing millions of AI responses and delivering daily optimization recommendations ranked by impact.",
+    "tagline": "The Agentic Marketing Platform for the Fortune 500",
+    "seoTitle": "Bluefish AI: pricing, features and data terms",
+    "seoDescription": "What Bluefish AI does, why it publishes no prices, how its source analytics work, and what its terms say about your data. Checked December 2026.",
+    "description": "Bluefish AI, now branded Bluefish, shows large companies how AI assistants such as ChatGPT and Gemini describe their brand, which pages shape those answers, and what to change. It also checks AI claims for accuracy and suggests content and ad tactics. It is sold to enterprises through a sales team, and no prices are published.",
     "logo": "https://cdn.brandfetch.io/idulhWkJti/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://www.bluefishai.com/",
@@ -749,9 +758,10 @@
     ],
     "pricing": "enterprise",
     "companyType": "private",
-    "founded": 2023,
+    "profile": true,
+    "founded": 2024,
     "social": {
-      "linkedin": "https://www.linkedin.com/company/bluefishai/",
+      "linkedin": "https://www.linkedin.com/company/bluefish-ai/",
       "twitter": null
     }
   },
@@ -1071,11 +1081,13 @@
     "id": "amazon-ads-agent",
     "slug": "amazon-ads-agent",
     "name": "Amazon Ads Agent",
-    "tagline": "AI agent for Amazon advertising",
-    "description": "AI-powered advertising agent announced at Unboxed 2025 that helps Amazon advertisers optimize campaigns, generate insights, and manage advertising operations through conversational AI interface, streamlining campaign management for sellers and brands.",
+    "tagline": "An AI marketing assistant from Amazon Ads",
+    "seoTitle": "Amazon Ads Agent: What It Does, Access and Cost",
+    "seoDescription": "Amazon Ads Agent is Amazon's renamed ad platform and the AI chat agent inside it. See what the agent does, who can use the beta, and what it costs.",
+    "description": "Amazon Ads Agent is the new name of Amazon's ad-buying platform, and of the AI chat agent inside it. The agent plans, builds, changes and reports on Amazon campaigns from plain-language requests, and you approve changes before they apply. The agent is in closed beta for eligible advertisers.",
     "logo": "https://cdn.brandfetch.io/idawOgYOsG/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
-    "website": "https://advertising.amazon.com/resources/whats-new/unboxed-2025-introducing-ads-agent",
+    "website": "https://advertising.amazon.com/solutions/products/ads-agent",
     "category": "plan",
     "subcategory": "ai-assistants",
     "secondaryCategories": [
@@ -1086,14 +1098,17 @@
     ],
     "useCases": [
       "campaign-automation",
-      "reporting"
+      "reporting",
+      "audience-discovery",
+      "ai-agents"
     ],
-    "pricing": "free",
+    "pricing": "unknown",
     "companyType": "public",
-    "founded": 2024,
+    "profile": true,
+    "founded": 2025,
     "social": {
-      "linkedin": null,
-      "twitter": null
+      "linkedin": "https://www.linkedin.com/showcase/amazonadvertising/",
+      "twitter": "https://twitter.com/AmazonAds/"
     }
   },
   {
@@ -1256,8 +1271,11 @@
     "id": "funnel-io",
     "slug": "funnel-io",
     "name": "Funnel.io",
-    "tagline": "Marketing data hub for centralized reporting",
-    "description": "Marketing data hub that automatically collects, prepares, and stores marketing data from 500+ platforms, enabling centralized reporting, custom dashboards, and data exports to BI tools or data warehouses for analysis.",
+    "tagline": "The marketing data foundation your teams can rely on",
+    "seoTitle": "Funnel.io pricing model: plans and Flexpoints explained",
+    "seoDescription": "What Funnel.io is and how it charges: plans from €280 a month billed annually, a 400 Flexpoint minimum, trial limits, AI and what is not published.",
+    "priceFrom": "From €280/mo, billed annually",
+    "description": "Funnel.io collects marketing data from ad, analytics, shop and sales platforms, cleans it, and sends it to spreadsheets, dashboards or a data warehouse. You pay for a plan plus Flexpoints, its unit of capacity. An AI assistant and an MCP server are included on all plans.",
     "logo": "https://cdn.brandfetch.io/idT8V0r6MR/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://funnel.io/",
@@ -1269,7 +1287,8 @@
     ],
     "pricing": "subscription",
     "companyType": "private",
-    "founded": 2019,
+    "profile": true,
+    "founded": 2014,
     "social": {
       "linkedin": "https://www.linkedin.com/company/funnel-io/",
       "twitter": null
@@ -1279,8 +1298,8 @@
     "id": "adverity",
     "slug": "adverity",
     "name": "Adverity",
-    "tagline": "Marketing intelligence and data integration platform",
-    "description": "Enterprise marketing intelligence platform that connects 600+ data sources, automates data transformation, and provides AI-powered insights through centralized dashboards for data-driven marketing decisions at scale.",
+    "tagline": "Know which half of your marketing spend works",
+    "description": "Adverity sells two products for enterprise brands and agencies. Adverity Connect gathers marketing data from the sources a team uses. Adverity Atlas adds AI agents that answer questions about that data and act on it with the sign-off you choose.",
     "logo": "https://cdn.brandfetch.io/idkFnzvz-H/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://www.adverity.com/",
@@ -1290,12 +1309,12 @@
       "reporting",
       "attribution"
     ],
-    "pricing": "enterprise",
+    "pricing": "freemium",
     "companyType": "private",
-    "founded": 2019,
+    "founded": 2015,
     "social": {
-      "linkedin": "https://www.linkedin.com/company/adverity/",
-      "twitter": null
+      "linkedin": "https://www.linkedin.com/company/myadverity/",
+      "twitter": "https://twitter.com/myadverity"
     }
   },
   {
@@ -1303,7 +1322,7 @@
     "slug": "agencyanalytics",
     "name": "AgencyAnalytics",
     "tagline": "All-in-one marketing dashboard for agencies",
-    "description": "All-in-one marketing reporting platform for agencies that integrates 80+ marketing channels, automates client reporting, tracks SEO rankings, and monitors website uptime with white-label dashboards and custom reports.",
+    "description": "AgencyAnalytics is client reporting software for marketing agencies. It pulls data from 90+ marketing platforms into white-label reports, dashboards and a client portal. It also tracks keyword rankings and brand visibility in AI search.",
     "logo": "https://cdn.brandfetch.io/idzUDn0u-H/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://agencyanalytics.com/",
@@ -1315,7 +1334,7 @@
     ],
     "pricing": "subscription",
     "companyType": "private",
-    "founded": 2019,
+    "founded": 2010,
     "social": {
       "linkedin": "https://www.linkedin.com/company/agencyanalytics/",
       "twitter": null
@@ -1326,7 +1345,8 @@
     "slug": "improvado",
     "name": "Improvado",
     "tagline": "Marketing analytics for enterprise",
-    "description": "Enterprise marketing analytics platform that extracts data from 500+ marketing and sales sources, transforms it into analysis-ready datasets, and loads it into BI tools or data warehouses with AI-powered insights and automated reporting.",
+    "priceFrom": "From $100/mo (MCP Only)",
+    "description": "Improvado collects marketing data from 1,400+ sources, cleans it and stores it in a data warehouse for reporting, attribution and an AI agent that answers questions about it. It is built for enterprise brands and agencies. A cheaper plan, MCP Only, connects your own AI assistant to your marketing data.",
     "logo": "https://cdn.brandfetch.io/idMg5JS4mv/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://improvado.io/",
@@ -1336,9 +1356,9 @@
       "reporting",
       "attribution"
     ],
-    "pricing": "enterprise",
+    "pricing": "subscription",
     "companyType": "private",
-    "founded": 2018,
+    "founded": 2015,
     "social": {
       "linkedin": "https://www.linkedin.com/company/improvado/",
       "twitter": null
@@ -1349,6 +1369,7 @@
     "slug": "wren-ai",
     "name": "Wren AI",
     "tagline": "Text-to-SQL for business intelligence",
+    "priceFrom": "From $179/mo, billed annually",
     "description": "Open-source AI-powered SQL interface that enables natural language queries for business intelligence and marketing analytics, allowing teams to ask questions about their data without writing SQL code with support for various data warehouses.",
     "logo": "https://cdn.brandfetch.io/idQN-6af0M/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
@@ -1358,7 +1379,7 @@
     "useCases": [
       "reporting"
     ],
-    "pricing": "free",
+    "pricing": "freemium",
     "companyType": "startup",
     "founded": 2023,
     "social": {
@@ -1472,23 +1493,28 @@
   {
     "id": "posthog-max",
     "slug": "posthog-max",
-    "name": "PostHog Max",
-    "tagline": "AI product analyst for PostHog",
-    "description": "AI product analyst built into PostHog that answers questions about product analytics, user behavior, and feature usage through conversational interface, helping teams make data-driven product decisions without SQL knowledge.",
+    "name": "PostHog AI (formerly Max)",
+    "tagline": "The AI agent for your product data",
+    "seoTitle": "PostHog AI (formerly Max): What It Does and Costs",
+    "seoDescription": "PostHog Max is now PostHog AI. What PostHog is, what its AI can see and change, what credits cost, and how it differs from the PostHog MCP server.",
+    "priceFrom": "$1 per 100 AI credits",
+    "description": "PostHog AI, called Max until November 2025, is the assistant built into the PostHog analytics platform. It answers questions about your product data in plain English and can create dashboards, surveys and feature flags. Each organization gets 500 free credits a month, then pays $1 per 100 credits.",
     "logo": "https://cdn.brandfetch.io/id2veLU_gI/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://posthog.com/ai",
     "category": "measure",
     "subcategory": "analytics",
     "useCases": [
-      "reporting"
+      "reporting",
+      "ai-agents"
     ],
-    "pricing": "subscription",
+    "pricing": "usage-based",
     "companyType": "private",
-    "founded": 2023,
+    "profile": true,
+    "founded": 2020,
     "social": {
       "linkedin": "https://www.linkedin.com/company/posthog/",
-      "twitter": null
+      "twitter": "https://x.com/PostHog"
     }
   },
   {
@@ -2152,7 +2178,10 @@
     "slug": "peec-ai",
     "name": "Peec AI",
     "tagline": "AI search analytics for marketing teams",
-    "description": "Peec AI is an AI search analytics platform designed to help marketing teams track and improve brand visibility across AI platforms like ChatGPT and Perplexity. It provides comprehensive metrics including Visibility, Position, and Sentiment to enable data-driven decisions for optimizing AI search performance. Trusted by 1500+ marketing teams, Peec AI delivers actionable insights through an intuitive interface that teams actually enjoy using.",
+    "seoTitle": "Peec AI: Engines, Plans, Dashboard and Pricing (2026)",
+    "seoDescription": "What Peec AI tracks, which AI engines each plan includes, how prompts are counted, what the dashboard shows, prices from $95 a month, and the catches.",
+    "priceFrom": "From $95/mo",
+    "description": "Peec AI shows marketing teams how often AI assistants such as ChatGPT, Gemini and Perplexity mention their brand, and which sources they use. Plans start at $95 a month for 50 prompts run daily on three AI engines of your choice. Claude, Grok and DeepSeek are only on the Enterprise plan and the larger agency plans.",
     "logo": "https://www.google.com/s2/favicons?domain=peec.ai&sz=128",
     "screenshot": null,
     "website": "https://peec.ai/",
@@ -2161,11 +2190,13 @@
     "useCases": [
       "ai-visibility",
       "reporting",
-      "seo-content"
+      "seo-content",
+      "competitive-analysis"
     ],
     "pricing": "subscription",
     "companyType": "startup",
-    "founded": null,
+    "profile": true,
+    "founded": 2025,
     "social": {
       "linkedin": "https://www.linkedin.com/company/peec-ai/",
       "twitter": "https://x.com/peec_ai"
@@ -2176,19 +2207,24 @@
     "slug": "promptwatch",
     "name": "Promptwatch",
     "tagline": "Make AI Search your next revenue channel",
-    "description": "Promptwatch is an AI search visibility platform that helps businesses track and optimize their presence across AI search engines like ChatGPT, Gemini, Claude, and Perplexity. It provides real-time citation tracking, competitive intelligence, and content gap analysis to improve brand mentions in AI-generated responses. The platform enables companies to drive qualified traffic from AI search engines and maximize visibility in the emerging AI-powered search landscape.",
+    "seoTitle": "Promptwatch: What It Does, Reports, Pricing and Limits",
+    "seoDescription": "What Promptwatch does, which reports your marketing team can make on each plan, prices from $95 a month, and the monthly answer limit to check first.",
+    "priceFrom": "From $95/mo",
+    "description": "Promptwatch tracks how a brand appears in answers from ChatGPT, Gemini, Perplexity, Claude and other AI tools. It also reports on AI visits to your website and can write and publish articles. Plans start at $95 a month, but PDF, Excel and CSV reports need the $245 plan.",
     "logo": "https://www.google.com/s2/favicons?domain=promptwatch.com&sz=256",
     "screenshot": null,
     "website": "https://promptwatch.com/",
     "category": "measure",
-    "subcategory": "analytics",
+    "subcategory": "ai-visibility",
     "useCases": [
+      "ai-visibility",
       "reporting",
       "seo-content"
     ],
     "pricing": "subscription",
     "companyType": "startup",
-    "founded": null,
+    "profile": true,
+    "founded": 2025,
     "social": {
       "linkedin": "https://www.linkedin.com/company/promptwatch",
       "twitter": "https://x.com/promptwatch"
@@ -2661,25 +2697,25 @@
     "slug": "mediamint",
     "name": "MediaMint",
     "tagline": "Transforming Growth Operations with Agentic Intelligence",
-    "description": "AI-powered revenue operations company helping media companies, brands, and platforms scale. Offers Mia AI agent plus services across Media Operations, Marketing Operations, Sales Operations, Customer Success, Platform Operations, Content & Creative, and Data/AI/Engineering.",
+    "seoTitle": "MediaMint: Services, Products and Mia AI Explained",
+    "seoDescription": "MediaMint is mainly an outsourced ad operations company. See its full list of services and products, what Mia by MediaMint does, and who owns it.",
+    "description": "MediaMint is mainly a services company that runs advertising, marketing, sales and support operations for publishers, platforms, brands and agencies. Its AI product, Mia, is a set of six assistants for advertising work that MediaMint sets up and runs for clients. Pricing is not published.",
     "logo": "https://www.google.com/s2/favicons?domain=mediamint.com&sz=128",
     "screenshot": null,
     "website": "https://mediamint.com/",
-    "category": "plan",
-    "subcategory": "ai-assistants",
-    "secondaryCategories": [
-      {
-        "category": "activate",
-        "subcategory": "campaign-management"
-      }
-    ],
+    "category": "activate",
+    "subcategory": "campaign-management",
     "useCases": [
       "campaign-automation",
-      "reporting"
+      "reporting",
+      "workflow-automation",
+      "ai-agents"
     ],
     "pricing": "enterprise",
     "companyType": "established",
-    "founded": null,
+    "profile": true,
+    "agency": true,
+    "founded": 2010,
     "social": {
       "linkedin": "https://www.linkedin.com/company/mediamint/",
       "twitter": "https://x.com/media_mint"
@@ -2711,20 +2747,26 @@
     "id": "fload",
     "slug": "fload",
     "name": "Fload",
-    "tagline": "The AI Employee for Mobile Apps",
-    "description": "AI-powered mobile app management platform that consolidates data from iOS, Android, Web, Ads, and Analytics into one dashboard. Provides instant insights, 24/7 performance monitoring, anomaly detection, and actionable recommendations through a conversational AI interface. Integrates with Meta, Google Ads, GA4, TikTok, and 30+ data sources.",
+    "tagline": "Manage more apps. Without growing your team.",
+    "seoTitle": "Fload: pricing, integrations and what its AI does",
+    "seoDescription": "What Fload does for mobile apps, what it connects to, what its AI agents can change without you, and what it costs. Checked December 2026.",
+    "priceFrom": "From $49/app/mo",
+    "description": "Fload runs AI agents that improve App Store listings and keywords, manage Apple Search Ads and draft review replies for mobile apps. It connects to the app stores plus revenue, ad, attribution and analytics tools. Changes wait for approval by default, and paid plans start at $49 per app a month.",
     "logo": "https://www.google.com/s2/favicons?domain=fload.com&sz=128",
     "screenshot": null,
     "website": "https://fload.com/",
-    "category": "measure",
-    "subcategory": "analytics",
+    "category": "activate",
+    "subcategory": "campaign-management",
     "useCases": [
-      "reporting",
-      "research"
+      "campaign-automation",
+      "ai-agents",
+      "keyword-research",
+      "reporting"
     ],
-    "pricing": "enterprise",
+    "pricing": "freemium",
     "companyType": "startup",
-    "founded": null,
+    "profile": true,
+    "founded": 2025,
     "social": {
       "linkedin": "https://www.linkedin.com/company/floadapps",
       "twitter": null
