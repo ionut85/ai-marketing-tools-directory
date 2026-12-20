@@ -404,25 +404,25 @@
   {
     "id": "splitmetrics-ai",
     "slug": "splitmetrics-ai",
-    "name": "SplitMetrics AI",
-    "tagline": "AI-powered app growth platform",
-    "description": "AI-driven app store growth platform for mobile-first companies that combines ASO, Apple Ads optimization, AI bid and budget management, and market intelligence to scale user acquisition with 10x marketing efficiency.",
+    "name": "SplitMetrics Acquire",
+    "tagline": "Apple Ads optimization built to scale",
+    "description": "SplitMetrics Acquire manages Apple Ads campaigns for mobile apps. Its prediction models, called Samba AI, adjust bids and move budget across a whole portfolio toward a cost or return target, and an AI agent named Iris audits campaigns and answers questions about them. It also shows competitors' keywords, spend and custom product pages. The Starter plan is free for up to $25,000 in monthly ad spend and one user, but leaves out the bid optimization tools. Enterprise pricing is custom, and the competitor data add-on costs $500 a month.",
     "logo": "https://cdn.brandfetch.io/idy1ZYrAD3/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
-    "website": "https://splitmetrics.com/ai/",
+    "website": "https://splitmetrics.com/acquire/",
     "category": "activate",
     "subcategory": "campaign-management",
     "useCases": [
       "campaign-automation",
-      "seo-content",
-      "audience-discovery"
+      "keyword-research",
+      "competitive-analysis"
     ],
-    "pricing": "subscription",
+    "pricing": "freemium",
     "companyType": "private",
-    "founded": 2019,
+    "founded": 2015,
     "social": {
-      "linkedin": "https://www.linkedin.com/company/splitmetrics/",
-      "twitter": null
+      "linkedin": "https://www.linkedin.com/company/split-metrics/",
+      "twitter": "https://x.com/splitmetrics"
     }
   },
   {
@@ -546,7 +546,7 @@
     "slug": "boring-ads",
     "name": "Boring Ads",
     "tagline": "We help growth-obsessed brands scale profitably with ads",
-    "description": "Performance marketing agency and in-house AI technology that analyzes industry and competitive ads to find winning creative strategies, helping growth-obsessed brands scale profitably with data-driven advertising campaigns on Google and Meta.",
+    "description": "Boring Ads is a small performance marketing agency that runs Google and Meta campaigns for brands that want to scale. It uses its own AI tools to study competitor and industry ads, then turns what it finds into creative briefs. As of December 2026 its website does not load because secure connections to it fail, and we could not confirm whether the agency is still taking clients.",
     "logo": "https://cdn.brandfetch.io/idKi2Dq-oO/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://www.boringads.com/",
@@ -560,7 +560,7 @@
     "pricing": "enterprise",
     "companyType": "private",
     "agency": true,
-    "founded": 2020,
+    "founded": 2024,
     "social": {
       "linkedin": "https://www.linkedin.com/company/boringads/",
       "twitter": null
@@ -759,23 +759,22 @@
     "id": "operand",
     "slug": "operand",
     "name": "Operand",
-    "tagline": "AI to replace management consulting",
-    "description": "AI-powered consulting alternative for retail and e-commerce that analyzes data across all sources to optimize pricing, discounts, ad spend, and customer engagement, delivering verified recommendations through Slack or email with 6-figure P&L improvements.",
+    "tagline": "Ground truth research at scale",
+    "description": "Operand now works with investment firms, not marketing teams. It builds investment theses with alternative asset managers and helps transform the companies they buy, using its own models and agents to run long research projects. It was previously listed here as an AI alternative to management consulting for retailers, covering pricing, discounts and ad spend, and its website no longer mentions that product.",
     "logo": "https://cdn.brandfetch.io/idZI1pRV8E/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
-    "website": "https://www.tryoperand.com/",
-    "category": "plan",
-    "subcategory": "ai-assistants",
+    "website": "https://www.operand.com/",
+    "category": "general",
+    "subcategory": null,
     "useCases": [
-      "research",
-      "reporting"
+      "research"
     ],
     "pricing": "enterprise",
     "companyType": "startup",
     "founded": 2022,
     "social": {
       "linkedin": "https://www.linkedin.com/company/operandofficial/",
-      "twitter": null
+      "twitter": "https://x.com/operand_ai"
     }
   },
   {
@@ -860,7 +859,7 @@
     "slug": "blobr",
     "name": "Blobr",
     "tagline": "Run Google Ads like a pro with AI agents",
-    "description": "AI Google Ads expert platform that deploys over 50 specialized AI agents trained on best practices of top PPC experts to analyze accounts continuously, generate tailored weekly recommendations, and automate 80% of daily account management for agencies and advertisers.",
+    "description": "Blobr is a Paris company whose AI agents review Google Ads accounts and suggest changes to ad copy, budgets and negative keywords. It was sold to agencies and advertisers who wanted less daily account work. As of December 2026 its website does not load, and we could not confirm whether the product is still available.",
     "logo": "https://cdn.brandfetch.io/idOjWLD2Wz/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://www.blobr.io/",
@@ -870,9 +869,9 @@
       "campaign-automation",
       "reporting"
     ],
-    "pricing": "subscription",
+    "pricing": "unknown",
     "companyType": "startup",
-    "founded": 2023,
+    "founded": 2020,
     "social": {
       "linkedin": "https://www.linkedin.com/company/blobr/",
       "twitter": null
@@ -1790,12 +1789,12 @@
   {
     "id": "samba-tv-adcp",
     "slug": "samba-tv-adcp",
-    "name": "Samba TV - AdCP Server",
-    "tagline": "We create data at the heart of TV",
-    "description": "Why Samba Built the First AdCP-Native Audience Manager\nAt Samba, this mission is part of our DNA. We've spent years helping brands and publishers understand audiences through advanced first-party viewership, behavioral, and contextual data from over 50 countries and 50 million smart TVs.\nNow, by connecting that data through AdCP, we're enabling agentic AI to work with Samba insights in real time - helping marketers discover audiences, build segments, and activate campaigns with outcomes they can trust.\nToday, we're proud to showcase the Samba Audience Manager MCP Server - the first production-ready implementation of AdCP for audience intelligence.",
+    "name": "Samba Audience Manager MCP Server",
+    "tagline": "The first AdCP-native audience manager",
+    "description": "Samba, formerly Samba TV, sells TV viewing and web data for planning, targeting and measuring ads. Its Audience Manager MCP Server lets AI agents search more than 50 million TV households for viewers of a show, ad or product, then build audience segments and send them to ad-buying platforms. It is built on AdCP, an open standard for agent-run advertising, and was announced in October 2025. Samba has not published a price and invites companies to apply for its early adopter program.",
     "logo": "https://cdn.brandfetch.io/idBzFgnZJm/w/300/h/300/theme/dark/icon.png?c=1bxid64Mup7aczewSAYMX&t=1668277494027",
     "screenshot": null,
-    "website": "https://www.samba.tv/resources/adcp-the-open-standard-for-agentic-advertising",
+    "website": "https://samba.com/insights/adcp-the-open-standard-for-agentic-advertising",
     "category": "plan",
     "subcategory": "audience-intelligence",
     "useCases": [
@@ -1804,10 +1803,10 @@
     ],
     "pricing": "unknown",
     "companyType": "private",
-    "founded": null,
+    "founded": 2008,
     "social": {
-      "linkedin": "https://www.linkedin.com/company/sambatv/",
-      "twitter": null
+      "linkedin": "https://www.linkedin.com/company/sambaintel",
+      "twitter": "https://x.com/sambaintel"
     }
   },
   {
@@ -2128,7 +2127,7 @@
     "name": "Peec AI",
     "tagline": "AI search analytics for marketing teams",
     "description": "Peec AI is an AI search analytics platform designed to help marketing teams track and improve brand visibility across AI platforms like ChatGPT and Perplexity. It provides comprehensive metrics including Visibility, Position, and Sentiment to enable data-driven decisions for optimizing AI search performance. Trusted by 1500+ marketing teams, Peec AI delivers actionable insights through an intuitive interface that teams actually enjoy using.",
-    "logo": "https://img.logo.dev/peec.ai?token=live_6a1a28fd-6420-4492-aeb0-b297461d9de2&size=128&retina=false&format=png&theme=light",
+    "logo": "https://www.google.com/s2/favicons?domain=peec.ai&sz=128",
     "screenshot": null,
     "website": "https://peec.ai/",
     "category": "measure",
@@ -2342,7 +2341,7 @@
     "name": "Figma",
     "tagline": "Make anything possible, all in Figma",
     "description": "Figma is a collaborative interface design tool that allows teams to brainstorm, design, and build products together. It provides a platform for creating interactive prototypes, design systems, and sharing them across organizations, enabling seamless collaboration between designers and developers.",
-    "logo": "https://img.logo.dev/figma.com?token=live_6a1a28fd-6420-4492-aeb0-b297461d9de2&size=128&retina=false&format=png&theme=light",
+    "logo": "https://www.google.com/s2/favicons?domain=figma.com&sz=128",
     "screenshot": null,
     "website": "https://www.figma.com/",
     "category": "create",
@@ -2534,7 +2533,7 @@
     "name": "RevenueCat MCP Server",
     "tagline": "Build and grow your app business",
     "description": "The RevenueCat MCP Server is a Model Context Protocol implementation that enables developers to interact with RevenueCat's subscription management platform using natural language. It allows AI assistants to query subscription data, retrieve customer information, and analyze app revenue metrics through conversational commands.",
-    "logo": "https://www.revenuecat.com/static/logo-10968976818e28fd8eee91f66d535d9a.svg",
+    "logo": "https://www.google.com/s2/favicons?domain=revenuecat.com&sz=128",
     "screenshot": null,
     "website": "https://revenuecat.com/",
     "category": "measure",
@@ -2768,11 +2767,11 @@
     "id": "openclaw",
     "slug": "openclaw",
     "name": "OpenClaw",
-    "tagline": "Locally-running, open-source Claude-powered agent",
-    "description": "Viral open-source personal AI assistant created by Peter Steinberger. Originally released as Clawdbot in November 2025, renamed to Moltbot after an Anthropic trademark complaint, and now shipping as OpenClaw. Runs locally, bundles tools, and became a de-facto showcase for the community-built skills movement — one of the first real-world use cases for it was marketing.",
+    "tagline": "The AI that really does things",
+    "description": "OpenClaw is a free, open-source AI agent that runs on your own computer and does tasks for you, such as building a website or sending invoice reminders. You message it from its app, Telegram, Discord or Slack, and you can teach it a process by saving it as a skill. It works with several AI providers, whose own fees apply. Peter Steinberger created it in November 2025 as Clawdbot, and it became OpenClaw in January 2026. The nonprofit OpenClaw Foundation now runs the project.",
     "logo": "/logos/openclaw.png",
     "screenshot": null,
-    "website": "https://openclaw.dev",
+    "website": "https://openclaw.ai",
     "category": "general",
     "subcategory": null,
     "useCases": [
@@ -2783,8 +2782,8 @@
     "companyType": "oss",
     "founded": 2025,
     "social": {
-      "linkedin": null,
-      "twitter": null,
+      "linkedin": "https://www.linkedin.com/company/the-openclaw-foundation",
+      "twitter": "https://x.com/openclaw",
       "github": "https://github.com/openclaw",
       "authorName": "Peter Steinberger",
       "authorLinkedin": "https://www.linkedin.com/in/steipete",
@@ -3013,20 +3012,20 @@
     "id": "clawe",
     "slug": "clawe",
     "name": "Clawe",
-    "tagline": "AI agents that grow your organic traffic instead of a $10k/mo SEO agency",
-    "description": "AI-powered SEO platform with 4 autonomous agents coordinating via a task board. 15-minute cycle: keyword research → writing → landing page design → ranking optimization, with human approval before publishing. Ships 50+ pages/month vs 4-8 from a typical human agency. Built on OpenClaw by the team behind ChartDB.io, with early access from $99/mo.",
+    "tagline": "A multi-agent coordination system powered by OpenClaw",
+    "description": "Clawe is open-source software for running a team of AI agents from a shared task board. It comes with four agents built on OpenClaw: a lead, a content editor, a designer and an SEO specialist, which check for new work every 15 minutes. You host it yourself with Docker and need your own AI provider key. It was previously listed here as a paid SEO service, but as of December 2026 that website is offline, and the code has not changed since February 2026.",
     "logo": "/logos/clawe.png",
     "screenshot": null,
-    "website": "https://www.clawe.ai",
+    "website": "https://github.com/getclawe/clawe",
     "category": "create",
     "subcategory": "copywriting-seo",
     "useCases": [
       "seo-content",
-      "landing-pages",
-      "keyword-research"
+      "ai-agents",
+      "workflow-automation"
     ],
-    "pricing": "subscription",
-    "companyType": "startup",
+    "pricing": "free",
+    "companyType": "oss",
     "founded": 2026,
     "social": {
       "linkedin": null,
