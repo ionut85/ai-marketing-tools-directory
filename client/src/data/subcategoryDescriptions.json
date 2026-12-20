@@ -6,7 +6,7 @@
   },
   "audience-intelligence": {
     "title": "AI Audience Intelligence Tools",
-    "description": "AI audience intelligence tools that build segments and personas from real behavior, so you know who to reach and what to say. Compare them in the AI Marketing Index.",
+    "description": "Compare AI audience intelligence and audience research tools: who they suit, where their data comes from and what they cost, plus a simple way to research an audience.",
     "keywords": ["AI audience intelligence", "customer personas", "audience segmentation", "buyer insights"]
   },
   "competitive-analysis": {
@@ -16,7 +16,7 @@
   },
   "ai-assistants": {
     "title": "AI Marketing Assistants",
-    "description": "AI marketing assistants that pull research, audience, and campaign data together and help you plan and act. Compare the best options in the AI Marketing Index.",
+    "description": "Compare AI marketing assistants and agents for ads, reporting, content and online stores: what each one does, what it costs, and whether it changes things by itself.",
     "keywords": ["AI marketing assistant", "marketing copilot", "AI marketing agent", "planning assistant"]
   },
   "ad-creative": {
@@ -51,7 +51,7 @@
   },
   "ai-ad-platforms": {
     "title": "AI Ad Platforms",
-    "description": "Autonomous ad platforms that handle targeting, bidding, and budget across networks with minimal manual setup.",
+    "description": "Compare AI ad platforms for buying search, social, display, TV and AI chat ads. See what each one runs, who it suits, and which publish a price or a minimum spend.",
     "keywords": ["autonomous ad buying", "AI media buying platform", "programmatic ad automation", "ROAS optimization tools"]
   },
   "shopping-assistants": {
@@ -71,7 +71,7 @@
   },
   "ai-visibility": {
     "title": "GenAI Visibility Tools",
-    "description": "Track whether and how your brand appears inside AI-generated answers from ChatGPT, Perplexity, Claude, and Google AI Overviews.",
+    "description": "GenAI visibility tools show whether ChatGPT, Perplexity, Gemini, Claude and Google's AI answers mention your brand. Compare tools, prices and free plans.",
     "keywords": ["GenAI visibility", "GEO", "generative engine optimization", "AI search visibility", "brand mentions in AI"]
   }
 }

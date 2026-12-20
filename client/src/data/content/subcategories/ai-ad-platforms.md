@@ -1,31 +1,80 @@
-## What AI ad platforms do
+## What an AI ad platform is
 
-AI ad platforms run paid advertising autonomously or semi-autonomously, handling creative selection, targeting, bidding, and budget across networks with minimal manual setup. Unlike campaign management tools that sit above existing ad platforms and orchestrate them, many AI ad platforms are the buying layer itself, or a tightly coupled optimization engine that makes media-buying decisions directly rather than coordinating decisions made elsewhere.
+An AI ad platform uses AI to plan, buy or improve advertising with less manual work. You set a goal and a budget. The platform then helps decide who sees the ad, where it runs and how much to bid.
 
-The defining feature is end-to-end paid execution. You give the platform a goal and a budget, and it decides who sees which ad, on which network, and at what price, without a media buyer manually building out every ad set. That is a meaningfully different promise than a tool that helps you manage campaigns you have already built. It is closer to handing over the buying decision entirely, within the goal you set, than to getting a smarter dashboard.
+The name covers three different things, and buying the wrong one is an easy mistake:
 
-## Who uses them and why
+- **AI media buyers** run ads in the Google, Meta and other accounts you already have.
+- **Ad networks for AI chats** place your ads next to answers in ChatGPT and other AI apps.
+- **Programmatic platforms and standards** let AI agents buy TV, web and app ads through automated auctions and deals.
 
-A lean ecommerce or DTC team without a dedicated media buyer is the clearest fit. They set a target CPA or ROAS, connect their store and ad accounts, and let the system run always-on acquisition: testing creatives, shifting spend toward whatever is winning, and pruning what is not, without a person manually rebuilding campaigns every week. For a small team, this is often the only realistic way to run paid media at a scale the business can sustain.
+## AI ad platforms compared
 
-Larger performance teams use these platforms for specific programs where speed of iteration matters more than manual control, letting the platform handle constant creative testing and bid adjustment while the team focuses on strategy, offer, and what happens after the click. In both cases, the appeal is the same: the platform absorbs the operational grind of running paid media so the team does not have to scale headcount alongside spend.
+Prices come from each vendor's own pages, checked on 20 December 2026. We haven't run these platforms side by side.
 
-## What to look for
+### AI media buyers
 
-- Which networks and inventory the platform actually buys across, since coverage varies and a platform strong on one network may have thin reach on another.
-- Optimization objectives it supports, such as CPA, ROAS, or custom events, and how directly you can steer them versus how much control the platform keeps to itself.
-- Creative testing depth: some platforms generate and rotate creative variants themselves, while others only optimize delivery of creative you upload, which is a meaningfully different level of automation.
-- Spend transparency and fee structure, specifically whether the platform takes a markup on media spend or charges a clean management fee, since that changes your real cost significantly.
-- Brand-safety and exclusion controls, so autonomous spend does not end up on placements or contexts that damage the brand.
+| Platform | What it does | Price | Who approves changes |
+| --- | --- | --- | --- |
+| [Maxma](/tools/maxma) | Runs campaigns on Google, Meta, TikTok, LinkedIn and more, and makes ads and landing pages | From $99 a month, plus usage credits | You, for every change to a live ad account |
+| [Ryze AI](/tools/ryze-ai) | Launches and manages campaigns on nine ad platforms | From $89 a month | Not by default in its chat. You can switch approvals on |
+| [GoMarble](/tools/gomarble) | Agents watch ad accounts and prepare changes | From $139 a month, or $399 to make changes | You |
+| [Albert](/tools/albert-ai) | Runs search and social campaigns, plus display, video, audio and streaming TV | Quote only. Its form starts at $100,000 a year in ad budget | You approve the media plan for its display and TV product |
+| [Pixis](/tools/pixis) | An assistant for ad performance, plus a separate tool for making ads | Quote only for both | Ask in the demo |
 
-## How it fits into Activate
+### Ads inside AI chats
 
-AI ad platforms sit at the most autonomous end of Activate. Where campaign management tools coordinate decisions across platforms you still technically control, AI ad platforms make the buying decision themselves, which means less day-to-day manual work but also less granular control over any individual decision. Teams choose this subcategory when they want paid media to run largely on its own against a clear target, rather than when they want a tool that helps a media buyer work faster.
+| Platform | What it does | Price |
+| --- | --- | --- |
+| [Thrad](/tools/thrad) | Buys ads in ChatGPT and in its own network of AI apps | No minimum on self-serve. Managed service from $10,000 a month |
+| [Koah](/tools/koah-labs) | Ad network for AI apps, matched to what the person is asking | Not published |
+| [Velocity](/tools/velocity-io) | Ad network and auction for AI apps. Writes a version of the ad for each chat | Not published |
+
+If you already run ChatGPT ads, [HYPD OpenAI Ads MCP](/tools/hypd-openai-ads-mcp) (our tool) is a free, open-source way to read the results in an AI assistant. It can't buy or change ads.
+
+### Programmatic platforms and agents
+
+| Platform | Who it is for | Price |
+| --- | --- | --- |
+| [Viant](/tools/viant-ai) | Advertisers and agencies buying streaming TV, web, audio and outdoor ads | Not on its product page |
+| [Apostra, formerly Scope3](/tools/buyer-agent-scope3) | Brands that want AI agents to buy across many media owners | $5 per unit of completed work |
+| [PubMatic MCP](/tools/pubmatic-mcp) | Publishers and buyers who already use PubMatic | Not published |
+| [TeknaLab](/tools/teknalab-ai) | Buying TV, radio, outdoor and digital ads from a written brief | Not published |
+| [Prebid Sales Agent](/tools/prebid-salesagent) | Publishers who want to sell to AI agents | Free, open source |
+
+## Which type do you need?
+
+| Your situation | Start here |
+| --- | --- |
+| Small business advertising on Google or Meta | The free assistant in your ad account: [Ask Advisor](/tools/google-ads-advisor) or [Meta's](/tools/meta-business-assistant) |
+| Running ads on three or more platforms with a small team | An AI media buyer with approvals switched on |
+| You want to appear while people use ChatGPT | Ads inside AI chats |
+| You buy TV, audio or display at scale | A programmatic platform |
+| You are a publisher | A sales agent, or PubMatic if you already use it |
+
+## What to check before you hand over a budget
+
+- **Approval.** Ask what the platform can change without asking you. Look for a setting, not a promise.
+- **Spending limits.** Set a daily limit in the ad account itself as well. It still holds if the AI makes a mistake.
+- **The full price.** Some charge a monthly fee, some a share of ad spend, and many add credits. Ask for the cost at your budget.
+- **Who owns the account.** Campaigns should run in your own ad accounts, so the history stays with you if you leave.
+- **How to stop it.** Cancelling a tool may not pause the ads it started. Ryze AI tells customers to pause campaigns first.
+- **Proof.** Claims such as Viant's "up to 42% lower CPMs" are the vendor's own. Test on a small budget and judge it by sales, not clicks.
+
+## What "agentic" and "autonomous" advertising mean
+
+**Autonomous advertising** means software makes and carries out decisions within limits you set. How far that goes varies a lot. Most platforms here still ask a person to approve a plan or a change.
+
+**Agentic advertising** means AI agents do the work, often by dealing with other companies' agents. A buyer's agent asks a publisher's agent what is for sale, agrees a price and books it. This needs shared rules. The main open standards are [AdCP](/tools/adcp) and the IAB Tech Lab's work, including [ARTF](/tools/iab-artf-v1). Both are young, so ask any vendor for a live example.
 
 ## Frequently asked questions
 
-**Is an AI ad platform the same thing as a campaign management tool?** No. Campaign management tools sit above platforms like Google Ads or Meta and orchestrate decisions across them. AI ad platforms are often the buying layer itself, making the media-buying decision directly rather than coordinating a decision made on someone else's platform.
+**What is the best AI advertising platform?** It depends on where you advertise. For Google and Meta with approval on every change, look at Maxma or GoMarble. For ads inside AI chats, look at Thrad, which publishes the most detail. For TV and display at scale, look at Viant or Albert.
 
-**Can a small team really run paid media without a dedicated buyer?** That is the core use case for this subcategory. A lean team sets a target CPA or ROAS, connects accounts, and lets the platform handle creative testing, bid adjustment, and budget shifts that would otherwise require a person doing it manually every day.
+**Where can I buy an AI platform that automates ad content creation and scheduling?** [Crumbless](/tools/crumbless-ai) plans and makes posts and videos, then publishes them once you say yes, from £199 a month. Maxma makes ads and runs the campaigns, from $99 a month plus credits. Both sell from their own websites.
 
-**What should I check before handing over spend to an autonomous platform?** Confirm the fee structure, since a media markup on top of spend can be a meaningfully different cost than a flat management fee. Also check brand-safety controls and which optimization objectives you can actually set, since a platform optimizing toward the wrong signal will spend confidently in the wrong direction.
+**Which platforms let me advertise in AI chats?** Thrad, Koah and Velocity are listed here. OpenAI also sells ads in ChatGPT directly. Formats and rules differ, so ask which apps your ads would appear in.
+
+**Can AI agents buy programmatic ads today?** Yes, but on a small scale. PubMatic said in November 2026 that more than 120 fully autonomous campaigns had run on its system that year.
+
+**Is an AI ad platform the same as a campaign management tool?** Not quite. A [campaign management tool](/category/activate/campaign-management) helps a person run campaigns. An AI ad platform takes on more of the decisions itself. Many products now sit in between.

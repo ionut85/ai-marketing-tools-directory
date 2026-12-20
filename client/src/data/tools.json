@@ -3,8 +3,10 @@
     "id": "artificial-societies",
     "slug": "artificial-societies",
     "name": "Artificial Societies",
-    "tagline": "Human behavior, simulated",
-    "description": "Artificial Societies builds networks of interconnected AI personas to simulate how a market or audience reacts before you spend. Marketers and strategists use it to pressure-test messaging, positioning, and concepts against a simulated population, and to survey hard-to-reach groups like executives and specialists. Each project runs on purpose-built networks of hundreds to thousands of personas grounded in real-world social behavior data.",
+    "tagline": "Simulate decisions that matter",
+    "seoTitle": "Artificial Societies: Accuracy, Pricing and Alternatives",
+    "seoDescription": "What Artificial Societies simulates, how its AI personas are built, what the 89.6% accuracy claim means, why there is no public price, and alternatives.",
+    "description": "Artificial Societies builds groups of connected AI personas that stand in for a real audience, so large companies can test messages, announcements and product ideas before launch. Its platform, Radiant, runs simulated surveys, interviews and focus groups. There is no public price, and the $55 a month self-serve plan it offered in 2025 is no longer on its site.",
     "logo": "https://www.google.com/s2/favicons?domain=societies.io&sz=128",
     "screenshot": null,
     "website": "https://societies.ai/",
@@ -16,10 +18,11 @@
     ],
     "pricing": "enterprise",
     "companyType": "startup",
+    "profile": true,
     "founded": 2024,
     "social": {
       "linkedin": "https://www.linkedin.com/company/artificial-societies",
-      "twitter": "https://twitter.com/societiesio"
+      "twitter": "https://x.com/societies_ai"
     }
   },
   {
@@ -196,8 +199,11 @@
     "id": "opteo",
     "slug": "opteo",
     "name": "Opteo",
-    "tagline": "The smarter way to manage your Google Ads accounts",
-    "description": "Google Ads optimization platform that surfaces smart improvement recommendations, automates account changes, and provides one-click optimizations to help agencies and in-house teams increase conversions, reduce wasted spend, and save time on account management.",
+    "tagline": "Performance marketing software for the AI era",
+    "seoTitle": "Opteo: What It Does, Pricing, AI Agent and Limits",
+    "seoDescription": "Opteo suggests fixes for Google, Meta, Microsoft, LinkedIn and TikTok Ads. See prices from $129 a month, how changes are approved and what the AI does.",
+    "priceFrom": "From $129/mo",
+    "description": "Opteo checks ad accounts every day and suggests changes that you approve with a click. Since November 2026 it covers Microsoft, Meta, LinkedIn and TikTok Ads as well as Google Ads, and has an AI assistant called Agent. Plans start at $129 a month and depend on ad spend and the number of accounts.",
     "logo": "https://cdn.brandfetch.io/id5o9ezrm4/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://opteo.com/",
@@ -205,14 +211,16 @@
     "subcategory": "campaign-management",
     "useCases": [
       "campaign-automation",
-      "reporting"
+      "reporting",
+      "ai-agents"
     ],
     "pricing": "subscription",
-    "companyType": "startup",
-    "founded": 2019,
+    "companyType": "private",
+    "profile": true,
+    "founded": 2013,
     "social": {
       "linkedin": "https://www.linkedin.com/company/opteo/",
-      "twitter": "https://x.com/opteoapp"
+      "twitter": "https://x.com/GetOpteo"
     }
   },
   {
@@ -410,7 +418,9 @@
     "slug": "splitmetrics-ai",
     "name": "SplitMetrics Acquire",
     "tagline": "Apple Ads optimization built to scale",
-    "description": "SplitMetrics Acquire manages Apple Ads campaigns for mobile apps. Its prediction models, called Samba AI, adjust bids and move budget across a whole portfolio toward a cost or return target, and an AI agent named Iris audits campaigns and answers questions about them. It also shows competitors' keywords, spend and custom product pages. The Starter plan is free for up to $25,000 in monthly ad spend and one user, but leaves out the bid optimization tools. Enterprise pricing is custom, and the competitor data add-on costs $500 a month.",
+    "seoTitle": "SplitMetrics: Acquire, Iris, Optimize and Pricing",
+    "seoDescription": "What SplitMetrics sells: Acquire for Apple Ads, Iris, Optimize and App Radar. See prices, and what the free Starter plan leaves out, including AI bidding.",
+    "description": "SplitMetrics Acquire is software for running and automating Apple Ads, the paid spots in the App Store. It is the main product of SplitMetrics, which also sells the Optimize and App Radar tools and an agency service. The Starter plan is free up to $25,000 of ad spend a month for one user, but the AI bid tools need an Enterprise plan with no published price.",
     "logo": "https://cdn.brandfetch.io/idy1ZYrAD3/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://splitmetrics.com/acquire/",
@@ -419,10 +429,12 @@
     "useCases": [
       "campaign-automation",
       "keyword-research",
-      "competitive-analysis"
+      "competitive-analysis",
+      "ai-agents"
     ],
     "pricing": "freemium",
     "companyType": "private",
+    "profile": true,
     "founded": 2015,
     "social": {
       "linkedin": "https://www.linkedin.com/company/split-metrics/",
@@ -456,7 +468,7 @@
     "slug": "pixis",
     "name": "Pixis",
     "tagline": "Where creativity meets performance",
-    "description": "Complete AI-powered advertising solution for consumer brands that automates targeting, creative generation, experimentation, and optimization autonomously across platforms to improve ad performance, maximize ROAS, and streamline marketing workflows.",
+    "description": "Pixis sells three AI products for brands and agencies. Prism analyzes ad campaigns and recommends or makes changes, Adroom creates ads, and Visibility tracks how a brand appears in ChatGPT, Gemini, Perplexity and Claude. Visibility has a free plan and then costs from $100 a month. Prism and Adroom are priced by quote.",
     "logo": "https://cdn.brandfetch.io/idNpgDE0QB/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://pixis.ai/",
@@ -600,25 +612,27 @@
   {
     "id": "daypart-ai",
     "slug": "daypart-ai",
-    "name": "Daypart.ai",
-    "tagline": "AI media buying assistant that increases lead to close rate by 30%",
-    "description": "AI accounts-based marketing (ABM) platform that connects to CRMs, uses AI to find and target leads across major ad platforms, and optimizes campaigns to increase lead-to-close rates by 30% through automated targeting and holdout group analysis.",
+    "name": "Daypart",
+    "tagline": "Evidence-first ad fraud protection",
+    "seoTitle": "Daypart AI: Ad Fraud Protection, Explained (2026)",
+    "seoDescription": "Daypart.ai now finds and blocks ad fraud. How it works, which ad platforms it covers, how to join the closed beta, and alternatives to consider.",
+    "description": "Daypart is software that checks whether ad clicks and views come from real people, shows the evidence and can block bad traffic under rules you choose. It is in closed beta with a waitlist, and publishes no price. It was previously listed here as an AI tool for account-based marketing.",
     "logo": "https://cdn.brandfetch.io/idnokfLDS-/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://www.daypart.ai/",
-    "category": "plan",
-    "subcategory": "audience-intelligence",
+    "category": "measure",
+    "subcategory": "analytics",
     "useCases": [
-      "campaign-automation",
-      "audience-discovery",
-      "personalization"
+      "research",
+      "reporting"
     ],
-    "pricing": "subscription",
+    "pricing": "unknown",
     "companyType": "startup",
-    "founded": 2022,
+    "profile": true,
+    "founded": null,
     "social": {
-      "linkedin": null,
-      "twitter": null
+      "linkedin": "https://www.linkedin.com/company/daypart",
+      "twitter": "https://x.com/daypartai"
     }
   },
   {
@@ -650,7 +664,9 @@
     "slug": "hyros",
     "name": "Hyros",
     "tagline": "The best ad tracking and attribution software",
-    "description": "Advanced ad tracking and attribution software that uses AI attribution models to track customer journeys across multiple touchpoints and devices, providing accurate ROI data and eliminating reliance on platform pixels for high-ticket offers and complex sales funnels.",
+    "seoTitle": "Hyros: Pricing, Guarantee, Tracking and Ownership (2026)",
+    "seoDescription": "Hyros links ads to sales, including sales closed by phone. Why its prices left the site, what the guarantee leaves out, and who owns it now.",
+    "description": "Hyros tracks which ads lead to sales, including sales that close later on a call, and sends those sales back to Meta, Google and TikTok. It is best known among sellers of courses, coaching and other high-priced offers. Prices are given by quote and depend on the monthly revenue it tracks.",
     "logo": "https://cdn.brandfetch.io/id_oKXWecS/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://hyros.com/",
@@ -658,14 +674,16 @@
     "subcategory": "attribution",
     "useCases": [
       "attribution",
-      "reporting"
+      "reporting",
+      "email-marketing"
     ],
     "pricing": "enterprise",
     "companyType": "private",
+    "profile": true,
     "founded": 2019,
     "social": {
-      "linkedin": "https://www.linkedin.com/company/hyros/",
-      "twitter": null
+      "linkedin": "https://www.linkedin.com/company/hyros-software",
+      "twitter": "https://x.com/hyros_official"
     }
   },
   {
@@ -695,17 +713,21 @@
   {
     "id": "crumbless-ai",
     "slug": "crumbless-ai",
-    "name": "Crumbless AI Autonomous Ads Agent",
-    "tagline": "Autonomous advertising without cookies",
-    "description": "Cookieless autonomous advertising agent that manages campaigns without invasive tracking, dynamically aligning ads with content in real-time using trending keywords 24/7 and processing hundreds of thousands of media points to keep targeting fresh, adaptive, and privacy-first.",
+    "name": "Crumbless",
+    "tagline": "The brand growth OS",
+    "priceFrom": "From £199/mo",
+    "description": "Crumbless is a team of AI agents that plans and makes marketing content: posts, carousels, videos, blog articles and reports. It also tracks where AI assistants mention your brand. Nothing is published until you approve it. It was previously listed here as a cookieless advertising agent, which its website no longer mentions.",
     "logo": "https://cdn.brandfetch.io/idZDTwCdZk/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://www.crumbless.ai/",
-    "category": "activate",
-    "subcategory": "ai-ad-platforms",
+    "category": "plan",
+    "subcategory": "ai-assistants",
     "useCases": [
-      "campaign-automation",
-      "personalization"
+      "ai-agents",
+      "social-content",
+      "seo-content",
+      "ai-visibility",
+      "workflow-automation"
     ],
     "pricing": "subscription",
     "companyType": "startup",
@@ -791,8 +813,11 @@
     "id": "hypd-ai",
     "slug": "hypd-ai",
     "name": "HYPD.ai",
-    "tagline": "AI assistant for performance marketers",
-    "description": "AI Co-Pilot for performance marketers that connects to Google and Meta ad accounts to analyze performance, find wasted spend, run account audits, and generate reports through natural language conversations, automating analytical workflows for freelancers and agencies. HYPD built and maintains this index.",
+    "tagline": "Manage paid media with AI",
+    "seoTitle": "HYPD: What It Connects, Pricing and Limits (2026)",
+    "seoDescription": "What HYPD does in Claude and ChatGPT, which ad platforms it can read or change, what each plan costs, and its limits. HYPD owns this index.",
+    "priceFrom": "Free plan, paid from $19.99/mo",
+    "description": "HYPD connects ad and analytics accounts, including Google Ads, Meta Ads and Google Analytics, to AI assistants such as Claude and ChatGPT, so you can ask questions about your own data. It reads by default and can make changes on some platforms after you approve them. There is a free plan for one account, and HYPD built and maintains this index.",
     "logo": "https://cdn.brandfetch.io/idm2q43zvK/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://www.hypd.ai/",
@@ -803,20 +828,22 @@
       "campaign-automation",
       "research"
     ],
-    "pricing": "subscription",
+    "pricing": "freemium",
     "companyType": "startup",
-    "founded": 2023,
+    "profile": true,
+    "founded": 2025,
     "social": {
       "linkedin": "https://www.linkedin.com/company/wearehypd/",
-      "twitter": null
+      "twitter": "https://x.com/hypdai"
     }
   },
   {
     "id": "gomarble",
     "slug": "gomarble",
     "name": "GoMarble",
-    "tagline": "AI agent for performance marketing and creative intelligence",
-    "description": "AI Agent for performance marketing and creative intelligence that analyzes data across Google, Meta, LinkedIn, TikTok, GA4, and Shopify, providing instant insights, creative analysis, and expert recommendations with HTML reports and MCP server integration for conversational data access.",
+    "tagline": "AI agents for paid media",
+    "priceFrom": "From $139/mo",
+    "description": "GoMarble makes AI agents that watch ad accounts, explain what changed and prepare the next move for a person to approve. The $139 a month plan only reads and reports. Launching campaigns, changing budgets and pausing ads start on the $399 plan. It also connects to Claude and ChatGPT through an MCP server.",
     "logo": "https://cdn.brandfetch.io/idbFL6CTp5/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://www.gomarble.ai/",
@@ -846,6 +873,7 @@
     "slug": "markifact",
     "name": "Markifact",
     "tagline": "AI marketing automation without coding",
+    "priceFrom": "From $79/mo",
     "description": "AI marketing automation platform that builds and runs marketing workflows without coding across Google Ads, Meta, LinkedIn, and GA4, automating audits, reports, alerts, and campaign optimization through visual drag-and-drop interface and AI-generated workflows.",
     "logo": "https://cdn.brandfetch.io/idDYZmWJ0F/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
@@ -920,9 +948,12 @@
     "id": "ryze-ai",
     "slug": "ryze-ai",
     "name": "Ryze AI",
-    "tagline": "AI that manages your ads",
-    "description": "AI copilot for performance marketers that manages ads across ChatGPT, Perplexity, Google, and Meta, providing 24/7 performance audits, AI creative generation, campaign setup and launch, and ROAS optimization suggestions through conversational interface.",
-    "logo": null,
+    "tagline": "AI runs your ads, SEO, and website",
+    "seoTitle": "Ryze AI: Official Site, Pricing, Extension and Limits",
+    "seoDescription": "Ryze AI runs ads on Google, Meta and more from $89 a month. See the official site, what it changes without asking, the Chrome extension and refund terms.",
+    "priceFrom": "From $89/mo",
+    "description": "Ryze AI is an AI agent that creates and manages ads on Google, Meta, LinkedIn, TikTok, ChatGPT and other platforms, with separate plans for SEO. In its own chat it makes changes without asking unless you switch approvals on. Plans start at $89 a month, with no fee on ad spend and no refunds.",
+    "logo": "https://www.get-ryze.ai/apple-touch-icon.webp",
     "screenshot": null,
     "website": "https://www.get-ryze.ai/",
     "category": "activate",
@@ -930,13 +961,16 @@
     "useCases": [
       "campaign-automation",
       "ad-creative",
-      "reporting"
+      "reporting",
+      "seo-content",
+      "ai-agents"
     ],
     "pricing": "subscription",
     "companyType": "startup",
-    "founded": 2023,
+    "profile": true,
+    "founded": 2024,
     "social": {
-      "linkedin": "https://www.linkedin.com/company/ryze-ai/",
+      "linkedin": "https://www.linkedin.com/company/get-ryze/",
       "twitter": null
     }
   },
@@ -1024,11 +1058,14 @@
     "id": "meta-business-ai",
     "slug": "meta-business-ai",
     "name": "Meta Business Agent (formerly Business AI)",
-    "tagline": "Be there for every customer",
-    "description": "Meta Business Agent is an AI agent that replies to a business's customers on WhatsApp, Messenger and Instagram. It can answer questions, recommend products from a catalogue, book appointments, qualify leads and hand over to a person. Meta said in June 2026 that getting started is free and that paid subscriptions would follow.",
+    "tagline": "Reply to customers 24/7",
+    "seoTitle": "Meta Business Agent: Cost, Setup, Limits and Availability",
+    "seoDescription": "What Meta Business Agent does on WhatsApp, Messenger and Instagram, how to turn it on, what it costs now, and who can't use it yet.",
+    "priceFrom": "From $14.99/mo (Meta One), free to start",
+    "description": "Meta Business Agent is an AI that answers a business's customers on WhatsApp, Messenger and Instagram and passes the chat to a person when needed. Small businesses can start free in Meta's apps, with more use in Meta One plans from $14.99 a month. Large companies use a separate Platform that costs about 4 to 5 cents a message.",
     "logo": "https://cdn.brandfetch.io/idpKX136kp/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
-    "website": "https://www.facebook.com/business/ai",
+    "website": "https://ai.meta.com/meta-business-agent/",
     "category": "activate",
     "subcategory": "shopping-assistants",
     "useCases": [
@@ -1039,6 +1076,7 @@
     ],
     "pricing": "freemium",
     "companyType": "public",
+    "profile": true,
     "founded": null,
     "social": {
       "linkedin": null,
@@ -1214,8 +1252,11 @@
     "id": "triple-whale-moby",
     "slug": "triple-whale-moby",
     "name": "Triple Whale Moby",
-    "tagline": "AI assistant for e-commerce marketing",
-    "description": "AI assistant for e-commerce brands that combines chat interface, AI agents, and analytics across Shopify and advertising platforms to provide insights, automate reporting, and help optimize marketing performance for DTC brands.",
+    "tagline": "AI operator who acts in your ad accounts, builds creatives, and more",
+    "seoTitle": "Triple Whale Pricing, Moby AI and MMM Explained (2026)",
+    "seoDescription": "Triple Whale lists plans from $219 a month, but the price rises with store sales. What Moby AI does, how its usage limit works and what MMM needs.",
+    "priceFrom": "From $219/mo",
+    "description": "Moby is the AI operator inside Triple Whale, a reporting and measurement platform for online stores. It answers questions about shop and ad data, makes ads and landing pages, and can change campaigns with your approval or within limits you set. Listed plans start at $219 a month and cost more as store sales grow. There is also a free plan.",
     "logo": "https://cdn.brandfetch.io/id4RWiZqcZ/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://www.triplewhale.com/moby-ai",
@@ -1230,13 +1271,16 @@
     "useCases": [
       "reporting",
       "attribution",
-      "campaign-automation"
+      "campaign-automation",
+      "ad-creative",
+      "ai-agents"
     ],
-    "pricing": "subscription",
+    "pricing": "freemium",
     "companyType": "private",
-    "founded": 2022,
+    "profile": true,
+    "founded": 2021,
     "social": {
-      "linkedin": "https://www.linkedin.com/company/triplewhale/",
+      "linkedin": "https://www.linkedin.com/company/triple-whale/",
       "twitter": null
     }
   },
@@ -1321,8 +1365,11 @@
     "id": "agencyanalytics",
     "slug": "agencyanalytics",
     "name": "AgencyAnalytics",
-    "tagline": "All-in-one marketing dashboard for agencies",
-    "description": "AgencyAnalytics is client reporting software for marketing agencies. It pulls data from 90+ marketing platforms into white-label reports, dashboards and a client portal. It also tracks keyword rankings and brand visibility in AI search.",
+    "tagline": "Client intelligence for marketing agencies",
+    "seoTitle": "AgencyAnalytics: Price per Client, AI and Integrations",
+    "seoDescription": "AgencyAnalytics costs $20 per client a month billed yearly, or $25 monthly. See what each client includes, which AI features cost extra, and refund terms.",
+    "priceFrom": "From $20/client/mo, billed yearly",
+    "description": "AgencyAnalytics is client reporting software for marketing agencies. It pulls data from 90+ marketing platforms into branded reports, dashboards and a client portal, priced per client. An AI assistant and an MCP server are included, while AI search tracking and keyword tracking cost extra.",
     "logo": "https://cdn.brandfetch.io/idzUDn0u-H/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://agencyanalytics.com/",
@@ -1330,14 +1377,16 @@
     "subcategory": "analytics",
     "useCases": [
       "reporting",
+      "ai-visibility",
       "seo-content"
     ],
     "pricing": "subscription",
     "companyType": "private",
+    "profile": true,
     "founded": 2010,
     "social": {
       "linkedin": "https://www.linkedin.com/company/agencyanalytics/",
-      "twitter": null
+      "twitter": "https://x.com/agencyanalytics"
     }
   },
   {
@@ -1470,21 +1519,26 @@
   {
     "id": "otto",
     "slug": "otto",
-    "name": "Otto",
-    "tagline": "AI assistant for revenue operations",
-    "description": "AI-powered revenue operations assistant for product-led growth companies that automates data enrichment, lead scoring, and workflow automation across marketing and sales tools to improve conversion rates and pipeline efficiency.",
-    "logo": "https://cdn.brandfetch.io/idv5McGJpK/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
+    "name": "HireOtto (Otto)",
+    "tagline": "MCP servers for performance marketers",
+    "seoTitle": "Otto: OTTO Ads Tools (otto.de) and HireOtto Explained",
+    "seoDescription": "Two Ottos: how OTTO Ads on the German marketplace work, with costs, API and tools, plus HireOtto, the Google Ads connector for AI assistants.",
+    "priceFrom": "From $25/mo",
+    "description": "HireOtto, formerly Otto, connects Google Ads, LinkedIn Ads, Tag Manager, Search Console and Google Analytics to AI assistants such as Claude and ChatGPT. It is not linked to OTTO, the German marketplace. This page also explains OTTO's own Sponsored Product Ads and the tools that manage them.",
+    "logo": "https://hireotto.com/favicon-192.png",
     "screenshot": null,
-    "website": "https://www.hireotto.com/",
+    "website": "https://hireotto.com/",
     "category": "activate",
     "subcategory": "campaign-management",
     "useCases": [
       "campaign-automation",
-      "audience-discovery"
+      "reporting",
+      "ai-agents"
     ],
     "pricing": "subscription",
     "companyType": "startup",
-    "founded": 2022,
+    "profile": true,
+    "founded": null,
     "social": {
       "linkedin": "https://www.linkedin.com/company/hireotto/",
       "twitter": null
@@ -1543,8 +1597,11 @@
     "id": "julius-ai",
     "slug": "julius-ai",
     "name": "Julius AI",
-    "tagline": "AI data analyst for everyone",
-    "description": "AI-powered data analyst that connects to various data sources, answers analytical questions through natural language, creates visualizations, and generates insights for marketing and business analytics without requiring coding or SQL knowledge.",
+    "tagline": "Build and analyze things with AI",
+    "seoTitle": "Julius AI: What It Does, Price, Limits and Data Use",
+    "seoDescription": "Julius AI answers questions about spreadsheets and databases in plain English. See the official site, plans from $16 a month, credits and data terms.",
+    "priceFrom": "From $16/mo, billed yearly",
+    "description": "Julius AI is a chat tool that analyzes spreadsheets and connected databases in plain English and returns answers, tables and charts. It also makes slides, websites, images and video. There is a free plan, and paid plans are metered by credits.",
     "logo": "https://cdn.brandfetch.io/idmMVVyFKP/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://julius.ai/",
@@ -1553,12 +1610,13 @@
     "useCases": [
       "reporting"
     ],
-    "pricing": "subscription",
+    "pricing": "freemium",
     "companyType": "startup",
-    "founded": 2023,
+    "profile": true,
+    "founded": 2022,
     "social": {
       "linkedin": "https://www.linkedin.com/company/julius-ai/",
-      "twitter": null
+      "twitter": "https://x.com/JuliusAI"
     }
   },
   {
@@ -1594,47 +1652,55 @@
     "id": "akkio",
     "slug": "akkio",
     "name": "Akkio",
-    "tagline": "No-code AI for marketing predictions",
-    "description": "No-code AI platform for agencies and marketers that predicts campaign performance, churn, and customer behavior through automated machine learning models built from marketing data without requiring data science expertise.",
+    "tagline": "AI agents for media teams",
+    "seoTitle": "Akkio: AI Media Planning Agents for Ad Agencies",
+    "seoDescription": "What Akkio sells now: AI agents for media planning, audiences and reporting at ad agencies. Pricing, limits, and what happened to the old $49 plan.",
+    "description": "Akkio sells AI agents to media agencies and brands for strategy, audience building, media planning, forecasting and campaign reporting. It runs inside the customer's own cloud and is sold through a demo, with no public price. The low-cost, self-serve prediction tool it was known for is no longer offered on its website.",
     "logo": "https://cdn.brandfetch.io/idqJwBRwYT/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://www.akkio.com/",
     "category": "plan",
     "subcategory": "audience-intelligence",
     "useCases": [
-      "research",
-      "audience-discovery"
+      "ai-agents",
+      "audience-discovery",
+      "reporting"
     ],
-    "pricing": "subscription",
+    "pricing": "enterprise",
     "companyType": "startup",
+    "profile": true,
     "founded": 2020,
     "social": {
       "linkedin": "https://www.linkedin.com/company/akkio/",
-      "twitter": null
+      "twitter": "https://twitter.com/AkkioHQ"
     }
   },
   {
     "id": "bluealpha-ai",
     "slug": "bluealpha-ai",
     "name": "BlueAlpha AI",
-    "tagline": "AI for B2B account-based marketing",
-    "description": "AI-powered B2B marketing platform that automates account-based marketing workflows, identifies high-intent accounts, and personalizes outreach at scale using predictive analytics and machine learning for enterprise sales and marketing teams.",
+    "tagline": "Run your marketing budget like a portfolio",
+    "seoTitle": "BlueAlpha AI: What It Does, Cost and Who Runs It (2026)",
+    "seoDescription": "BlueAlpha AI measures which ads cause extra sales and lets agents move budget. Typical contract size, minimum ad spend, free connector and founders.",
+    "description": "BlueAlpha helps consumer brands measure which marketing causes extra sales, using marketing mix modelling and regional tests. Its AI agents then suggest budget changes and can make them once you approve. It is sold by quote with a hands-on team, and there is a free connector for Claude.",
     "logo": "https://cdn.brandfetch.io/id5imU32ha/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://bluealpha.ai/",
-    "category": "activate",
-    "subcategory": "email-outreach",
+    "category": "measure",
+    "subcategory": "attribution",
     "useCases": [
-      "email-marketing",
-      "outreach",
-      "audience-discovery"
+      "attribution",
+      "reporting",
+      "campaign-automation",
+      "ai-agents"
     ],
     "pricing": "enterprise",
     "companyType": "startup",
-    "founded": 2021,
+    "profile": true,
+    "founded": 2024,
     "social": {
-      "linkedin": "https://www.linkedin.com/company/bluealphaai/",
-      "twitter": null
+      "linkedin": "https://www.linkedin.com/company/bluealphalabs/",
+      "twitter": "https://x.com/BlueAlphaAI"
     }
   },
   {
@@ -1939,7 +2005,9 @@
     "slug": "morphiq",
     "name": "Morphiq",
     "tagline": "Meet your performance marketer agent.",
-    "description": "Morphiq was listed as an AI agent for performance marketers that turned ad account data into insights, reports and recommendations. As of December 2026 its website does not load, and we could not confirm whether the product is still available. Its second tool in this index, the Council of Marketeer LLMs, is offline too.",
+    "seoTitle": "Morphiq: Is It Still Running, and What Did It Do?",
+    "seoDescription": "Morphiq turned ad account data into insights and reports, but its website no longer loads. See what it did, who ran it and which firms share the name.",
+    "description": "Morphiq was an AI agent for performance marketers that turned ad account data into insights, reports and recommendations. As of December 2026 its website does not load, and the UK company that appears to have run it was dissolved in July 2025. Several unrelated companies use the same name.",
     "logo": null,
     "screenshot": null,
     "website": "https://morphiq.xyz/",
@@ -1951,6 +2019,7 @@
     ],
     "pricing": "unknown",
     "companyType": "startup",
+    "profile": true,
     "founded": null,
     "social": {
       "linkedin": null,
@@ -2031,7 +2100,9 @@
     "slug": "swivel-ad-server",
     "name": "Swivel AI",
     "tagline": "Agentic execution for modern ad operations",
-    "description": "Swivel automates ad operations for television and streaming sellers. The seller sets the rules, and Swivel's agents carry them out across the ad systems the team already uses, watching live conditions and acting when a threshold is met. Each agent handles one revenue task, so a team can start with a single workflow and add more later. Every action can be explained and audited. It is built for the sell side, not for advertisers buying media, and pricing is not published.",
+    "seoTitle": "Swivel AI: Ad Ops Agents for TV Sellers (2026)",
+    "seoDescription": "Swivel AI (swivel.ai) runs ad operations for TV and streaming sellers. What its agents do alone, which ad servers it works with, funding and pricing.",
+    "description": "Swivel, formerly PilotDesk, automates ad operations for TV and streaming companies that sell ads. Its agents set up campaigns, adjust prices and answer buyer briefs inside the ad systems a seller already uses, following rules the seller sets. It is not an ad server, and pricing is not published.",
     "logo": "https://www.google.com/s2/favicons?domain=swivel.ai&sz=128",
     "screenshot": null,
     "website": "https://swivel.ai/",
@@ -2044,7 +2115,8 @@
     ],
     "pricing": "enterprise",
     "companyType": "startup",
-    "founded": null,
+    "profile": true,
+    "founded": 2023,
     "social": {
       "linkedin": "https://www.linkedin.com/company/swivel-ops/",
       "twitter": null
@@ -2055,6 +2127,7 @@
     "slug": "growaso",
     "name": "GrowASO",
     "tagline": "AI-powered ASO, Market Insights and Research Tools To Grow App Downloads",
+    "priceFrom": "From $19/mo",
     "description": "AI-driven App Store Optimization (ASO) platform for mobile app entrepreneurs, developers, marketers & publishers. It offers tools for keyword research, competitor analysis, app intelligence, and automated listing creation to help grow app downloads.",
     "logo": "https://www.growaso.com/assets/images/growASOicon.png",
     "screenshot": null,
@@ -2308,8 +2381,10 @@
     "id": "ava-artisan",
     "slug": "ava-artisan",
     "name": "Ava by Artisan",
-    "tagline": "Meet Ava, the Top-Rated AI SDR On the Market",
-    "description": "AI sales agent who automates the entire outbound demand generation process. Operates on the Artisan platform with email deliverability, data mining, and multi-channel automation to help sales teams reach prospects at scale.",
+    "tagline": "Meet Ava, the only autonomous BDR",
+    "seoTitle": "Ava by Artisan: AI BDR Pricing, Limits and LinkedIn Ban",
+    "seoDescription": "What Artisan's AI sales agent Ava does alone, what needs approval, where its contacts come from, how pricing and renewal work, and the LinkedIn ban.",
+    "description": "Ava is Artisan's AI sales agent. It finds business contacts, writes and sends cold emails from your team's mailboxes, answers replies and books meetings, with optional approval before anything is sent. Artisan does not publish a price, and its standard terms renew automatically with no refunds.",
     "logo": "https://cdn.brandfetch.io/idGIe-mhxY/w/400/h/400/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&t=1741333552097",
     "screenshot": null,
     "website": "https://www.artisan.co/ai-sales-agent",
@@ -2320,12 +2395,13 @@
       "outreach",
       "email-marketing"
     ],
-    "pricing": "subscription",
+    "pricing": "enterprise",
     "companyType": "startup",
+    "profile": true,
     "founded": null,
     "social": {
-      "linkedin": "https://www.linkedin.com/company/artisan-ai/",
-      "twitter": "https://twitter.com/artisan_ai"
+      "linkedin": "https://www.linkedin.com/company/artisanai",
+      "twitter": "https://x.com/GetArtisanAI"
     }
   },
   {
@@ -2478,20 +2554,25 @@
     "id": "pubmatic-mcp",
     "slug": "pubmatic-mcp",
     "name": "PubMatic MCP (Model Context Protocol)",
-    "tagline": "PubMatic maximizes customer value by delivering digital advertising's supply chain of the future.",
-    "description": "PubMatic's MCP (Model Context Protocol) is an open draft specification designed to enable AI agent-to-agent communication in programmatic advertising. It allows AI agents to collaborate directly and autonomously, moving beyond traditional communication methods like email and static APIs to improve transaction efficiency and reduce friction in the digital advertising supply chain.",
-    "logo": "https://pubmatic.com/wp-content/themes/pubmatic/imgs/logo-black.svg",
+    "tagline": "Manage campaigns, deals, reporting, and inventory in PubMatic directly from Claude using natural language.",
+    "seoTitle": "PubMatic MCP: What It Does, Access and Status (2026)",
+    "seoDescription": "PubMatic MCP links Claude and ChatGPT to a PubMatic account for reports, ad deals and campaigns. See who can get access, its status, limits and AdCP link.",
+    "description": "PubMatic MCP is the official connection between the ad platform PubMatic and AI assistants such as Claude and ChatGPT. Publishers can get reports, fix deals and manage sites, and advertisers on PubMatic's Activate platform can manage media buys. It needs a PubMatic account, and no price is published.",
+    "logo": "https://www.google.com/s2/favicons?domain=pubmatic.com&sz=128",
     "screenshot": null,
-    "website": "https://pubmatic.com/",
+    "website": "https://github.com/PubMatic/pubmatic-mcp-server",
     "category": "activate",
     "subcategory": "ai-ad-platforms",
     "useCases": [
       "campaign-automation",
-      "ai-agents"
+      "reporting",
+      "ai-agents",
+      "workflow-automation"
     ],
-    "pricing": "free",
+    "pricing": "unknown",
     "companyType": "public",
-    "founded": null,
+    "profile": true,
+    "founded": 2006,
     "social": {
       "linkedin": "https://www.linkedin.com/company/PubMatic",
       "twitter": "https://x.com/PubMatic"
@@ -2604,22 +2685,27 @@
     "slug": "revenuecat-mcp-server",
     "name": "RevenueCat MCP Server",
     "tagline": "Build and grow your app business",
-    "description": "The RevenueCat MCP Server is a Model Context Protocol implementation that enables developers to interact with RevenueCat's subscription management platform using natural language. It allows AI assistants to query subscription data, retrieve customer information, and analyze app revenue metrics through conversational commands.",
+    "seoTitle": "RevenueCat MCP Server: What It Does, Setup and Cost",
+    "seoDescription": "What RevenueCat's official MCP server can read and change, how to connect Claude or ChatGPT, revenue reporting, read-only access, cost and risks.",
+    "priceFrom": "1% of revenue from $2,500/mo",
+    "description": "RevenueCat's official MCP server connects AI assistants such as Claude, ChatGPT and Cursor to a RevenueCat account, which app makers use to run subscriptions and in-app purchases. It reports on revenue, subscribers and experiments, and can also create products, start price tests and publish paywalls unless you give it read-only access. There is no separate fee: RevenueCat is free below $2,500 a month in tracked revenue, then charges 1%.",
     "logo": "https://www.google.com/s2/favicons?domain=revenuecat.com&sz=128",
     "screenshot": null,
-    "website": "https://revenuecat.com/",
+    "website": "https://www.revenuecat.com/docs/tools/mcp",
     "category": "measure",
     "subcategory": "analytics",
     "useCases": [
       "reporting",
-      "attribution"
+      "workflow-automation",
+      "ai-agents"
     ],
-    "pricing": "subscription",
+    "pricing": "usage-based",
     "companyType": "private",
-    "founded": null,
+    "profile": true,
+    "founded": 2017,
     "social": {
       "linkedin": "https://www.linkedin.com/company/revenuecat",
-      "twitter": "https://twitter.com/revenuecat"
+      "twitter": "https://x.com/revenuecat"
     }
   },
   {
@@ -2933,7 +3019,7 @@
     "slug": "iab-agentic-advertising-roadmap",
     "name": "IAB Agentic Advertising Roadmap",
     "tagline": "The industry roadmap for agent-to-agent advertising",
-    "description": "IAB Tech Lab's January 2026 roadmap defining how the advertising industry will scale agentic buying and selling. Extends established standards (OpenRTB, VAST, etc.) with new agentic and high-performance protocols, integrating Model Context Protocol, Agent2Agent, and gRPC. 2026 initiatives include open-source buyer/seller agent reference implementations, a neutral MCP reference server, standardized agent profiles, and new trust, provenance, and measurement signals.",
+    "description": "IAB Tech Lab's January 2026 plan for how AI agents should buy and sell advertising. It builds on existing ad standards such as OpenRTB instead of replacing them. Since February 2026 the work has continued under the name AAMP (Agentic Advertising Management Protocols), which includes ARTF, tools for buyer and seller agents, and a registry of agents.",
     "logo": "/logos/iab-agentic-advertising-roadmap.png",
     "screenshot": null,
     "website": "https://iabtechlab.com/press-releases/iab-tech-lab-unveils-agentic-roadmap-for-digital-advertising/",
@@ -2956,23 +3042,26 @@
     "id": "adcp",
     "slug": "adcp",
     "name": "AdCP (Ad Context Protocol)",
-    "tagline": "Open protocol for agent-to-agent advertising",
-    "description": "Open protocol enabling AI agents to discover, plan, buy, sell, and measure media across ad channels. Published by AgenticAdvertising.org with 23+ member companies including Yahoo, PubMatic, Scope3, Samba TV, LG Ads, Kargo, Wunderkind, and Sightly. Ships with Addie, a companion AI assistant that teaches the protocol and runs the certification program.",
+    "tagline": "The open standard for agentic advertising",
+    "seoTitle": "What Is AdCP? The Ad Context Protocol and Who Supports It",
+    "seoDescription": "AdCP is a free, open standard for AI agents that buy and sell ads. See its version, who runs it, which companies support it and how it relates to IAB work.",
+    "description": "AdCP, the Ad Context Protocol, is a free, open standard that lets AI agents plan, buy, sell and report on advertising with each other. It is published by the nonprofit AgenticAdvertising.org and works over MCP and A2A, two general standards for connecting AI agents. Version 3.3 came out in December 2026.",
     "logo": "/logos/adcp.svg",
     "screenshot": null,
     "website": "https://adcontextprotocol.org",
     "category": "general",
     "subcategory": null,
     "useCases": [
-      "ai-native-media",
-      "agentic-commerce",
-      "ai-agents"
+      "ai-agents",
+      "campaign-automation",
+      "ai-native-media"
     ],
     "pricing": "free",
     "companyType": "oss",
+    "profile": true,
     "founded": 2025,
     "social": {
-      "linkedin": null,
+      "linkedin": "https://www.linkedin.com/company/agenticadvertisingorg",
       "twitter": null,
       "github": "https://github.com/adcontextprotocol/adcp"
     }
@@ -3162,19 +3251,23 @@
     "id": "webmcp",
     "slug": "webmcp",
     "name": "WebMCP",
-    "tagline": "Web pages expose JavaScript tools that AI agents can invoke",
-    "description": "W3C Web Machine Learning Community Group proposal (first published August 2025) for a JavaScript interface that lets web developers expose application functionality as \"tools\" — JS functions with natural language descriptions and structured schemas that can be invoked by AI agents, browser assistants, and assistive technologies. Pages that use WebMCP can be thought of as Model Context Protocol servers that implement tools in client-side script instead of on the backend, enabling collaborative human-in-the-loop workflows that share context with the user. Authored by engineers from Microsoft and Google.",
+    "tagline": "Enables web applications to provide JavaScript-based tools to AI agents",
+    "seoTitle": "What Is WebMCP? Browser Support, MCP Differences, Risks",
+    "seoDescription": "WebMCP lets a website offer actions to AI agents. See how it differs from MCP, which browsers support it today, the risks and what to do now.",
+    "description": "WebMCP is a proposed web standard that lets a website offer named actions to AI agents working in the visitor's browser. Chrome and Edge are running public trials, ChatGPT's desktop app and Opera already support it, and WebKit, the engine behind Safari, opposes it. It is a W3C Community Group draft started by Microsoft and Google engineers, not an official standard.",
     "logo": "/logos/webmcp.png",
     "screenshot": null,
     "website": "https://github.com/webmachinelearning/webmcp",
     "category": "general",
     "subcategory": null,
     "useCases": [
-      "workflow-automation",
-      "ai-agents"
+      "ai-agents",
+      "agentic-commerce",
+      "workflow-automation"
     ],
     "pricing": "free",
     "companyType": "oss",
+    "profile": true,
     "founded": 2025,
     "social": {
       "linkedin": null,
@@ -3186,20 +3279,21 @@
     "id": "iab-ai-in-advertising-use-case-map",
     "slug": "iab-ai-in-advertising-use-case-map",
     "name": "IAB AI in Advertising Use Case Map",
-    "tagline": "The industry map of real-world AI use cases in advertising",
-    "description": "Released by IAB on September 3, 2025 and developed with industry leaders. Organizes real-world AI implementations across the ad/media ecosystem by category, maturity (established vs. emerging), and detailed descriptions, helping organizations benchmark adoption, identify capabilities to test, and inform strategic planning. Presented through an interactive Flourish visualization.",
+    "tagline": "Mapping AI use cases across the advertising campaign lifecycle",
+    "seoTitle": "IAB AI Use Case Map: 98 Use Cases and Other IAB AI Guides",
+    "seoDescription": "See what is in IAB's free AI in Advertising Use Case Map, plus the AI frameworks, research and practical guidance IAB provides for marketers.",
+    "description": "The AI in Advertising Use Case Map is a free interactive chart from the Interactive Advertising Bureau (IAB), published in September 2025. It describes 98 ways AI is used in advertising, sorted into 8 categories, and marks which ones are still emerging. It is a reference guide rather than software, and needs no login.",
     "logo": "/logos/iab-ai-in-advertising-use-case-map.svg",
     "screenshot": null,
     "website": "https://www.iab.com/guidelines/ai-in-advertising-use-case-map/",
     "category": "general",
     "subcategory": null,
     "useCases": [
-      "ai-native-media",
-      "agentic-commerce",
-      "ai-agents"
+      "research"
     ],
     "pricing": "free",
     "companyType": "oss",
+    "profile": true,
     "founded": 2025,
     "social": {
       "linkedin": "https://www.linkedin.com/company/iab",
@@ -3210,34 +3304,36 @@
   {
     "id": "iab-artf-v1",
     "slug": "iab-artf-v1",
-    "name": "IAB Agentic RTB Framework (ARTF) v1.0",
-    "tagline": "Real-time bidding for AI agents",
-    "description": "The newest IAB Tech Lab agentic standard, defining how large language models and autonomous agents can transact in real time without performance degradation. Uses a containerized architecture for faster communication and more efficient data exchange between technologies operating within the same data center. Currently in public comment. Sits alongside the Agentic Advertising Roadmap as a concrete technical spec.",
+    "name": "IAB Tech Lab ARTF (Agentic Real Time Framework)",
+    "tagline": "A specification for using agent-driven containers in OpenRTB and Digital Advertising",
+    "seoTitle": "IAB ARTF Explained: The Agentic Real Time Framework",
+    "seoDescription": "ARTF is IAB Tech Lab's free standard for running partner software inside ad auctions. See its status, speed claims and how it differs from AdCP.",
+    "description": "ARTF, the Agentic Real Time Framework, is a free technical standard from IAB Tech Lab. It lets ad tech companies run their software in sealed containers inside another company's ad auction, which cuts the delay of calling outside servers. Version 1.0 was announced as final in August 2026, and version 2.0 is under discussion.",
     "logo": "/logos/iab-artf-v1.png",
     "screenshot": null,
     "website": "https://iabtechlab.com/standards/artf/",
     "category": "general",
     "subcategory": null,
     "useCases": [
-      "ai-native-media",
-      "agentic-commerce",
-      "ai-agents"
+      "ai-agents",
+      "ai-native-media"
     ],
     "pricing": "free",
     "companyType": "oss",
+    "profile": true,
     "founded": 2025,
     "social": {
       "linkedin": "https://www.linkedin.com/company/iab-tech-lab",
       "twitter": "https://x.com/IABTechLab",
-      "github": null
+      "github": "https://github.com/IABTechLab/agentic-real-time-framework"
     }
   },
   {
     "id": "prebid-salesagent",
     "slug": "prebid-salesagent",
     "name": "Prebid Sales Agent",
-    "tagline": "AdCP reference implementation for publisher-side AI agents",
-    "description": "Official Prebid.org reference implementation of the Ad Context Protocol (AdCP) sales agent — the sell-side component that exposes publisher ad inventory to AI buying agents via a standardized MCP interface. Covers the full media-buying lifecycle from discovery through reporting, with MCP and A2A (Agent-to-Agent JSON-RPC 2.0) support, Google Ad Manager integration, an admin dashboard, and end-to-end campaign management. Prebid took over the sell-side code from the AdCP project in early 2026 to bring the same open-standard approach that made header bidding ubiquitous to publisher-side AI agents.",
+    "tagline": "Open-source AdCP sales agent for publishers",
+    "description": "Prebid Sales Agent is free, open-source software that lets AI agents find and buy a publisher's ad space using the Ad Context Protocol (AdCP). It connects to Google Ad Manager and covers a campaign from discovery to reporting. Prebid.org maintains it and labels it alpha: it still changes between releases, and it is one of several AdCP sales agents, not the official reference version.",
     "logo": "/logos/prebid-salesagent.png",
     "screenshot": null,
     "website": "https://github.com/prebid/salesagent",
@@ -3343,7 +3439,9 @@
     "slug": "velocity-io",
     "name": "Velocity",
     "tagline": "The growth engine for the AI era",
-    "description": "Velocity places ads inside conversations in AI apps. It reads what the user asks, picks a matching advertiser and generates a native ad in real time. App makers get an ad network, an auction that lets several demand sources compete for each placement, and a tool that filters out personal information before any signal is shared. The founders previously built ad platforms at ironSource and Unity, and the company raised $27 million in July 2026. Pricing is not published.",
+    "seoTitle": "Velocity Ads: AI App Ad Network, Formats, Data and Funding",
+    "seoDescription": "What Velocity (velocity.io) does for AI apps and advertisers, how its chat ads look, what user data it reads, who runs it, and what it won't say on price.",
+    "description": "Velocity is an ad network for AI apps that places ads inside chats, matched to what the user is asking. App makers use it to earn from free users, and advertisers use it to reach people in AI conversations. It raised $27 million in July 2026 and does not publish prices.",
     "logo": "https://www.google.com/s2/favicons?domain=velocity.io&sz=128",
     "screenshot": null,
     "website": "https://velocity.io/",
@@ -3355,6 +3453,7 @@
     ],
     "pricing": "unknown",
     "companyType": "startup",
+    "profile": true,
     "founded": null,
     "social": {
       "linkedin": "https://www.linkedin.com/company/velocityofficial/",
