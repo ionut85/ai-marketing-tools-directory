@@ -57,12 +57,12 @@ export const isPlaceholderLogo = (url: string | null) => !url || /emoji-sparkles
 export const isAcquired = (tool: { name: string }) => /\(acquired\)/i.test(tool.name);
 export const displayName = (tool: { name: string }) => tool.name.replace(/\s*\(acquired\)\s*/i, "").trim();
 
-/** True when the tool has a written review (content/tools/<slug>.md). */
-export const isReviewed = (tool: { slug: string }) => getToolContent(tool.slug) !== null;
+/** True when the tool has a written review (content/tools/<slug>.md). A `profile` body is not a review. */
+export const isReviewed = (tool: { slug: string; profile?: boolean }) => !tool.profile && getToolContent(tool.slug) !== null;
 
 /** Agencies sell done-for-you services, not a self-serve tool. */
 export const isAgency = (tool: { agency?: boolean }) => tool.agency === true;
-const rank = (t: { name: string; slug: string; priceFrom?: string; agency?: boolean }) => (isAcquired(t) || isAgency(t) ? 3 : isReviewed(t) ? 0 : t.priceFrom ? 1 : 2);
+const rank = (t: { name: string; slug: string; priceFrom?: string; agency?: boolean; profile?: boolean }) => (isAcquired(t) || isAgency(t) ? 3 : isReviewed(t) ? 0 : t.priceFrom ? 1 : 2);
 /** Default order everywhere: reviewed tools, then tools with a published price, then the rest; acquired products last. */
-export const editorialOrder = <T extends { name: string; slug: string; priceFrom?: string; agency?: boolean }>(list: T[]) =>
+export const editorialOrder = <T extends { name: string; slug: string; priceFrom?: string; agency?: boolean; profile?: boolean }>(list: T[]) =>
   [...list].sort((a, b) => rank(a) - rank(b));

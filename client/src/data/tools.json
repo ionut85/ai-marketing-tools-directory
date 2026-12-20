@@ -1791,6 +1791,8 @@
     "slug": "samba-tv-adcp",
     "name": "Samba Audience Manager MCP Server",
     "tagline": "The first AdCP-native audience manager",
+    "seoTitle": "Samba Audience Manager MCP Server: Uses and Access",
+    "seoDescription": "What Samba's MCP server lets AI agents do with TV viewing data, where the data comes from, how to get access, and what to ask before you sign.",
     "description": "Samba, formerly Samba TV, sells TV viewing and web data for planning, targeting and measuring ads. Its Audience Manager MCP Server lets AI agents search more than 50 million TV households for viewers of a show, ad or product, then build audience segments and send them to ad-buying platforms. It is built on AdCP, an open standard for agent-run advertising, and was announced in October 2025. Samba has not published a price and invites companies to apply for its early adopter program.",
     "logo": "https://cdn.brandfetch.io/idBzFgnZJm/w/300/h/300/theme/dark/icon.png?c=1bxid64Mup7aczewSAYMX&t=1668277494027",
     "screenshot": null,
@@ -1803,6 +1805,7 @@
     ],
     "pricing": "unknown",
     "companyType": "private",
+    "profile": true,
     "founded": 2008,
     "social": {
       "linkedin": "https://www.linkedin.com/company/sambaintel",
@@ -2768,6 +2771,8 @@
     "slug": "openclaw",
     "name": "OpenClaw",
     "tagline": "The AI that really does things",
+    "seoTitle": "OpenClaw for Marketing: Uses, Cost and Risks",
+    "seoDescription": "What OpenClaw can do for marketers, how setup works, what it really costs to run, the security risks to know, and four alternatives.",
     "description": "OpenClaw is a free, open-source AI agent that runs on your own computer and does tasks for you, such as building a website or sending invoice reminders. You message it from its app, Telegram, Discord or Slack, and you can teach it a process by saving it as a skill. It works with several AI providers, whose own fees apply. Peter Steinberger created it in November 2025 as Clawdbot, and it became OpenClaw in January 2026. The nonprofit OpenClaw Foundation now runs the project.",
     "logo": "/logos/openclaw.png",
     "screenshot": null,
@@ -2780,6 +2785,7 @@
     ],
     "pricing": "free",
     "companyType": "oss",
+    "profile": true,
     "founded": 2025,
     "social": {
       "linkedin": "https://www.linkedin.com/company/the-openclaw-foundation",
