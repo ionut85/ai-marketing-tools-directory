@@ -45,6 +45,16 @@ export default function ToolDetailPage() {
   }
 
   const category = categories.find((c) => c.id === tool.category);
+  const subcategory = category?.subcategories.find((s) => s.id === tool.subcategory);
+  const origin = typeof window !== "undefined" ? window.location.origin : "";
+  const breadcrumbsForJsonLd = [
+    { name: "Index", url: `${origin}/` },
+    ...(category ? [{ name: category.name, url: `${origin}/category/${category.id}` }] : []),
+    ...(category && subcategory
+      ? [{ name: subcategory.name, url: `${origin}/category/${category.id}/${subcategory.id}` }]
+      : []),
+    { name: tool.name, url: `${origin}/tools/${tool.slug}` },
+  ];
 
   return (
     <div className="flex min-h-screen flex-col">
@@ -54,14 +64,17 @@ export default function ToolDetailPage() {
         keywords={[tool.name, ...tool.useCases, category?.name || "", "AI marketing tool"]}
         ogType="product"
         canonicalUrl={`/tools/${tool.slug}`}
-        jsonLd={generateToolJsonLd({
-          name: tool.name,
-          description: tool.description,
-          tagline: tool.tagline,
-          website: tool.website,
-          logo: tool.logo || undefined,
-          pricing: tool.pricing,
-        })}
+        jsonLd={generateToolJsonLd(
+          {
+            name: tool.name,
+            description: tool.description,
+            tagline: tool.tagline,
+            website: tool.website,
+            logo: tool.logo || undefined,
+            pricing: tool.pricing,
+          },
+          breadcrumbsForJsonLd,
+        )}
       />
       <Header stage={tool.category} />
       <main className="flex-1">

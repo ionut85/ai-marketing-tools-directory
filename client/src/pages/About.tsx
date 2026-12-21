@@ -1,6 +1,6 @@
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import { SEO } from "@/components/SEO";
+import { SEO, generateDirectoryJsonLd } from "@/components/SEO";
 
 const sections = [
   {
@@ -38,6 +38,7 @@ export default function About() {
         description="About the AI Marketing Index: a curated reference of AI tools for marketing, published by HYPD."
         keywords={["about AI marketing", "marketing tools directory", "AI advertising tools"]}
         canonicalUrl="/about"
+        jsonLd={generateDirectoryJsonLd()}
       />
       <Header />
 

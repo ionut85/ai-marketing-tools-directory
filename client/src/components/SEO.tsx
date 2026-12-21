@@ -11,9 +11,20 @@ interface SEOProps {
   noindex?: boolean;
 }
 
+export interface BreadcrumbItem {
+  name: string;
+  url: string;
+}
+
 const BASE_TITLE = "The AI Marketing Index";
 const BASE_DESCRIPTION = "The AI Marketing Index is the independent reference for choosing AI in marketing: tools to plan, create, activate and measure campaigns.";
 const BASE_URL = typeof window !== "undefined" ? window.location.origin : "";
+const PUBLISHER_ORG = {
+  "@type": "Organization",
+  "@id": "https://hypd.ai/#organization",
+  "name": "HYPD",
+  "url": "https://hypd.ai",
+};
 
 export function SEO({
   title,
@@ -98,16 +109,30 @@ export function SEO({
   return null;
 }
 
-export function generateToolJsonLd(tool: {
-  name: string;
-  description: string;
-  tagline: string;
-  website: string;
-  logo?: string;
-  pricing: string;
-}) {
+function breadcrumbNode(items: BreadcrumbItem[]) {
   return {
-    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": items.map((item, index) => ({
+      "@type": "ListItem",
+      "position": index + 1,
+      "name": item.name,
+      "item": item.url,
+    })),
+  };
+}
+
+export function generateToolJsonLd(
+  tool: {
+    name: string;
+    description: string;
+    tagline: string;
+    website: string;
+    logo?: string;
+    pricing: string;
+  },
+  breadcrumbs?: BreadcrumbItem[],
+) {
+  const softwareNode = {
     "@type": "SoftwareApplication",
     "name": tool.name,
     "description": tool.description,
@@ -122,15 +147,27 @@ export function generateToolJsonLd(tool: {
       "availability": "https://schema.org/InStock",
     },
   };
+
+  if (breadcrumbs && breadcrumbs.length > 0) {
+    return {
+      "@context": "https://schema.org",
+      "@graph": [softwareNode, breadcrumbNode(breadcrumbs)],
+    };
+  }
+
+  return {
+    "@context": "https://schema.org",
+    ...softwareNode,
+  };
 }
 
 export function generateCategoryJsonLd(category: {
   name: string;
   description: string;
   tools: { name: string; url: string }[];
+  breadcrumbs?: BreadcrumbItem[];
 }) {
-  return {
-    "@context": "https://schema.org",
+  const itemListNode = {
     "@type": "ItemList",
     "name": `${category.name} - AI Marketing Tools`,
     "description": category.description,
@@ -142,19 +179,45 @@ export function generateCategoryJsonLd(category: {
       "url": tool.url,
     })),
   };
+
+  if (category.breadcrumbs && category.breadcrumbs.length > 0) {
+    return {
+      "@context": "https://schema.org",
+      "@graph": [itemListNode, breadcrumbNode(category.breadcrumbs)],
+    };
+  }
+
+  return {
+    "@context": "https://schema.org",
+    ...itemListNode,
+  };
 }
 
 export function generateDirectoryJsonLd() {
   return {
     "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": BASE_TITLE,
-    "description": BASE_DESCRIPTION,
-    "url": BASE_URL,
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": `${BASE_URL}/?search={search_term_string}`,
-      "query-input": "required name=search_term_string",
-    },
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": `${BASE_URL}/#organization`,
+        "name": BASE_TITLE,
+        "url": BASE_URL,
+        "logo": `${BASE_URL}/brand/share.png`,
+        "parentOrganization": PUBLISHER_ORG,
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${BASE_URL}/#website`,
+        "name": BASE_TITLE,
+        "description": BASE_DESCRIPTION,
+        "url": BASE_URL,
+        "publisher": PUBLISHER_ORG,
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": `${BASE_URL}/?search={search_term_string}`,
+          "query-input": "required name=search_term_string",
+        },
+      },
+    ],
   };
 }

@@ -255,14 +255,65 @@ function siteNav(categories: Category[]): string {
     .join(" · ")}</nav>`;
 }
 
-function itemListJsonLd(name: string, description: string, tools: Tool[], baseUrl: string) {
+const PUBLISHER_ORG = {
+  "@type": "Organization",
+  "@id": "https://hypd.ai/#organization",
+  name: "HYPD",
+  url: "https://hypd.ai",
+};
+
+function graphJsonLd(nodes: object[]) {
   return {
     "@context": "https://schema.org",
+    "@graph": nodes,
+  };
+}
+
+function directoryJsonLd(baseUrl: string) {
+  return graphJsonLd([
+    {
+      "@type": "Organization",
+      "@id": `${baseUrl}/#organization`,
+      name: BASE_TITLE,
+      url: baseUrl,
+      logo: `${baseUrl}/brand/share.png`,
+      parentOrganization: PUBLISHER_ORG,
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${baseUrl}/#website`,
+      name: BASE_TITLE,
+      description: BASE_DESCRIPTION,
+      url: baseUrl,
+      publisher: PUBLISHER_ORG,
+      potentialAction: {
+        "@type": "SearchAction",
+        target: `${baseUrl}/?search={search_term_string}`,
+        "query-input": "required name=search_term_string",
+      },
+    },
+  ]);
+}
+
+function breadcrumbListNode(items: { name: string; url: string }[]) {
+  return {
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      item: item.url,
+    })),
+  };
+}
+
+function itemListNode(name: string, description: string, tools: Tool[], baseUrl: string) {
+  return {
     "@type": "ItemList",
     name: `${name} - AI Marketing Tools`,
     description,
-    numberOfItems: tools.slice(0, 10).length,
-    itemListElement: tools.slice(0, 10).map((tool, index) => ({
+    numberOfItems: tools.length,
+    itemListElement: tools.map((tool, index) => ({
       "@type": "ListItem",
       position: index + 1,
       name: tool.name,
@@ -318,22 +369,31 @@ function renderTool(slug: string, c: Catalogue, baseUrl: string): RenderedPage {
     canonicalPath: `/tools/${tool.slug}`,
     ogType: "product",
     noindex: false,
-    jsonLd: {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      name: tool.name,
-      description: tool.description,
-      applicationCategory: "BusinessApplication",
-      operatingSystem: "Web",
-      url: tool.website,
-      image: tool.logo ?? undefined,
-      offers: {
-        "@type": "Offer",
-        price: tool.pricing === "free" ? "0" : undefined,
-        priceCurrency: "USD",
-        availability: "https://schema.org/InStock",
+    jsonLd: graphJsonLd([
+      {
+        "@type": "SoftwareApplication",
+        name: tool.name,
+        description: tool.description,
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        url: tool.website,
+        image: tool.logo ?? undefined,
+        offers: {
+          "@type": "Offer",
+          price: tool.pricing === "free" ? "0" : undefined,
+          priceCurrency: "USD",
+          availability: "https://schema.org/InStock",
+        },
       },
-    },
+      breadcrumbListNode([
+        { name: "Index", url: `${baseUrl}/` },
+        ...(category ? [{ name: category.name, url: `${baseUrl}/category/${category.id}` }] : []),
+        ...(category && subcategory
+          ? [{ name: subcategory.name, url: `${baseUrl}/category/${category.id}/${subcategory.id}` }]
+          : []),
+        { name: tool.name, url: `${baseUrl}/tools/${tool.slug}` },
+      ]),
+    ]),
     bodyHtml: `${siteNav(c.categories)}<main><article><h1>${escapeHtml(tool.headline ?? tool.name)}</h1>${
       tool.tagline ? `<p>${escapeHtml(tool.tagline)}</p>` : ""
     }${review ? markdownToHtml(review) : `<p>${escapeHtml(description)}</p>`}<ul>${facts}</ul>${
@@ -363,7 +423,13 @@ function renderCategory(id: string, c: Catalogue, baseUrl: string): RenderedPage
     canonicalPath: `/category/${category.id}`,
     ogType: "website",
     noindex: false,
-    jsonLd: itemListJsonLd(info.title, info.description, tools, baseUrl),
+    jsonLd: graphJsonLd([
+      itemListNode(info.title, info.description, tools, baseUrl),
+      breadcrumbListNode([
+        { name: "Index", url: `${baseUrl}/` },
+        { name: category.name, url: `${baseUrl}/category/${category.id}` },
+      ]),
+    ]),
     bodyHtml: `${siteNav(c.categories)}<main><h1>${escapeHtml(info.title)}</h1><p>${escapeHtml(
       info.description,
     )}</p><h2>${escapeHtml(category.name)} subcategories</h2><ul>${subLinks}</ul><h2>${escapeHtml(
@@ -398,7 +464,14 @@ function renderSubcategory(
     canonicalPath: `/category/${category.id}/${subcategory.id}`,
     ogType: "website",
     noindex: false,
-    jsonLd: itemListJsonLd(title, description, tools, baseUrl),
+    jsonLd: graphJsonLd([
+      itemListNode(title, description, tools, baseUrl),
+      breadcrumbListNode([
+        { name: "Index", url: `${baseUrl}/` },
+        { name: category.name, url: `${baseUrl}/category/${category.id}` },
+        { name: subcategory.name, url: `${baseUrl}/category/${category.id}/${subcategory.id}` },
+      ]),
+    ]),
     bodyHtml: `${siteNav(c.categories)}<main><p><a href="/category/${escapeHtml(category.id)}">${escapeHtml(
       category.name,
     )}</a></p><h1>${escapeHtml(title)}</h1><p>${escapeHtml(description)}</p>${toolLinkList(tools)}${
@@ -438,25 +511,14 @@ function renderHome(c: Catalogue, baseUrl: string): RenderedPage {
     canonicalPath: "/",
     ogType: "website",
     noindex: false,
-    jsonLd: {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      name: BASE_TITLE,
-      description: BASE_DESCRIPTION,
-      url: baseUrl,
-      potentialAction: {
-        "@type": "SearchAction",
-        target: `${baseUrl}/?search={search_term_string}`,
-        "query-input": "required name=search_term_string",
-      },
-    },
+    jsonLd: directoryJsonLd(baseUrl),
     bodyHtml: `${siteNav(c.categories)}<main><h1>AI tools for marketing, sorted by the job they do.</h1><p>The independent reference for choosing AI in marketing: what each tool does, how it is priced and where it fits. ${
       c.tools.length
     } tools across ${c.categories.length} categories.</p>${categoryOverview(c)}</main>`,
   };
 }
 
-function renderLandscape(c: Catalogue): RenderedPage {
+function renderLandscape(c: Catalogue, baseUrl: string): RenderedPage {
   return {
     status: 200,
     title: `The AI marketing landscape, by stage | ${BASE_TITLE}`,
@@ -465,13 +527,14 @@ function renderLandscape(c: Catalogue): RenderedPage {
     canonicalPath: "/landscape",
     ogType: "website",
     noindex: false,
+    jsonLd: directoryJsonLd(baseUrl),
     bodyHtml: `${siteNav(c.categories)}<main><h1>The AI marketing landscape</h1><p>Every tool in the Index on one page, grouped by stage and by the job it does.</p>${categoryOverview(
       c,
     )}</main>`,
   };
 }
 
-function renderAbout(c: Catalogue): RenderedPage {
+function renderAbout(c: Catalogue, baseUrl: string): RenderedPage {
   // Mirrors client/src/pages/About.tsx.
   return {
     status: 200,
@@ -481,6 +544,7 @@ function renderAbout(c: Catalogue): RenderedPage {
     canonicalPath: "/about",
     ogType: "website",
     noindex: false,
+    jsonLd: directoryJsonLd(baseUrl),
     bodyHtml: `${siteNav(c.categories)}<main><h1>About The AI Marketing Index</h1>
 <p>The AI Marketing Index is a curated reference of AI tools for marketing. It helps marketers, agencies and businesses find the right tool to plan, create, activate and measure their marketing, with less manual work.</p>
 <p>HYPD built and maintains this index. See <a href="https://www.hypd.ai/">HYPD</a> for what we make.</p>
@@ -518,8 +582,8 @@ function route(pathname: string, baseUrl: string, c: Catalogue): RenderedPage {
   const parts = clean.split("/").filter(Boolean).map((p) => decodeURIComponent(p));
 
   if (clean === "/") return renderHome(c, baseUrl);
-  if (clean === "/landscape") return renderLandscape(c);
-  if (clean === "/about") return renderAbout(c);
+  if (clean === "/landscape") return renderLandscape(c, baseUrl);
+  if (clean === "/about") return renderAbout(c, baseUrl);
   if (parts[0] === "tools" && parts.length === 2) return renderTool(parts[1], c, baseUrl);
   if (parts[0] === "category" && parts.length === 2) return renderCategory(parts[1], c, baseUrl);
   if (parts[0] === "category" && parts.length === 3) {

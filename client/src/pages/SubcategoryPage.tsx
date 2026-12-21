@@ -75,10 +75,16 @@ export default function SubcategoryPage() {
 
   const body = getSubcategoryContent(subcategory.id);
 
-  const toolsForJsonLd = subcategoryTools.slice(0, 10).map((tool) => ({
+  const origin = typeof window !== "undefined" ? window.location.origin : "";
+  const toolsForJsonLd = subcategoryTools.map((tool) => ({
     name: tool.name,
-    url: `${typeof window !== "undefined" ? window.location.origin : ""}/tools/${tool.slug}`,
+    url: `${origin}/tools/${tool.slug}`,
   }));
+  const breadcrumbsForJsonLd = [
+    { name: "Index", url: `${origin}/` },
+    { name: category.name, url: `${origin}/category/${category.id}` },
+    { name: subcategory.name, url: `${origin}/category/${category.id}/${subcategory.id}` },
+  ];
 
   return (
     <div className="flex min-h-screen flex-col">
@@ -91,6 +97,7 @@ export default function SubcategoryPage() {
           name: title,
           description,
           tools: toolsForJsonLd,
+          breadcrumbs: breadcrumbsForJsonLd,
         })}
       />
       <Header />

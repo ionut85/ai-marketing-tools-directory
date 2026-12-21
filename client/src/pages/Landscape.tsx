@@ -2,7 +2,7 @@ import { useLocation } from "wouter";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { LandscapeGrid } from "@/components/LandscapeGrid";
-import { SEO } from "@/components/SEO";
+import { SEO, generateDirectoryJsonLd } from "@/components/SEO";
 import type { Tool, Category } from "@/lib/types";
 
 import toolsData from "@/data/tools.json";
@@ -21,6 +21,7 @@ export default function Landscape() {
         description="Every tool in the AI Marketing Index on one map, grouped by stage and job: plan, create, activate and measure."
         keywords={["AI marketing landscape", "marketing technology map", "martech ecosystem", "AI advertising landscape"]}
         canonicalUrl="/landscape"
+        jsonLd={generateDirectoryJsonLd()}
       />
       <Header />
 
