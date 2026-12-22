@@ -2,8 +2,6 @@
 
 ChatGPT Search Console is a free-standing web report that shows which pages of your site ChatGPT opens, which ones OpenAI's search crawler reads, and where OpenAI's bots get errors. It is laid out like Google Search Console. It reads the data from your Cloudflare account, so your site has to run through Cloudflare. It is an independent project, not affiliated with OpenAI or Google, and its official site is chatgptsearchconsole.com.
 
-The project is run by Pedro Dias, who also works on this index with HYPD. Read this page as a description of a related product, not as an independent view.
-
 *This profile is based on the ChatGPT Search Console home page and privacy page, checked on 22 December 2026. We have not tested it ourselves.*
 
 | | ChatGPT Search Console |
@@ -13,7 +11,6 @@ The project is run by Pedro Dias, who also works on this index with HYPD. Read t
 | **History** | Up to 30 days |
 | **Access** | Read-only. It cannot change your Cloudflare account |
 | **Data storage** | None. The report is read from Cloudflare each time you open it |
-| **Runs** | Pedro Dias, Lisbon, Portugal |
 
 ## What the report shows
 
