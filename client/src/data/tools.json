@@ -2304,6 +2304,32 @@
     }
   },
   {
+    "id": "chatgpt-search-console",
+    "slug": "chatgpt-search-console",
+    "name": "ChatGPT Search Console",
+    "tagline": "A GSC-style view of your ChatGPT data",
+    "seoTitle": "ChatGPT Search Console: What It Shows, Setup and Limits (2026)",
+    "seoDescription": "What ChatGPT Search Console reports from your Cloudflare data, which OpenAI bots it separates, what it cannot show, and its limits. Run by a member of this index's team.",
+    "description": "ChatGPT Search Console shows which pages of your site ChatGPT opens to answer people, which ones OpenAI's search crawler reads, and where OpenAI's bots are blocked, in a layout modeled on Google Search Console. It reads up to 30 days of data from your Cloudflare account, so your site must run through Cloudflare, and it keeps no copy. The site does not state a price. It is run by Pedro Dias, who also works on this index.",
+    "logo": "/logos/chatgpt-search-console.svg",
+    "screenshot": null,
+    "website": "https://chatgptsearchconsole.com/",
+    "category": "measure",
+    "subcategory": "ai-visibility",
+    "useCases": [
+      "ai-visibility",
+      "reporting"
+    ],
+    "pricing": "unknown",
+    "companyType": "indie",
+    "profile": true,
+    "founded": null,
+    "social": {
+      "linkedin": null,
+      "twitter": null
+    }
+  },
+  {
     "id": "v0-vercel",
     "slug": "v0-vercel",
     "name": "V0 by Vercel",
