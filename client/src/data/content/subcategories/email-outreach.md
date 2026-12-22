@@ -18,6 +18,8 @@ Founders doing their own outbound before they can afford a sales team get a simi
 - CRM and data-source integrations, since outreach tools are only as good as the lead and account data feeding them.
 - Controls that keep AI-generated copy on-brand and compliant with regulations like CAN-SPAM and GDPR opt-out requirements, which matters both legally and for brand reputation.
 
+For a hands-on [cold email software comparison](https://nerdyjoe.com/blog/best-cold-email-software/) with pricing, see Nerdy Joe's guide.
+
 ## How it fits into Activate
 
 Email and outreach is the one-to-one counterpart to the broader, more automated channels elsewhere in Activate. Where AI ad platforms and campaign management tools operate at the level of budget and audience segments, outreach tools operate at the level of an individual conversation, which is why deliverability and personalization matter more here than optimization objectives. Teams running any kind of outbound motion, sales-led or lifecycle, typically need this subcategory regardless of what else they run in Activate.
