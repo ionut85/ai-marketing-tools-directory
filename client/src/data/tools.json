@@ -297,8 +297,8 @@
     "id": "glorya-ai",
     "slug": "glorya-ai",
     "name": "Glorya.ai",
-    "tagline": "AI OS for performance marketing agencies",
-    "description": "Berlin-based AI-powered marketing platform that builds Marketing Agents to automate generative performance marketing for small businesses, creating, testing, and optimizing ad creatives, copy, and landing pages at a fraction of agency costs.",
+    "tagline": "AI marketing agent for websites, ads, campaigns and MCP workflows",
+    "description": "Berlin-based AI marketing agent (Glorya GmbH) that connects Meta Ads, Google Ads and TikTok Ads to build landing pages, generate image and video creatives, and run campaigns with human approval. Also exposes an MCP server for Claude, ChatGPT, Cursor and Codex.",
     "logo": "https://cdn.brandfetch.io/id7KXkrkHV/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://glorya.ai/",
@@ -314,9 +314,13 @@
     "companyType": "startup",
     "founded": 2023,
     "social": {
-      "linkedin": null,
+      "linkedin": "https://www.linkedin.com/company/glorya-ai",
       "twitter": null
-    }
+    },
+    "seoTitle": "Glorya.ai: AI Marketing Agent, MCP Server and Pricing",
+    "seoDescription": "Berlin-based AI marketing agent that builds landing pages, creates image and video ads, runs Meta, Google and TikTok campaigns, and connects via MCP.",
+    "priceFrom": "From $99/mo (MCP docs) / €299/mo (homepage)",
+    "profile": true
   },
   {
     "id": "ninjacat",
@@ -1202,7 +1206,7 @@
     "slug": "singular-mcp",
     "name": "Singular MCP",
     "tagline": "MCP server for Singular attribution platform",
-    "description": "Model Context Protocol server for Singular mobile attribution platform that enables AI agents to interact with Singular's measurement and analytics data through standardized MCP interfaces for conversational campaign analysis and reporting.",
+    "description": "Official read-only Model Context Protocol (MCP) server for Singular's mobile attribution and marketing analytics platform. It connects Claude, ChatGPT, Cursor, VS Code Copilot and Gemini CLI to aggregated Singular reporting, configuration, troubleshooting and SDK tools via OAuth.",
     "logo": "https://cdn.brandfetch.io/idimpwF13n/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
     "screenshot": null,
     "website": "https://support.singular.net/hc/en-us/articles/37923459892507-Singular-MCP",
@@ -1212,13 +1216,17 @@
       "attribution",
       "reporting"
     ],
-    "pricing": "subscription",
+    "pricing": "freemium",
     "companyType": "private",
     "founded": 2014,
     "social": {
       "linkedin": "https://www.linkedin.com/company/singular-labs/",
       "twitter": "https://x.com/TweetSingular"
-    }
+    },
+    "seoTitle": "Singular MCP: Endpoint, 17 Tools, OAuth Setup and Pricing",
+    "seoDescription": "Official read-only MCP server for Singular mobile attribution at mcp.singular.net/mcp-server/mcp, with 17 tools, OAuth login and a free Singular tier.",
+    "priceFrom": "Free (up to 15k conversions); $0.05/conv Growth",
+    "profile": true
   },
   {
     "id": "appsflyer-agentic-ai",
@@ -1359,7 +1367,11 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/myadverity/",
       "twitter": "https://twitter.com/myadverity"
-    }
+    },
+    "seoTitle": "Adverity: Atlas, Connect, Pricing Plans and MCP Support",
+    "seoDescription": "Adverity pairs Adverity Connect (governed marketing data pipelines) with Adverity Atlas (AI agents with a free Discovery start, API, CLI and MCP).",
+    "priceFrom": "Free (Atlas Discovery); custom annual plans",
+    "profile": true
   },
   {
     "id": "agencyanalytics",
@@ -2127,7 +2139,7 @@
     "slug": "growaso",
     "name": "GrowASO",
     "tagline": "AI-powered ASO, Market Insights and Research Tools To Grow App Downloads",
-    "priceFrom": "From $19/mo",
+    "priceFrom": "From $19/mo ($12/mo billed annually)",
     "description": "AI-driven App Store Optimization (ASO) platform for mobile app entrepreneurs, developers, marketers & publishers. It offers tools for keyword research, competitor analysis, app intelligence, and automated listing creation to help grow app downloads.",
     "logo": "https://www.growaso.com/assets/images/growASOicon.png",
     "screenshot": null,
@@ -2139,13 +2151,16 @@
       "competitive-analysis",
       "research"
     ],
-    "pricing": "subscription",
+    "pricing": "freemium",
     "companyType": "indie",
     "founded": null,
     "social": {
       "linkedin": null,
       "twitter": "https://x.com/GrowASO"
-    }
+    },
+    "seoTitle": "GrowASO: AI ASO Copilot, Keyword Database and Pricing",
+    "seoDescription": "AI App Store Optimization platform for iOS and Android with a 60,000+ keyword database, unlimited rank tracking, AI icon generator and plans from $12/mo annually.",
+    "profile": true
   },
   {
     "id": "alison-ai",
@@ -2660,8 +2675,8 @@
     "id": "amp-free",
     "slug": "amp-free",
     "name": "Amp Free",
-    "tagline": "Engineered For The Frontier",
-    "description": "Amp Free is a new free mode of Amp that is free of charge and supported by advertisements. It combines system prompts, tools, and a selection of top open-source and frontier AI models with limited context windows, making agentic programming more accessible to everyone. The free mode meets stringent security standards and does not require users to share their data for training.",
+    "tagline": "Coding agent and cloud dev environment with a free BYOK tier",
+    "description": "Amp is a coding agent and cloud development environment. Its Amp Free tier was originally ad-supported when launched in October 2025, but Amp removed ads on 30 March 2026 and paused or reduced free daily grants in May 2026. Today Amp offers a free Hobby tier using your own model subscriptions or API keys, plus paid plans starting at $20/month.",
     "logo": "https://workos.imgix.net/app-branding/environment_01JNSEYKD59Q5R7RF6C9QX9N7V/01JQ9JNKEBSBQPRW7QKVN3VX5F",
     "screenshot": null,
     "website": "https://ampcode.com/",
@@ -2671,13 +2686,17 @@
       "ai-native-media",
       "ai-agents"
     ],
-    "pricing": "free",
+    "pricing": "freemium",
     "companyType": "startup",
     "founded": null,
     "social": {
       "linkedin": null,
       "twitter": "https://x.com/ampcode"
-    }
+    },
+    "seoTitle": "Amp Free: Ad-Free Update, Plans and How It Works",
+    "seoDescription": "Amp Free dropped ads on 30 March 2026 and shifted to a free Hobby tier using your own tokens or subscriptions, plus $20/mo Individual plans.",
+    "priceFrom": "Free (Hobby); $20/mo Individual",
+    "profile": true
   },
   {
     "id": "thrad",
