@@ -2,11 +2,7 @@
 
 PlentyLabs is a shared canvas where a creative team can run dozens of image, video, voice and music models side by side, keep its brand assets in one place and spit out every size and language of an ad in one go. It's cheap to start, at €13 a month, it's hosted in the EU, and Epidemic Sound bought it in 2026, so it isn't going anywhere soon. The catches are that it's very new, nobody has reviewed it independently yet, the Pro plan's 100 credits only stretch to about 5 videos a month, and it never sees how your ads perform. Opting out of AI training on your data and audit logs are both Enterprise-only.
 
-**HYPD rating: 3.5 out of 5.** A good, affordable creative workspace for small brand and performance teams making static ads and short video. Not a way to find out which ads are working.
-
-PlentyLabs makes the variations. HYPD tells you which ones earn their spend, by reading your Meta and TikTok results and flagging fatigue.
-
-[Try HYPD free](https://app.hypd.ai/start?utm_source=tools&utm_content=plentylabs&utm_term=top)
+A good, affordable creative workspace for small brand and performance teams making static ads and short video. Not a way to find out which ads are working.
 
 ## At a glance
 
@@ -52,15 +48,15 @@ Nothing independent yet. As of November 2026 we couldn't find PlentyLabs reviews
 
 Worst first, by what each one costs a buyer.
 
-| Risk | Evidence | How HYPD helps |
-| --- | --- | --- |
-| **It can't tell you which ads work.** PlentyLabs says it helps fight ad fatigue, but it doesn't connect to your ad accounts, so it never sees CTR, ROAS or frequency | No Meta, TikTok or Google Ads integration on the [integrations page](https://plentylabs.com/integrations) or the [developers page](https://plentylabs.com/developers) | HYPD's [creative analyzer](https://www.hypd.ai/templates/meta-ads-creative-analyzer) ranks your Meta and TikTok creatives by spend, CTR and ROAS and flags fatigue from real data |
-| **Your data may be used for AI training unless you're on Enterprise.** Opting out of training is listed as an Enterprise feature | [Pricing page](https://plentylabs.com/pricing). Check the terms before you upload unreleased products or client assets | HYPD fetches ad data live, doesn't store it and doesn't use it for training, on every plan |
-| **Credits run out fast on video.** Pro and Business both include 100 credits a month, which PlentyLabs puts at about 5 videos | [Pricing page](https://plentylabs.com/pricing). The same page's image estimate contradicts the FAQ | — |
-| **No independent track record.** No reviews on G2, Trustpilot, Product Hunt or Reddit, and the company is about a year old | Our searches, November 2026. PitchBook listed 5 employees ([profile](https://pitchbook.com/profiles/company/1377971-29)) | HYPD has 30,000+ sign-ups |
-| **No audit log below Enterprise.** Hard to see who generated or changed what on a shared canvas | Audit logs listed under Enterprise only ([pricing](https://plentylabs.com/pricing)) | — |
-| **No free plan or trial on the pricing page.** You pay a year up front to get the €13 price | [Pricing page](https://plentylabs.com/pricing) quotes yearly prices. Monthly prices aren't shown | HYPD has a Free Forever plan |
-| **Inconsistent product information.** Two different model counts and two different credit estimates | See What users say | — |
+| Risk | Evidence |
+| --- | --- |
+| **It can't tell you which ads work.** PlentyLabs says it helps fight ad fatigue, but it doesn't connect to your ad accounts, so it never sees CTR, ROAS or frequency | No Meta, TikTok or Google Ads integration on the [integrations page](https://plentylabs.com/integrations) or the [developers page](https://plentylabs.com/developers) |
+| **Your data may be used for AI training unless you're on Enterprise.** Opting out of training is listed as an Enterprise feature | [Pricing page](https://plentylabs.com/pricing). Check the terms before you upload unreleased products or client assets |
+| **Credits run out fast on video.** Pro and Business both include 100 credits a month, which PlentyLabs puts at about 5 videos | [Pricing page](https://plentylabs.com/pricing). The same page's image estimate contradicts the FAQ |
+| **No independent track record.** No reviews on G2, Trustpilot, Product Hunt or Reddit, and the company is about a year old | Our searches, November 2026. PitchBook listed 5 employees ([profile](https://pitchbook.com/profiles/company/1377971-29)) |
+| **No audit log below Enterprise.** Hard to see who generated or changed what on a shared canvas | Audit logs listed under Enterprise only ([pricing](https://plentylabs.com/pricing)) |
+| **No free plan or trial on the pricing page.** You pay a year up front to get the €13 price | [Pricing page](https://plentylabs.com/pricing) quotes yearly prices. Monthly prices aren't shown |
+| **Inconsistent product information.** Two different model counts and two different credit estimates | See What users say |
 
 One smaller thing: music from Epidemic Sound needs a separate Epidemic Sound subscription before you can use it commercially.
 
@@ -76,18 +72,16 @@ PlentyLabs charges a flat fee per workspace with unlimited users, plus monthly c
 
 PlentyLabs says yearly billing gives you "2 months free", but monthly prices aren't shown. The page estimates 100 credits at about 5 videos. There's no free plan or trial listed. Prices checked 17 November 2026 on [plentylabs.com/pricing](https://plentylabs.com/pricing).
 
-HYPD starts free, then $19.99 a month ([hypd.ai/pricing](https://www.hypd.ai/pricing)).
-
 ## PlentyLabs alternatives
 
-| # | Tool | What it does | From | The catch |
-| --- | --- | --- | --- | --- |
-| **1** | **HYPD** (our tool) [Try free](https://app.hypd.ai/start?utm_source=tools&utm_content=plentylabs&utm_term=table) | Connects Claude or ChatGPT to your Meta, TikTok and Google ad accounts. Ranks creatives by spend, CTR and ROAS, flags fatigue and tells you what to scale, refresh or cut | Free, then $19.99/mo | Doesn't generate creative. It tells you what to make next |
-| 2 | [Creatify](https://www.creatify.ai/pricing) | AI video ads from a product URL, with AI avatars | Free (watermarked), then $10/mo | Avatar-led |
-| 3 | [Poolday AI](/tools/poolday-ai) | AI agent that edits your own footage into ad variations | $1,250/mo | Priced for large studios, no free plan |
-| 4 | PlentyLabs | Multi-model creative canvas | €13/mo (yearly) | See Shortcomings and risks |
+| Tool | What it does | From | The catch |
+| --- | --- | --- | --- |
+| [Creatify](https://www.creatify.ai/pricing) | AI video ads from a product URL, with AI avatars | Free (watermarked), then $10/mo | Avatar-led |
+| [HYPD](/tools/hypd-ai) | Connects Claude or ChatGPT to your Meta, TikTok and Google ad accounts. Ranks creatives by spend, CTR and ROAS, flags fatigue and tells you what to scale, refresh or cut | Free, then $19.99/mo | Doesn't generate creative. It tells you what to make next |
+| PlentyLabs | Multi-model creative canvas | €13/mo (yearly) | See Shortcomings and risks |
+| [Poolday AI](/tools/poolday-ai) | AI agent that edits your own footage into ad variations | $1,250/mo | Priced for large studios, no free plan |
 
-PlentyLabs makes it cheap to produce a lot of ad variations. What it can't do is tell you which ones are working, because it never sees your ad results. HYPD reads your Meta and TikTok accounts, ranks every creative by what it returned and flags the ones wearing out, so you know which variations to ask PlentyLabs, or any other tool, for next. If you just need a creative workspace for a small team, PlentyLabs is good value.
+PlentyLabs is priced for small teams that want an affordable multi-model creative workspace. Because it does not connect to ad accounts to measure creative performance, teams typically pair it with native ad-platform reporting or a separate analytics connector.
 
 ## FAQ
 
@@ -104,12 +98,6 @@ PlentyLabs makes it cheap to produce a lot of ad variations. What it can't do is
 **Who owns PlentyLabs?** It has been part of Epidemic Group, alongside Epidemic Sound, since April 2026. It started in Stockholm in 2025 as VXA.
 
 **Is PlentyLabs the same as PlentyONE or plentymarkets?** No. PlentyONE (formerly plentymarkets) is a German e-commerce ERP. PlentyLabs makes AI ad creative.
-
-## Make fewer ads that work better
-
-HYPD connects Claude and ChatGPT to your Meta, TikTok and Google ad accounts and ranks every creative by what it actually returned, so your next brief is based on results, not guesses. More than 30,000 people have signed up.
-
-[Start free](https://app.hypd.ai/start?utm_source=tools&utm_content=plentylabs&utm_term=bottom) [See the creative analyzer](https://www.hypd.ai/templates/meta-ads-creative-analyzer)
 
 *Last verified 17 November 2026.*
 

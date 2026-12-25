@@ -2,11 +2,7 @@
 
 Brian Wagner's AI Marketing Skills is a free, MIT-licensed GitHub repo of 20 marketing frameworks packaged as Agent Skills for Claude Code, plus Cursor, Windsurf, GitHub Copilot, Codex and others. It covers positioning, LinkedIn, content ideas, brand voice, competitor teardowns, cold outreach, case studies, homepage audits and an "AI discoverability" audit. The skills that used to be sold separately became free in November 2026. It's a well-organised way to stop retyping the same marketing prompts. But skills are instructions, not data. None of them connect to your ad accounts, analytics or search console, so the output is only as good as what you paste in. It's maintained by one person, though it's active: v4.1 shipped on 14 November 2026.
 
-**HYPD rating: 3.5 out of 5.** A good free starting kit for marketing prompts in Claude. Not a source of truth about your campaigns.
-
-Skills tell Claude how to think about marketing. HYPD gives Claude your actual numbers from Google Ads, Meta, GA4 and Search Console, plus HYPD's own marketing skills.
-
-[Try HYPD free](https://app.hypd.ai/start?utm_source=tools&utm_content=brian-wagner-ai-marketing-skills&utm_term=top)
+A good free starting kit for marketing prompts in Claude. Not a source of truth about your campaigns.
 
 ## At a glance
 
@@ -44,15 +40,15 @@ There are no reviews on the usual software review sites, and we found no Reddit 
 
 ## Shortcomings and risks
 
-| Risk | Evidence | How HYPD handles it |
-| --- | --- | --- |
-| **No access to your data.** A homepage audit or positioning exercise runs on whatever you paste in, so it can be confidently wrong | Skills are SKILL.md instruction files with no connectors | HYPD connects Claude to Google Ads, Meta, GA4, Search Console and more, so answers are based on your real numbers |
-| **Nothing for paid media.** No skill runs or audits a campaign | Skill list on [GitHub](https://github.com/BrianRWagner/ai-marketing-claude-code-skills) | HYPD's MCP reads campaigns and drafts changes you approve, plus marketing methodology guides Claude can load for audits |
-| **One maintainer, and the library changes shape between versions.** v4.0 removed several skills and added five formerly paid ones, so older guides and directory listings no longer match the repo | Brian Wagner is the only listed contributor. [CHANGELOG](https://github.com/BrianRWagner/ai-marketing-claude-code-skills/blob/main/CHANGELOG.md) | — |
-| **You run someone else's install script and load their instructions into your agent.** Skills can tell the agent to do anything, and several ship Node.js scripts. Directories also carry copies under other owners, so install from the original repo | `bash scripts/install.sh`. A public skill scanner flagged one line in a since-removed skill and found no sign of malice ([issue #5](https://github.com/BrianRWagner/ai-marketing-claude-code-skills/issues/5)) | Read every SKILL.md before installing. HYPD changes go through drafts you approve, and every change is logged |
-| **The "AI discoverability audit" is a manual checklist, not a measurement.** You run the queries in ChatGPT, Perplexity, Claude and Google yourself and score the answers | Skill instructions ([SKILL.md](https://github.com/BrianRWagner/ai-marketing-claude-code-skills/blob/main/ai-discoverability-audit/SKILL.md)) | For measured AI visibility, use a tracker. To read your ChatGPT Ads results in Claude, HYPD has a free [OpenAI Ads MCP](/tools/hypd-openai-ads-mcp) |
+| Risk | Evidence |
+| --- | --- |
+| **No access to your data.** A homepage audit or positioning exercise runs on whatever you paste in, so it can be confidently wrong | Skills are SKILL.md instruction files with no connectors |
+| **Nothing for paid media.** No skill runs or audits a campaign | Skill list on [GitHub](https://github.com/BrianRWagner/ai-marketing-claude-code-skills) |
+| **One maintainer, and the library changes shape between versions.** v4.0 removed several skills and added five formerly paid ones, so older guides and directory listings no longer match the repo | Brian Wagner is the only listed contributor. [CHANGELOG](https://github.com/BrianRWagner/ai-marketing-claude-code-skills/blob/main/CHANGELOG.md) |
+| **You run someone else's install script and load their instructions into your agent.** Skills can tell the agent to do anything, and several ship Node.js scripts. Directories also carry copies under other owners, so install from the original repo | `bash scripts/install.sh`. A public skill scanner flagged one line in a since-removed skill and found no sign of malice ([issue #5](https://github.com/BrianRWagner/ai-marketing-claude-code-skills/issues/5)) |
+| **The "AI discoverability audit" is a manual checklist, not a measurement.** You run the queries in ChatGPT, Perplexity, Claude and Google yourself and score the answers | Skill instructions ([SKILL.md](https://github.com/BrianRWagner/ai-marketing-claude-code-skills/blob/main/ai-discoverability-audit/SKILL.md)) |
 
-Where this repo is ahead, to be fair: it's free, MIT-licensed and covers organic work HYPD doesn't touch, like LinkedIn profiles, case studies, competitor teardowns and voice matching. If you use Claude Code and want better marketing writing prompts, it's worth installing a few after reading them.
+Where this repo stands out: it is free, MIT-licensed and covers organic marketing workflows such as LinkedIn profiles, case studies, competitor teardowns and voice matching. For Claude Code users looking for structured marketing writing prompts, individual skills can be installed after reviewing their instructions.
 
 ## Pricing
 
@@ -60,15 +56,15 @@ Free under the MIT licence. All 20 skills are in the [GitHub repo](https://githu
 
 ## Alternatives
 
-| # | Tool | Best for | The catch |
-| --- | --- | --- | --- |
-| 1 | **HYPD** (our tool) [Try free](https://app.hypd.ai/start?utm_source=tools&utm_content=brian-wagner-ai-marketing-skills&utm_term=table) | Marketing in Claude or ChatGPT with live data from Google Ads, Meta, GA4 and Search Console, plus built-in marketing guides | Paid-ads focus. It won't write your LinkedIn posts |
-| 2 | AI Marketing Skills (Brian Wagner) | Free organic marketing frameworks for Claude Code | No data access, single maintainer |
-| 3 | Anthropic's official skills | Document, spreadsheet and slide skills built by Anthropic | General-purpose, not marketing-specific |
-| 4 | Other community skill repos on [skills.sh](https://skills.sh) and [Skillselion](https://skillselion.com) | Picking individual skills from many authors | Quality varies widely; read before you install |
-| 5 | Writing your own skills | Encoding your team's own process | Takes time to build and maintain |
+| Tool | Best for | The catch |
+| --- | --- | --- |
+| AI Marketing Skills (Brian Wagner) | Free organic marketing frameworks for Claude Code | No data access, single maintainer |
+| Anthropic's official skills | Document, spreadsheet and slide skills built by Anthropic | General-purpose, not marketing-specific |
+| [HYPD](/tools/hypd-ai) | Marketing in Claude or ChatGPT with live data from Google Ads, Meta, GA4 and Search Console, plus built-in marketing guides | Paid-ads focus. It won't write your LinkedIn posts |
+| Other community skill repos on [skills.sh](https://skills.sh) and [Skillselion](https://skillselion.com) | Picking individual skills from many authors | Quality varies widely; read before you install |
+| Writing your own skills | Encoding your team's own process | Takes time to build and maintain |
 
-Skills and connectors solve different halves of the same problem. A skill tells Claude how a good marketer would approach a task. A connector tells Claude what is actually happening in your accounts. A campaign audit with only the first half is a well-structured guess. HYPD gives you both for paid media: Claude can load HYPD's audit and performance-review guides and run them on your real Google Ads, Meta and GA4 data.
+Skills and connectors solve different halves of the same problem: a skill gives Claude structured instructions for how to approach a task, while an MCP connector gives Claude live access to account data.
 
 ## FAQ
 
@@ -82,13 +78,7 @@ Skills and connectors solve different halves of the same problem. A skill tells 
 
 **Are Claude skills safe to install?** A skill is a set of instructions your agent will follow. Read each SKILL.md before you install it, especially from a single-author repo.
 
-**What's the difference between a skill and an MCP?** A skill is instructions. An MCP, like HYPD's, connects Claude to a live system such as your ad accounts.
-
-## Good frameworks need real numbers
-
-HYPD connects Claude and ChatGPT to your Google Ads, Meta, GA4 and Search Console, with marketing guides built in and every change drafted for your approval. Free to start, no card needed.
-
-[Start free](https://app.hypd.ai/start?utm_source=tools&utm_content=brian-wagner-ai-marketing-skills&utm_term=bottom)
+**What's the difference between a skill and an MCP?** A skill is a set of instructions. An MCP server connects Claude to a live external system such as an ad account or analytics property.
 
 *Last verified 17 November 2026.*
 

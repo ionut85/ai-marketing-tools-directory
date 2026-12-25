@@ -2,11 +2,7 @@
 
 HyperMindZ calls itself transaction infrastructure for agentic advertising. It runs a buyer agent (BuyerAgentZ) that routes one brief across an agency's seats, direct deals and agent-to-agent paths, and a seller agent (SellerAgentZ) that negotiates to a publisher's price floors. It has adapters for Google Ad Manager, Index Exchange, Media.net, Equativ, BidSwitch and Nexxen, signs every deal cryptographically, and charges subscriptions plus a flat fee per deal rather than a share of spend. Its Agency MCP also lets Claude plan, launch and optimize campaigns across 12 ad platforms, including Google Ads, Meta, LinkedIn and TikTok. The team has real ad-tech history and contributes to IAB Tech Lab's agent standards. The catch is that no fee amounts are published, no customers are named and there are no reviews anywhere, and everything is built around agency trading desks and publishers. If you run Google, Meta or TikTok campaigns yourself, it's far more machinery than you need, and MCP access is granted per organization on request.
 
-**HYPD rating: 3 out of 5.** Interesting infrastructure for programmatic teams. Too early to judge, and outside most advertisers' needs.
-
-Not trading programmatic deals? HYPD lets you run Google Ads, Meta, TikTok and LinkedIn from Claude or ChatGPT today, with every change drafted for your approval.
-
-[Try HYPD free](https://app.hypd.ai/start?utm_source=tools&utm_content=mindchain-hypermindz&utm_term=top)
+Interesting infrastructure for programmatic teams. Too early to judge, and outside most advertisers' needs.
 
 ## At a glance
 
@@ -43,17 +39,17 @@ What we can point to instead:
 
 ## Shortcomings and risks
 
-| Risk | Evidence | How HYPD helps |
-| --- | --- | --- |
-| **No reviews and no named customers.** You'd be an early adopter of something that touches money | Nothing on review sites. The [About page](https://www.hypermindz.ai/about) names partners only | HYPD's review base is small too. The difference is that HYPD sits on your own ad accounts, so you can test it on one campaign at low risk |
-| **No published fee amounts.** HyperMindZ charges subscriptions and a flat fee per deal, but without numbers you can't compare it with a percentage-of-spend model | The [trust page](https://www.hypermindz.ai/trust) says the full fee schedule comes in writing | HYPD's plans are public, free to start, paid from $19.99 a month ([pricing](https://www.hypd.ai/pricing)) |
-| **Built for agency trading desks and publishers.** The Agency MCP lists Google Ads, Meta and TikTok, but access is granted per organization on request and the work runs through briefs, proposals and programmatic deals. An advertiser running their own accounts gets a lot of machinery they don't need | [BuyerAgentZ](https://www.hypermindz.ai/products/buyeragentz), [SellerAgentZ](https://www.hypermindz.ai/products/selleragentz), [Agency MCP docs](https://www.hypermindz.ai/skills) | This is HYPD's audience: performance marketers and agencies running self-serve platforms from Claude or ChatGPT |
-| **The homepage demo isn't the product.** It's a simplified illustration and creates no deal. Agencies can start on a $0 Starter seat or a 14-day trial, but MCP access is by request and the fees come in writing | [hypermindz.ai](https://www.hypermindz.ai), [BuyerAgentZ](https://www.hypermindz.ai/products/buyeragentz) | HYPD connects in minutes and the first read-only questions are free |
-| **No security certification yet.** ISO 27001 is on its roadmap, which can slow procurement at larger companies | [Trust page](https://www.hypermindz.ai/trust) | HYPD is GDPR compliant and hosted in the EU |
-| **Agent-to-agent buying depends on standards (AdCP, AAMP) that are still settling** | IAB Tech Lab work is ongoing, and HyperMindZ says its own Seller Agent MCP conformance has gaps ([standards](https://www.hypermindz.ai/standards)) | — |
-| **Product naming has moved.** The MindChain name this listing used is gone from the site, and BuyerAgentZ was still called Relay in July 2026 | [hypermindz.ai](https://www.hypermindz.ai), [news](https://www.hypermindz.ai/news) | — |
+| Risk | Evidence |
+| --- | --- |
+| **No reviews and no named customers.** You'd be an early adopter of something that touches money | Nothing on review sites. The [About page](https://www.hypermindz.ai/about) names partners only |
+| **No published fee amounts.** HyperMindZ charges subscriptions and a flat fee per deal, but without numbers you can't compare it with a percentage-of-spend model | The [trust page](https://www.hypermindz.ai/trust) says the full fee schedule comes in writing |
+| **Built for agency trading desks and publishers.** The Agency MCP lists Google Ads, Meta and TikTok, but access is granted per organization on request and the work runs through briefs, proposals and programmatic deals. An advertiser running their own accounts gets a lot of machinery they don't need | [BuyerAgentZ](https://www.hypermindz.ai/products/buyeragentz), [SellerAgentZ](https://www.hypermindz.ai/products/selleragentz), [Agency MCP docs](https://www.hypermindz.ai/skills) |
+| **The homepage demo isn't the product.** It's a simplified illustration and creates no deal. Agencies can start on a $0 Starter seat or a 14-day trial, but MCP access is by request and the fees come in writing | [hypermindz.ai](https://www.hypermindz.ai), [BuyerAgentZ](https://www.hypermindz.ai/products/buyeragentz) |
+| **No security certification yet.** ISO 27001 is on its roadmap, which can slow procurement at larger companies | [Trust page](https://www.hypermindz.ai/trust) |
+| **Agent-to-agent buying depends on standards (AdCP, AAMP) that are still settling** | IAB Tech Lab work is ongoing, and HyperMindZ says its own Seller Agent MCP conformance has gaps ([standards](https://www.hypermindz.ai/standards)) |
+| **Product naming has moved.** The MindChain name this listing used is gone from the site, and BuyerAgentZ was still called Relay in July 2026 | [hypermindz.ai](https://www.hypermindz.ai), [news](https://www.hypermindz.ai/news) |
 
-Where HyperMindZ is ahead, to be fair: it does something HYPD doesn't try to do. If you're a publisher who wants an agent negotiating private deals to your floors, or a trading desk routing one brief across SSPs, HyperMindZ is built for that, and the signed settlement records and "never a principal to the trade" stance address real trust concerns in programmatic.
+Where HyperMindZ stands out: it is purpose-built for publishers wanting an agent to negotiate private deals to their floors, or trading desks routing one brief across SSPs, with signed settlement records and a "never a principal to the trade" model.
 
 ## Pricing
 
@@ -61,15 +57,15 @@ HyperMindZ charges subscriptions plus a flat fee per deal (a "crossing") that do
 
 ## HyperMindZ alternatives
 
-| # | Tool | Best for | The catch |
-| --- | --- | --- | --- |
-| **1** | **HYPD** (our tool) [Try free](https://app.hypd.ai/start?utm_source=tools&utm_content=mindchain-hypermindz&utm_term=table) | Advertisers and agencies running Google Ads, Meta, TikTok, LinkedIn and Microsoft Ads from Claude or ChatGPT | Not a programmatic deal platform |
-| 2 | HyperMindZ | Publishers and trading desks trying agent-to-agent programmatic deals | No reviews, no published fee amounts |
-| 3 | [Apostra](/tools/buyer-agent-scope3) (formerly Scope3) | Agentic buying across digital, social, CTV, audio and out-of-home, with storefronts for media companies | Also early. Priced in "Intelligence Units" of agent work, $5 each for a storefront agent ([pricing](https://www.apostra.com/pricing)) |
-| 4 | The Trade Desk | Established programmatic buying with AI features | Enterprise DSP, contracts and minimums |
-| 5 | Google Display & Video 360 | Programmatic buying inside the Google stack | Enterprise access, steep learning curve |
+| Tool | Best for | The catch |
+| --- | --- | --- |
+| [Apostra](/tools/buyer-agent-scope3) (formerly Scope3) | Agentic buying across digital, social, CTV, audio and out-of-home, with storefronts for media companies | Also early. Priced in "Intelligence Units" of agent work, $5 each for a storefront agent ([pricing](https://www.apostra.com/pricing)) |
+| Google Display & Video 360 | Programmatic buying inside the Google stack | Enterprise access, steep learning curve |
+| [HYPD](/tools/hypd-ai) | Advertisers and agencies running Google Ads, Meta, TikTok, LinkedIn and Microsoft Ads from Claude or ChatGPT | Not a programmatic deal platform |
+| HyperMindZ | Publishers and trading desks trying agent-to-agent programmatic deals | No reviews, no published fee amounts |
+| The Trade Desk | Established programmatic buying with AI features | Enterprise DSP, contracts and minimums |
 
-Most tools on this list are for people who buy programmatic media at scale through DSPs and SSPs. If that's not you, the agentic advertising that matters today is much closer to home: an AI that can read your Google, Meta and TikTok accounts, explain what changed, and draft fixes you approve. That's HYPD.
+Most alternatives above target programmatic media buyers working through DSPs and SSPs, while tools such as HYPD target advertisers managing direct search and social ad accounts.
 
 ## FAQ
 
@@ -85,12 +81,6 @@ Most tools on this list are for people who buy programmatic media at scale throu
 
 **Who founded HyperMindZ?** Mano Pillai (CEO) and Dinesh Bhat (CTO).
 
-## Agentic advertising doesn't have to start with programmatic deal plumbing
-
-HYPD connects Claude and ChatGPT to the ad platforms you already use, so you can ask what's working and approve changes in one place. Free to start, no card needed.
-
-[Start free](https://app.hypd.ai/start?utm_source=tools&utm_content=mindchain-hypermindz&utm_term=bottom)
-
 *Last verified 17 November 2026.*
 
-**Sources** (opened 17 November 2026): [hypermindz.ai](https://www.hypermindz.ai) · [HyperMindZ About](https://www.hypermindz.ai/about) · [BuyerAgentZ](https://www.hypermindz.ai/products/buyeragentz) · [SellerAgentZ](https://www.hypermindz.ai/products/selleragentz) · [HyperMindZ trust](https://www.hypermindz.ai/trust) · [HyperMindZ standards](https://www.hypermindz.ai/standards) · [Agency MCP docs](https://www.hypermindz.ai/skills) · [HyperMindZ news](https://www.hypermindz.ai/news) · [IAB Tech Lab AAMP 2.3 press release](https://iabtechlab.com/press-releases/iab-tech-lab-releases-aamp-2-3-bringing-enterprise-grade-infrastructure-and-privacy-diligence-to-agentic-advertising/) · [Seedtag: The intelligence gap in agentic advertising](https://www.seedtag.com/blog/the-intelligence-gap-in-agentic-advertising) · [Apostra pricing](https://www.apostra.com/pricing) · [HYPD pricing](https://www.hypd.ai/pricing)
+**Sources** (opened 17 November 2026): [hypermindz.ai](https://www.hypermindz.ai) · [HyperMindZ About](https://www.hypermindz.ai/about) · [BuyerAgentZ](https://www.hypermindz.ai/products/buyeragentz) · [SellerAgentZ](https://www.hypermindz.ai/products/selleragentz) · [HyperMindZ trust](https://www.hypermindz.ai/trust) · [HyperMindZ standards](https://www.hypermindz.ai/standards) · [Agency MCP docs](https://www.hypermindz.ai/skills) · [HyperMindZ news](https://www.hypermindz.ai/news) · [IAB Tech Lab AAMP 2.3 press release](https://iabtechlab.com/press-releases/iab-tech-lab-releases-aamp-2-3-bringing-enterprise-grade-infrastructure-and-privacy-diligence-to-agentic-advertising/) · [Seedtag: The intelligence gap in agentic advertising](https://www.seedtag.com/blog/the-intelligence-gap-in-agentic-advertising) · [Apostra pricing](https://www.apostra.com/pricing)

@@ -2,11 +2,7 @@
 
 Hera turns a text prompt into motion graphics: product ads, launch films, animated charts, UI animations. It's backed by Y Combinator, and unlike most video generators it builds code-based animations, so you get editable layers you can tweak rather than a flat clip. Early users like the speed and say it replaces a lot of freelancer work. The problems are accuracy (charts that don't match their own numbers), prompts it gets wrong, a free tier reported to carry a watermark and a 720p cap, and no pricing page. It also only makes the ad. It can't tell you whether the ad works.
 
-**HYPD rating: 3.5 out of 5.** Good for fast motion creative. Check every number on screen before it ships.
-
-Hera makes the ad. HYPD tells you which ad is actually winning, across Meta, TikTok and Google, from Claude or ChatGPT.
-
-[Try HYPD free](https://app.hypd.ai/start?utm_source=tools&utm_content=hera&utm_term=top)
+Good for fast motion creative. Check every number on screen before it ships.
 
 ## At a glance
 
@@ -48,16 +44,16 @@ Hera's public reviews sit almost entirely on Product Hunt, where it's rated 4.5 
 
 ## Shortcomings and risks
 
-| Risk | Evidence | How HYPD handles it |
-| --- | --- | --- |
-| **Wrong numbers on screen.** An animated chart that misstates your own data is worse than no chart, especially in a regulated category | Product Hunt review on a mis-sized pie chart | HYPD pulls performance numbers straight from Meta, Google and TikTok, so the figures you put in front of a client are the billed ones |
-| **You don't know what it costs until you sign up** | hera.video/pricing returns a 404. The only price on the site is Pro at $40 a month, on the [creator program page](https://hera.video/creators) | HYPD's plans are public: free to start, paid from $19.99 a month ([pricing](https://www.hypd.ai/pricing)) |
-| **Free output isn't usable for ads.** Watermark and 720p cap | [AutoAE write-up](https://autoae.online/blog/hera-ai-pricing-2026) | n/a. HYPD doesn't make video |
-| **Makes creative, says nothing about performance.** More variations faster just means more ads to test | No ad platform connection. Hera's [DTC ads guide](https://hera.video/use-cases/dtc-ads) says to make enough versions "so the algorithm can find your winning ad" | This is HYPD's core job: which creative wins, by spend, CPA and ROAS, across platforms, asked in plain English |
-| **Generated output can drift between runs**, so a series won't always match | AutoAE notes this about generated motion in general | — |
-| **Thin review base and a young company** | 11 Product Hunt reviews, founded 2025, SOC 2 not yet complete ([trust center](https://hera.video/trust)) | HYPD has a small review base too. Ask both for references |
+| Risk | Evidence |
+| --- | --- |
+| **Wrong numbers on screen.** An animated chart that misstates your own data is worse than no chart, especially in a regulated category | Product Hunt review on a mis-sized pie chart |
+| **You don't know what it costs until you sign up** | hera.video/pricing returns a 404. The only price on the site is Pro at $40 a month, on the [creator program page](https://hera.video/creators) |
+| **Free output isn't usable for ads.** Watermark and 720p cap | [AutoAE write-up](https://autoae.online/blog/hera-ai-pricing-2026) |
+| **Makes creative, says nothing about performance.** More variations faster just means more ads to test | No ad platform connection. Hera's [DTC ads guide](https://hera.video/use-cases/dtc-ads) says to make enough versions "so the algorithm can find your winning ad" |
+| **Generated output can drift between runs**, so a series won't always match | AutoAE notes this about generated motion in general |
+| **Thin review base and a young company** | 11 Product Hunt reviews, founded 2025, SOC 2 not yet complete ([trust center](https://hera.video/trust)) |
 
-Where Hera is ahead, to be fair: if you need motion graphics and don't have a motion designer, Hera gets you editable output faster than After Effects, and the layers mean you can fix things a pure video model would force you to regenerate. HYPD doesn't make creative at all.
+Where Hera stands out: if you need motion graphics without a dedicated motion designer, Hera produces editable layered output faster than After Effects, letting you adjust elements that a pure video model would require regenerating.
 
 ## Pricing
 
@@ -69,16 +65,16 @@ Hera's [terms](https://hera.video/terms) say plans are recurring subscriptions t
 
 ## Hera alternatives
 
-| # | Tool | Best for | The catch |
-| --- | --- | --- | --- |
-| **1** | **HYPD** (our tool) [Try free](https://app.hypd.ai/start?utm_source=tools&utm_content=hera&utm_term=table) | Finding out which ads, including motion ads, actually drive results on Meta, TikTok and Google, from Claude or ChatGPT | Doesn't make creative. Pair it with Hera or a designer |
-| 2 | Hera | Fast, editable AI motion graphics | Accuracy slips, no pricing page |
-| 3 | [Jitter](https://jitter.video) | Designers who want precise motion control | You animate it yourself, slower |
-| 4 | [Canva](/tools/canva) | Simple animated social posts on a budget | Generic motion, limited control |
-| 5 | [Creatify](https://www.creatify.ai) | AI video ads from a product URL | Avatar-style output, not motion design |
-| 6 | After Effects | Full control and anything custom | Steep learning curve, slow |
+| Tool | Best for | The catch |
+| --- | --- | --- |
+| After Effects | Full control and anything custom | Steep learning curve, slow |
+| [Canva](/tools/canva) | Simple animated social posts on a budget | Generic motion, limited control |
+| [Creatify](https://www.creatify.ai) | AI video ads from a product URL | Avatar-style output, not motion design |
+| Hera | Fast, editable AI motion graphics | Accuracy slips, no pricing page |
+| [HYPD](/tools/hypd-ai) | Finding out which ads, including motion ads, actually drive results on Meta, TikTok and Google, from Claude or ChatGPT | Doesn't make creative. Pair it with Hera or a designer |
+| [Jitter](https://jitter.video) | Designers who want precise motion control | You animate it yourself, slower |
 
-Every tool from 2 to 6 answers the same question: how do I make more ads, faster? None of them tells you which of those ads to keep spending on. That's the gap HYPD fills. Connect your ad accounts, ask Claude which creatives are carrying your CPA this month, and feed that back into the next round of Hera prompts. You can also pull competitors' running motion ads from the Meta Ad Library before you brief.
+Most alternatives above focus on motion-graphics or video production, while analytics connectors such as HYPD focus on measuring which live ads drive performance in Meta, TikTok and Google Ads.
 
 ## FAQ
 
@@ -94,12 +90,6 @@ Every tool from 2 to 6 answers the same question: how do I make more ads, faster
 
 **Who makes Hera?** Hera Video, Inc., a Berlin-based Y Combinator company founded in 2025.
 
-## Motion ads are only worth making if you know which ones work
-
-HYPD connects Meta, TikTok and Google Ads to Claude and ChatGPT, so you can ask which creative is winning and why. Free to start, no card needed.
-
-[Start free](https://app.hypd.ai/start?utm_source=tools&utm_content=hera&utm_term=bottom)
-
 *Last verified 17 November 2026.*
 
-**Sources** (opened 17 November 2026): [hera.video](https://hera.video) · [Hera API & MCP](https://hera.video/api) · [Hera API docs](https://docs.hera.video) · [Hera MCP docs](https://docs.hera.video/mcp-server) · [Hera DTC ads guide](https://hera.video/use-cases/dtc-ads) · [Hera creator program](https://hera.video/creators) · [Hera terms](https://hera.video/terms) · [Hera trust center](https://hera.video/trust) · [Hera learn more](https://hera.video/learn-more) · [Hera on Product Hunt: reviews](https://www.producthunt.com/products/hera-6/reviews) · [Hera on Y Combinator](https://www.ycombinator.com/companies/hera-video) · [AutoAE: Hera AI pricing 2026](https://autoae.online/blog/hera-ai-pricing-2026) · [HYPD pricing](https://www.hypd.ai/pricing)
+**Sources** (opened 17 November 2026): [hera.video](https://hera.video) · [Hera API & MCP](https://hera.video/api) · [Hera API docs](https://docs.hera.video) · [Hera MCP docs](https://docs.hera.video/mcp-server) · [Hera DTC ads guide](https://hera.video/use-cases/dtc-ads) · [Hera creator program](https://hera.video/creators) · [Hera terms](https://hera.video/terms) · [Hera trust center](https://hera.video/trust) · [Hera learn more](https://hera.video/learn-more) · [Hera on Product Hunt: reviews](https://www.producthunt.com/products/hera-6/reviews) · [Hera on Y Combinator](https://www.ycombinator.com/companies/hera-video) · [AutoAE: Hera AI pricing 2026](https://autoae.online/blog/hera-ai-pricing-2026)

@@ -2,11 +2,7 @@
 
 Poolday is an AI agent that edits your own footage into on-brand video ads, then spins out variations by hook, actor, language and size. If you're a game studio, app or scale-up already shipping a lot of video, it can take a real load off your editors. It's hard to recommend to anyone smaller. Plans start at $1,250 a month, there's no free plan, and the pricing page sends you to a demo call rather than a trial. Independent reviews are almost non-existent, the little community feedback there is calls the output and audio uneven, and we couldn't find any public SOC 2 or ISO evidence.
 
-**HYPD rating: 3 out of 5.** Worth a look for high-volume creative teams with budget, and too expensive for SMBs and most e-commerce stores.
-
-Before you pay for more video variations, find out which of your current ads actually work. HYPD ranks your Meta and TikTok creatives by spend, CTR and ROAS and flags fatigue.
-
-[Try HYPD free](https://app.hypd.ai/start?utm_source=tools&utm_content=poolday-ai&utm_term=top)
+Worth a look for high-volume creative teams with budget, and too expensive for SMBs and most e-commerce stores.
 
 ## At a glance
 
@@ -52,16 +48,16 @@ There isn't much to go on. We couldn't reach a Poolday profile on G2 or Product 
 
 Worst first, by what each one costs a buyer.
 
-| Risk | Evidence | How HYPD helps |
-| --- | --- | --- |
-| **The price rules out most teams.** The cheapest plan is $1,250 a month, Business starts at $5,000 and Enterprise is $15,000. Poolday puts the cost at roughly $5 to $25 per finished video | [Pricing page](https://poolday.ai/pricing) and [homepage](https://poolday.ai) | HYPD starts free, then $19.99 a month ([pricing](https://www.hypd.ai/pricing)) |
-| **No free plan.** The pricing page only offers a demo call and publishes no trial terms, so expect to commit $1,250 before you've judged the output | [poolday.ai](https://poolday.ai), [pricing](https://poolday.ai/pricing) | HYPD has a Free Forever plan and a 14-day trial with no card |
-| **More variations don't tell you which ones work.** Poolday is built to make videos, not to judge which of your live ads earn their spend | Meta Ads and TikTok Ads appear among its connectors, but the site describes making videos, not ranking ads by results ([integrations](https://poolday.ai/integrations)) | HYPD's [creative analyzer](https://www.hypd.ai/templates/meta-ads-creative-analyzer) ranks Meta and TikTok creatives by spend, CTR and ROAS and flags fatigue, so you know what to brief next |
-| **Output quality is uneven**, according to the few independent voices. Audio and an "obviously AI" look come up most | r/generativeAI replies via [Airframe](https://www.airframe.ai/product/poolday-ai/analysis); sceptical replies in the [daily.dev roundup](https://daily.dev/posts/poolday-raised-11m-to-replace-video-editors-with-an-agent-2c5h4yru2) | — |
-| **Almost no independent reviews.** You're relying on vendor testimonials and paid posts | No G2 or Product Hunt profile we could reach, none found on Gartner or TrustRadius ([Airframe](https://www.airframe.ai/product/poolday-ai/analysis)) | — |
-| **No public security certification.** That can block a purchase at larger companies | No SOC 2 or ISO evidence found. DPA, MSA and SSO are Enterprise-only ([pricing](https://poolday.ai/pricing)) | HYPD is GDPR compliant and hosted in the EU, with a published sub-processor list |
-| **Likeness rights on AI actors.** Check what the actors behind the avatars agreed to before you put one in a paid ad | A 2024 Reddit thread described a shoot contract granting image rights "on a perpetual basis" (via Airframe) | — |
-| **API access starts at $5,000 a month** | Business adds API access. MCP is on every plan ([pricing](https://poolday.ai/pricing)) | HYPD's MCP is on every plan, free included |
+| Risk | Evidence |
+| --- | --- |
+| **The price rules out most teams.** The cheapest plan is $1,250 a month, Business starts at $5,000 and Enterprise is $15,000. Poolday puts the cost at roughly $5 to $25 per finished video | [Pricing page](https://poolday.ai/pricing) and [homepage](https://poolday.ai) |
+| **No free plan.** The pricing page only offers a demo call and publishes no trial terms, so expect to commit $1,250 before you've judged the output | [poolday.ai](https://poolday.ai), [pricing](https://poolday.ai/pricing) |
+| **More variations don't tell you which ones work.** Poolday is built to make videos, not to judge which of your live ads earn their spend | Meta Ads and TikTok Ads appear among its connectors, but the site describes making videos, not ranking ads by results ([integrations](https://poolday.ai/integrations)) |
+| **Output quality is uneven**, according to the few independent voices. Audio and an "obviously AI" look come up most | r/generativeAI replies via [Airframe](https://www.airframe.ai/product/poolday-ai/analysis); sceptical replies in the [daily.dev roundup](https://daily.dev/posts/poolday-raised-11m-to-replace-video-editors-with-an-agent-2c5h4yru2) |
+| **Almost no independent reviews.** You're relying on vendor testimonials and paid posts | No G2 or Product Hunt profile we could reach, none found on Gartner or TrustRadius ([Airframe](https://www.airframe.ai/product/poolday-ai/analysis)) |
+| **No public security certification.** That can block a purchase at larger companies | No SOC 2 or ISO evidence found. DPA, MSA and SSO are Enterprise-only ([pricing](https://poolday.ai/pricing)) |
+| **Likeness rights on AI actors.** Check what the actors behind the avatars agreed to before you put one in a paid ad | A 2024 Reddit thread described a shoot contract granting image rights "on a perpetual basis" (via Airframe) |
+| **API access starts at $5,000 a month** | Business adds API access. MCP is on every plan ([pricing](https://poolday.ai/pricing)) |
 
 One smaller thing: annual commitments come with "bonus credits", but the pricing page doesn't say how many.
 
@@ -81,13 +77,13 @@ For a sense of scale, Creatify's AI video ad plans run from free to $136 a month
 
 ## Poolday alternatives
 
-| # | Tool | What it does | From | The catch |
-| --- | --- | --- | --- | --- |
-| **1** | **HYPD** (our tool) [Try free](https://app.hypd.ai/start?utm_source=tools&utm_content=poolday-ai&utm_term=table) | Connects Claude or ChatGPT to your Meta, TikTok and Google ad accounts. Ranks your creatives by spend, CTR and ROAS, flags fatigue and tells you what to scale, refresh or cut | Free, then $19.99/mo | Doesn't make videos. It tells you which ones to make |
-| 2 | [Creatify](https://www.creatify.ai/pricing) | AI video ads from a product URL, with AI avatars | Free (watermarked), then $10/mo | Credit-based |
-| 3 | Poolday AI | AI agent that edits your own footage into on-brand ad variations | $1,250/mo | See Shortcomings and risks |
+| Tool | What it does | From | The catch |
+| --- | --- | --- | --- |
+| [Creatify](https://www.creatify.ai/pricing) | AI video ads from a product URL, with AI avatars | Free (watermarked), then $10/mo | Credit-based |
+| [HYPD](/tools/hypd-ai) | Connects Claude or ChatGPT to your Meta, TikTok and Google ad accounts. Ranks your creatives by spend, CTR and ROAS, flags fatigue and tells you what to scale, refresh or cut | Free, then $19.99/mo | Doesn't make videos. It tells you which ones to make |
+| Poolday AI | AI agent that edits your own footage into on-brand ad variations | $1,250/mo | See Shortcomings and risks |
 
-If you're deciding whether to spend $1,250 a month on more video, start by finding out which of your current ads earn their spend. HYPD reads your Meta and TikTok accounts and tells you which creatives and formats are winning and which are worn out, so you can brief the right variations, whatever tool makes them. Poolday is the better fit if you already know what works, have plenty of raw footage and need a lot of on-brand edits every week.
+Poolday is built for teams that already know what creative angles work, have plenty of raw footage and need high-volume on-brand edits each week. Lower-budget teams or those looking for avatar-based generation or creative performance analytics typically pair or substitute lighter tools.
 
 ## FAQ
 
@@ -101,15 +97,9 @@ If you're deciding whether to spend $1,250 a month on more video, start by findi
 
 **Does Poolday connect to Meta or TikTok Ads?** Meta Ads and TikTok Ads are among the 238 connectors on its integrations page. MCP access is on every plan, and API access comes with the $5,000 Business plan.
 
-**What's a cheaper alternative to Poolday?** Creatify starts free and its paid plans begin at $10 a month. If the real question is which creatives to make next, HYPD ranks your existing Meta and TikTok ads by spend, CTR and ROAS for free.
+**What's a cheaper alternative to Poolday?** Creatify starts free and its paid plans begin at $10 a month. PlentyLabs starts at €13 a month billed yearly for a multi-model creative workspace.
 
 **Is Poolday the same as Poolside AI?** No. Poolside AI is a coding-model company. Poolday AI, formerly Viraaal UGC, makes video ads.
-
-## Know which ads to make before you pay to make more of them
-
-HYPD connects Claude and ChatGPT to your Meta, TikTok and Google ad accounts and ranks every creative by what it actually returned. Ask which ads to scale, refresh or cut and get the numbers behind the answer. More than 30,000 people have signed up.
-
-[Start free](https://app.hypd.ai/start?utm_source=tools&utm_content=poolday-ai&utm_term=bottom) [See the creative analyzer](https://www.hypd.ai/templates/meta-ads-creative-analyzer)
 
 *Last verified 17 November 2026.*
 
