@@ -203,9 +203,9 @@ export default function Submit() {
             site, or submit for standard manual editorial review.
           </p>
 
-          <div className="mt-6 grid gap-4 md:grid-cols-2" style={{ maxWidth: 880 }}>
+          <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2" style={{ maxWidth: 880 }}>
             <div
-              className="p-4"
+              className="min-w-0 p-4"
               style={{
                 background: "var(--surface-raised)",
                 border: "1px solid var(--signal)",
@@ -226,7 +226,7 @@ export default function Submit() {
             </div>
 
             <div
-              className="p-4"
+              className="min-w-0 p-4"
               style={{
                 background: "var(--surface-raised)",
                 border: "1px solid var(--rule-strong)",
@@ -250,9 +250,9 @@ export default function Submit() {
 
       <main className="flex-1">
         <div className="ix-wrap py-10">
-          <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_380px] lg:items-start">
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1fr)_380px] lg:gap-10 lg:items-start">
             {/* Left column: Submission form */}
-            <div>
+            <div className="min-w-0">
               {submitted ? (
                 <div
                   className="p-6"
@@ -288,7 +288,7 @@ export default function Submit() {
                 <form
                   onSubmit={handleSubmit}
                   noValidate
-                  className="space-y-6 p-6 sm:p-8"
+                  className="min-w-0 space-y-6 p-4 sm:p-8"
                   style={{
                     background: "var(--surface-raised)",
                     border: "1px solid var(--rule-strong)",
@@ -319,10 +319,7 @@ export default function Submit() {
                   )}
 
                   {/* Honeypot field — hidden from humans */}
-                  <div
-                    aria-hidden="true"
-                    style={{ position: "absolute", left: "-9999px", width: 1, height: 1, overflow: "hidden" }}
-                  >
+                  <div aria-hidden="true" className="sr-only">
                     <label htmlFor="company_website_confirm">Leave this field empty</label>
                     <input
                       id="company_website_confirm"
@@ -335,8 +332,8 @@ export default function Submit() {
                     />
                   </div>
 
-                  <div className="grid gap-5 sm:grid-cols-2">
-                    <div>
+                  <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                    <div className="min-w-0">
                       <label htmlFor="toolName" className="field-label uppercase block mb-1.5">
                         Tool name *
                       </label>
@@ -379,8 +376,8 @@ export default function Submit() {
                     </div>
                   </div>
 
-                  <div className="grid gap-5 sm:grid-cols-2">
-                    <div>
+                  <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                    <div className="min-w-0">
                       <label htmlFor="categorySelection" className="field-label uppercase block mb-1.5">
                         Category *
                       </label>
@@ -496,8 +493,8 @@ export default function Submit() {
                     )}
                   </div>
 
-                  <div className="grid gap-5 sm:grid-cols-2 pt-2" style={{ borderTop: "1px solid var(--rule)" }}>
-                    <div>
+                  <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 pt-2" style={{ borderTop: "1px solid var(--rule)" }}>
+                    <div className="min-w-0">
                       <label htmlFor="contactName" className="field-label uppercase block mb-1.5">
                         Your name *
                       </label>
@@ -556,7 +553,7 @@ export default function Submit() {
                     </label>
                     <p className="caption mb-2.5" style={{ color: "var(--graphite)" }}>
                       Paste the exact page on your site where you added our badge or link to{" "}
-                      <code>https://theaimarketingindex.com/</code>.
+                      <code style={{ overflowWrap: "anywhere" }}>https://theaimarketingindex.com/</code>.
                     </p>
                     <input
                       id="backlinkUrl"
@@ -581,7 +578,7 @@ export default function Submit() {
                     <button
                       type="submit"
                       disabled={submitting}
-                      className="ix-btn ix-btn--primary"
+                      className="ix-btn ix-btn--primary w-full justify-center sm:w-auto"
                       data-testid="button-submit-tool"
                     >
                       {submitting ? "Submitting…" : "Submit tool"}
@@ -592,9 +589,9 @@ export default function Submit() {
             </div>
 
             {/* Right column: Badge embed snippet */}
-            <aside className="space-y-5 lg:sticky lg:top-28">
+            <aside className="min-w-0 space-y-5 lg:sticky lg:top-28">
               <div
-                className="p-6"
+                className="min-w-0 p-4 sm:p-6"
                 style={{
                   background: "var(--surface-raised)",
                   border: "1px solid var(--rule-strong)",
@@ -628,8 +625,8 @@ export default function Submit() {
                   />
                 </div>
 
-                <div className="mt-4">
-                  <div className="flex items-center justify-between mb-1.5">
+                <div className="mt-4 min-w-0">
+                  <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
                     <span className="field-label uppercase" style={{ color: "var(--graphite)" }}>
                       HTML snippet
                     </span>
@@ -651,7 +648,7 @@ export default function Submit() {
                     </button>
                   </div>
                   <pre
-                    className="overflow-x-auto p-3 text-[12px] leading-relaxed"
+                    className="max-w-full overflow-x-auto p-3 text-[12px] leading-relaxed"
                     style={{
                       background: "var(--surface)",
                       border: "1px solid var(--rule)",

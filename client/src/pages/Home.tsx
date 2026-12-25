@@ -109,14 +109,14 @@ export default function Home() {
                 Get featured →
               </Link>
             </div>
-            <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {featuredTools.map((tool) => {
                 const category = categories.find((c) => c.id === tool.category);
                 const subcategory = category?.subcategories.find((s) => s.id === tool.subcategory);
                 return (
                   <article
                     key={tool.id}
-                    className="flex cursor-pointer flex-col justify-between gap-3 p-4 transition-colors"
+                    className="flex min-w-0 cursor-pointer flex-col justify-between gap-3 p-4 transition-colors"
                     style={{
                       background: "var(--surface-raised)",
                       border: "1px solid var(--rule-strong)",
