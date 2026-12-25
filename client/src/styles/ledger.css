@@ -310,6 +310,7 @@ ul.ix-chips { list-style: none; margin-left: 0; padding-left: 0; }
   color: var(--graphite); border: var(--stroke-hairline) solid var(--rule-strong); border-radius: var(--radius-sm); }
 .ix-tag--reviewed { color: var(--signal-text); border-color: var(--signal); }
 .ix-tag--reviewed::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent-fill); }
+.ix-tag--featured { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--on-accent); font-weight: 600; }
 @media (max-width: 640px) {
   .ix-row--ledger { row-gap: var(--space-2); }
   /* The tab row scrolls sideways with no scrollbar; fade its right edge so the cut-off items read as "more". */

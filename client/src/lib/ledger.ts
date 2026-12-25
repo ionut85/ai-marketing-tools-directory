@@ -62,6 +62,9 @@ export const isReviewed = (tool: { slug: string; profile?: boolean }) => !tool.p
 
 /** Agencies sell done-for-you services, not a self-serve tool. */
 export const isAgency = (tool: { agency?: boolean }) => tool.agency === true;
+
+/** Featured tools are highlighted on the homepage (e.g. verified backlink partners). */
+export const isFeatured = (tool: { featured?: boolean }) => tool.featured === true;
 const rank = (t: { name: string; slug: string; priceFrom?: string; agency?: boolean; profile?: boolean }) => (isAcquired(t) || isAgency(t) ? 3 : isReviewed(t) ? 0 : t.priceFrom ? 1 : 2);
 /** Default order everywhere: reviewed tools, then tools with a published price, then the rest; acquired products last. */
 export const editorialOrder = <T extends { name: string; slug: string; priceFrom?: string; agency?: boolean; profile?: boolean }>(list: T[]) =>

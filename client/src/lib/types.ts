@@ -29,6 +29,12 @@ export interface Tool {
   profile?: boolean;
   /** Sells services (done-for-you work), not a self-serve tool. */
   agency?: boolean;
+  /** Highlighted on the homepage (verified backlink partner). */
+  featured?: boolean;
+  /** ISO date (YYYY-MM-DD) when the tool became featured. */
+  featuredSince?: string;
+  /** URL on the vendor's site where the Index badge/link is placed. */
+  backlinkUrl?: string;
   founded: number | null;
   social: {
     // Company-level handles

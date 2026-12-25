@@ -7,6 +7,7 @@ import { StageTabs } from "./StageTabs";
 const destinations = [
   { href: "/category/general", label: "General" },
   { href: "/landscape", label: "Landscape" },
+  { href: "/submit", label: "Submit" },
   { href: "/about", label: "About" },
 ];
 

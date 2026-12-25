@@ -1,3 +1,4 @@
+import { Link } from "wouter";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SEO, generateDirectoryJsonLd } from "@/components/SEO";
@@ -84,7 +85,9 @@ export default function About() {
             <section className="mt-10">
               <h2 className="headline-3 pb-3" style={{ borderBottom: "2px solid var(--ink)" }}>Submit a tool</h2>
               <p className="body mt-3">
-                Know a tool the Index should include? Email <a href="mailto:contact@hypd.ai">contact@hypd.ai</a>.
+                Know a tool the Index should include?{" "}
+                <Link href="/submit" data-testid="link-about-submit">Submit it for free</Link> — sites that add our
+                badge get automatic approval and a homepage highlight, and all other submissions are reviewed manually.
               </p>
             </section>
           </div>

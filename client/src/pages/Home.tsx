@@ -1,16 +1,17 @@
 import { useState, useEffect, useRef } from "react";
-import { useLocation } from "wouter";
+import { Link, useLocation } from "wouter";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SearchBar } from "@/components/SearchBar";
 import { FilterBar } from "@/components/FilterBar";
 import { JobIndex } from "@/components/JobIndex";
 import { ToolGrid } from "@/components/ToolGrid";
+import { ToolLogo } from "@/components/LogoFallback";
 import { Pager } from "@/components/Pager";
 import { SEO, generateDirectoryJsonLd } from "@/components/SEO";
 import { useToolList } from "@/hooks/use-tool-list";
 import { getList, getParam } from "@/lib/urlState";
-import { editorialOrder } from "@/lib/ledger";
+import { displayName, editorialOrder, isFeatured, pricingLabel, sentenceCase } from "@/lib/ledger";
 import type { Tool, Category, UseCase } from "@/lib/types";
 
 import toolsData from "@/data/tools.json";
@@ -38,6 +39,7 @@ function searchScore(tool: Tool, q: string) {
 }
 
 const ordered = editorialOrder(tools);
+const featuredTools = ordered.filter(isFeatured);
 
 export default function Home() {
   const [, setLocation] = useLocation();
@@ -89,6 +91,79 @@ export default function Home() {
       </section>
 
       <main className="flex-1">
+        {featuredTools.length > 0 && !list.q && (
+          <section
+            className="ix-wrap pt-8 pb-2"
+            aria-labelledby="featured-heading"
+            data-testid="section-featured-tools"
+          >
+            <div className="flex flex-wrap items-baseline justify-between gap-3 pb-3" style={{ borderBottom: "2px solid var(--ink)" }}>
+              <div className="flex items-center gap-2.5">
+                <span
+                  aria-hidden="true"
+                  style={{ width: 8, height: 8, borderRadius: "50%", background: "var(--accent-fill)", display: "inline-block" }}
+                />
+                <h2 id="featured-heading" className="headline-3">Featured tools</h2>
+              </div>
+              <Link href="/submit" className="field-label uppercase" style={{ textDecoration: "none" }}>
+                Get featured →
+              </Link>
+            </div>
+            <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {featuredTools.map((tool) => {
+                const category = categories.find((c) => c.id === tool.category);
+                const subcategory = category?.subcategories.find((s) => s.id === tool.subcategory);
+                return (
+                  <article
+                    key={tool.id}
+                    className="flex cursor-pointer flex-col justify-between gap-3 p-4 transition-colors"
+                    style={{
+                      background: "var(--surface-raised)",
+                      border: "1px solid var(--rule-strong)",
+                      borderRadius: "var(--radius-md)",
+                    }}
+                    onClick={() => setLocation(`/tools/${tool.slug}`)}
+                    data-testid={`card-featured-${tool.slug}`}
+                  >
+                    <div className="flex items-start gap-3">
+                      <ToolLogo tool={tool} />
+                      <div className="min-w-0 flex-1">
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          <Link
+                            href={`/tools/${tool.slug}`}
+                            className="tool-name hover:underline"
+                            style={{ color: "var(--ink)", textDecoration: "none" }}
+                            onClick={(e) => e.stopPropagation()}
+                          >
+                            {displayName(tool)}
+                          </Link>
+                          <span className="ix-tag ix-tag--featured" style={{ marginLeft: 0 }}>Featured</span>
+                        </div>
+                        <div className="caption uppercase mt-0.5" style={{ color: "var(--graphite)", letterSpacing: "0.04em" }}>
+                          <span style={{ color: category && category.id !== "general" ? `var(--stage-${category.id})` : undefined }}>
+                            {category?.name}
+                            {subcategory ? " · " : ""}
+                          </span>
+                          {subcategory ? sentenceCase(subcategory.name) : ""}
+                        </div>
+                      </div>
+                    </div>
+                    <p className="body-small line-clamp-2" style={{ color: "var(--graphite)" }}>
+                      {tool.tagline}
+                    </p>
+                    <div className="flex items-center justify-between pt-2" style={{ borderTop: "1px solid var(--rule)" }}>
+                      <span className="caption ix-tnum" style={{ color: "var(--ink)" }}>
+                        {tool.priceFrom ? `${tool.priceFrom} · ${pricingLabel(tool.pricing)}` : pricingLabel(tool.pricing)}
+                      </span>
+                      <span className="field-label uppercase" style={{ color: "var(--link)" }}>View →</span>
+                    </div>
+                  </article>
+                );
+              })}
+            </div>
+          </section>
+        )}
+
         <div className="ix-wrap py-6 md:py-8" id="results">
           <h2 className="sr-only">All tools</h2>
           <FilterBar

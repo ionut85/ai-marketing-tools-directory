@@ -250,7 +250,7 @@ function toolLinkList(tools: Tool[]): string {
 }
 
 function siteNav(categories: Category[]): string {
-  return `<nav aria-label="Main"><a href="/">${escapeHtml(BASE_TITLE)}</a> · <a href="/landscape">Landscape</a> · <a href="/about">About</a> · ${categories
+  return `<nav aria-label="Main"><a href="/">${escapeHtml(BASE_TITLE)}</a> · <a href="/landscape">Landscape</a> · <a href="/submit">Submit</a> · <a href="/about">About</a> · ${categories
     .map((c) => `<a href="/category/${escapeHtml(c.id)}">${escapeHtml(c.name)}</a>`)
     .join(" · ")}</nav>`;
 }
@@ -552,7 +552,23 @@ function renderAbout(c: Catalogue, baseUrl: string): RenderedPage {
 <h2>What you'll find</h2><ul><li><strong>Directory:</strong> searchable ledger rows with stage, job and price for every tool</li><li><strong>Landscape:</strong> a map of where tools cluster and how the field is shifting</li><li><strong>Coverage:</strong> the application layer (marketing workflows and tooling), not the infrastructure or model stack</li></ul>
 <h2>What we cover</h2><ul><li><strong>Plan:</strong> market research, audience intelligence, competitive analysis, AI assistants</li><li><strong>Create:</strong> ad creative, copywriting and SEO, landing pages, social and influencers</li><li><strong>Activate:</strong> campaign management, email and outreach, AI ad platforms, shopping assistants</li><li><strong>Measure:</strong> attribution, analytics, AI visibility (GEO)</li></ul>
 <h2>What's next</h2><ul><li><strong>Data:</strong> the dataset available over MCP and as a ChatGPT app</li><li><strong>Comparison:</strong> side-by-side comparisons of two to four tools</li><li><strong>Additions:</strong> faster, more automated discovery of new tools</li></ul>
-<h2>Submit a tool</h2><p>Know a tool the Index should include? Email <a href="mailto:contact@hypd.ai">contact@hypd.ai</a>.</p></main>`,
+<h2>Submit a tool</h2><p>Know a tool the Index should include? <a href="/submit">Submit it for free</a> — sites that add our badge get automatic approval and a homepage highlight, and all other submissions are reviewed manually.</p></main>`,
+  };
+}
+
+function renderSubmit(c: Catalogue, baseUrl: string): RenderedPage {
+  // Mirrors client/src/pages/Submit.tsx.
+  return {
+    status: 200,
+    title: `Submit a tool | ${BASE_TITLE}`,
+    description:
+      "Submit an AI marketing tool to The AI Marketing Index for free. Sites that add our badge or link get automatic approval and a homepage highlight; others are reviewed manually.",
+    canonicalPath: "/submit",
+    ogType: "website",
+    noindex: false,
+    jsonLd: [directoryJsonLd(baseUrl)],
+    bodyHtml: `${siteNav(c.categories)}<main><h1>Submit an AI marketing tool</h1>
+<p>Listing in The AI Marketing Index is free. Sites that add our badge or a plain followed link to theaimarketingindex.com get automatic approval and a homepage highlight; all other submissions are reviewed manually.</p></main>`,
   };
 }
 
@@ -567,7 +583,7 @@ function siteFooter(categories: Category[]): string {
           .join("")}</ul></li>`,
     )
     .join("");
-  return `<footer><nav aria-label="Footer"><ul>${groups}</ul><p><a href="/landscape">Landscape</a> · <a href="/about">About</a> · Published by <a href="https://www.hypd.ai/">HYPD</a></p></nav></footer>`;
+  return `<footer><nav aria-label="Footer"><ul>${groups}</ul><p><a href="/landscape">Landscape</a> · <a href="/submit">Submit a tool</a> · <a href="/about">About</a> · Published by <a href="https://www.hypd.ai/">HYPD</a></p></nav></footer>`;
 }
 
 /** Resolve a request path to its server-rendered page. */
@@ -584,6 +600,7 @@ function route(pathname: string, baseUrl: string, c: Catalogue): RenderedPage {
   if (clean === "/") return renderHome(c, baseUrl);
   if (clean === "/landscape") return renderLandscape(c, baseUrl);
   if (clean === "/about") return renderAbout(c, baseUrl);
+  if (clean === "/submit") return renderSubmit(c, baseUrl);
   if (parts[0] === "tools" && parts.length === 2) return renderTool(parts[1], c, baseUrl);
   if (parts[0] === "category" && parts.length === 2) return renderCategory(parts[1], c, baseUrl);
   if (parts[0] === "category" && parts.length === 3) {

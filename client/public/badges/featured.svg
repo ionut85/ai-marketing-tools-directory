@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 48" width="232" height="48" role="img" aria-label="Featured on The AI Marketing Index">
+  <title>Featured on The AI Marketing Index</title>
+  <rect x="0.5" y="0.5" width="231" height="47" rx="8" fill="#0B0A08" stroke="#3A352E"/>
+  <rect x="12" y="10" width="20" height="28" fill="#F4EFE6"/>
+  <rect x="32" y="25" width="6" height="8" fill="#FFB400"/>
+  <text x="48" y="20" fill="#FFB400" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="600" letter-spacing="1.2">FEATURED ON</text>
+  <text x="48" y="35" fill="#F4EFE6" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" font-weight="600">The AI Marketing Index</text>
+</svg>

@@ -68,7 +68,7 @@ export function Footer() {
           <ul>
             <li><Link href="/about" data-testid="link-footer-about">About</Link></li>
             <li>
-              <a href="mailto:contact@hypd.ai?subject=Tool%20submission" data-testid="link-submit-tool">Submit a tool</a>
+              <Link href="/submit" data-testid="link-submit-tool">Submit a tool</Link>
             </li>
           </ul>
         </div>

@@ -72,6 +72,12 @@ export async function registerRoutes(
     <lastmod>${today}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>${baseUrl}/submit</loc>
+    <lastmod>${today}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>`;
     
     for (const category of categories) {
@@ -148,6 +154,7 @@ This directory helps marketing professionals find and evaluate AI tools across f
 - [Home](${baseUrl}/): Browse and search all ${tools.length} AI marketing tools
 - [Landscape View](${baseUrl}/landscape): Visual overview of tools organized by category
 - [About](${baseUrl}/about): Learn more about this directory
+- [Submit a Tool](${baseUrl}/submit): Submit an AI marketing tool for free
 
 ## Categories
 `;

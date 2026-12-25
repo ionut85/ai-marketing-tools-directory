@@ -15,6 +15,7 @@ import CategoryPage from "@/pages/CategoryPage";
 import SubcategoryPage from "@/pages/SubcategoryPage";
 import Landscape from "@/pages/Landscape";
 import About from "@/pages/About";
+import Submit from "@/pages/Submit";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -29,6 +30,7 @@ function Router() {
       <Route path="/category/:slug" component={CategoryPage} />
       <Route path="/landscape" component={Landscape} />
       <Route path="/about" component={About} />
+      <Route path="/submit" component={Submit} />
       <Route component={NotFound} />
     </Switch>
   );

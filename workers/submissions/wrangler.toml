@@ -1,0 +1,9 @@
+name = "ami-submissions"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ami_submissions"
+database_id = "e8fa92ce-3de4-4ddd-ae3a-ec64e1eab2a0"
