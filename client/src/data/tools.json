@@ -2330,6 +2330,32 @@
     }
   },
   {
+    "id": "agencyops",
+    "slug": "agencyops",
+    "name": "AgencyOps by Launch Automation",
+    "tagline": "An AI command center for digital agency delivery",
+    "seoTitle": "AgencyOps by Launch Automation: Features, Price and Limits (2026)",
+    "seoDescription": "What AgencyOps does for digital agencies: scope checks, handoffs, launch readiness, capacity and revenue leaks, the ATLAS assistant, pricing and limits.",
+    "description": "AgencyOps is a command center for digital agencies from Launch Automation. It checks client requests against the signed agreement, turns approved scope into handoffs, tracks launch readiness, capacity and possible revenue leaks, and includes ATLAS, an AI assistant that answers from the agency records and drafts without sending on its own. The product page says the price follows the scope agreed, and Launch Automation lists custom AI command centers from $497 a month. A public demo uses sample data.",
+    "logo": "/logos/agencyops.svg",
+    "screenshot": null,
+    "website": "https://launchautomation.ai/ai-command-center/agencyops",
+    "category": "general",
+    "subcategory": null,
+    "useCases": [
+      "workflow-automation",
+      "ai-agents"
+    ],
+    "pricing": "subscription",
+    "companyType": "private",
+    "profile": true,
+    "founded": null,
+    "social": {
+      "linkedin": null,
+      "twitter": null
+    }
+  },
+  {
     "id": "v0-vercel",
     "slug": "v0-vercel",
     "name": "V0 by Vercel",
