@@ -23,7 +23,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/artificial-societies",
       "twitter": "https://x.com/societies_ai"
-    }
+    },
+    "priceSource": "https://societies.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "withmarket-ai",
@@ -47,7 +50,10 @@
     "social": {
       "linkedin": null,
       "twitter": "https://x.com/WithMarketAI"
-    }
+    },
+    "priceSource": "https://withmarket.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "site-unavailable"
   },
   {
     "id": "nogood-cro",
@@ -71,7 +77,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/nogood/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://nogood.io/conversion-rate-optimization-services/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "ask-bosco",
@@ -123,7 +132,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/memorable-io/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.memorable.io/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "site-unavailable"
   },
   {
     "id": "cldr-ai",
@@ -146,7 +158,10 @@
     "social": {
       "linkedin": null,
       "twitter": null
-    }
+    },
+    "priceSource": "https://cldr.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "site-unavailable"
   },
   {
     "id": "sphinx-mind",
@@ -170,7 +185,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/sphinxmind/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.sphinxmind.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "site-unavailable"
   },
   {
     "id": "albert-ai",
@@ -193,7 +211,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/albert-technologies-ltd/",
       "twitter": "https://x.com/Albert_AI"
-    }
+    },
+    "priceSource": "https://albert.ai/pricing",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "opteo",
@@ -245,7 +266,10 @@
     "social": {
       "linkedin": null,
       "twitter": null
-    }
+    },
+    "priceFrom": "Free plan, paid from $100/mo",
+    "priceSource": "https://toffu.ai/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "fyli-ai",
@@ -269,7 +293,10 @@
     "social": {
       "linkedin": null,
       "twitter": null
-    }
+    },
+    "priceSource": "https://fyli.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "site-unavailable"
   },
   {
     "id": "mycofoundr-ai",
@@ -291,7 +318,10 @@
     "social": {
       "linkedin": null,
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.myfoundr.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "glorya-ai",
@@ -343,7 +373,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/ninjacat/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.ninjacat.io/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "dicer-ai",
@@ -367,7 +400,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/dicerai/",
       "twitter": "https://x.com/dicermarketing"
-    }
+    },
+    "priceFrom": "From $199/mo",
+    "priceSource": "https://www.dicer.ai/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "omniperform",
@@ -392,7 +428,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/omniperform/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.omniperform.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "viant-ai",
@@ -415,7 +454,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/viant/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.viantinc.com/ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "splitmetrics-ai",
@@ -443,7 +485,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/split-metrics/",
       "twitter": "https://x.com/splitmetrics"
-    }
+    },
+    "priceFrom": "Free Starter plan; paid plans by quote",
+    "priceSource": "https://splitmetrics.com/acquire/pricing/",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "buildpad",
@@ -490,7 +535,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/pixisai/",
       "twitter": null
-    }
+    },
+    "priceFrom": "Visibility from $100/mo; Prism and Adroom by quote",
+    "priceSource": "https://pixis.ai/pricing/",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "swydo",
@@ -539,7 +587,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/pagent-ai/",
       "twitter": null
-    }
+    },
+    "priceFrom": "From €249/mo, excl. VAT",
+    "priceSource": "https://www.pagent.ai/",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "adsmurai-dashboards",
@@ -562,7 +613,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/adsmurai/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.adsmurai.com/en/product/dashboards",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "boring-ads",
@@ -587,7 +641,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/boringads/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.boringads.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "site-unavailable"
   },
   {
     "id": "mindmetrics",
@@ -611,7 +668,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/mindmetricsai/",
       "twitter": null
-    }
+    },
+    "priceFrom": "From €99/mo, excl. VAT",
+    "priceSource": "https://mindmetrics.ai/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "daypart-ai",
@@ -637,7 +697,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/daypart",
       "twitter": "https://x.com/daypartai"
-    }
+    },
+    "priceSource": "https://www.daypart.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "site-unavailable"
   },
   {
     "id": "getcrux",
@@ -661,7 +724,10 @@
     "social": {
       "linkedin": null,
       "twitter": null
-    }
+    },
+    "priceFrom": "From $1,500/mo",
+    "priceSource": "https://getcrux.ai/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "hyros",
@@ -688,7 +754,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/hyros-software",
       "twitter": "https://x.com/hyros_official"
-    }
+    },
+    "priceSource": "https://hyros.com/pricing-ai-tracking",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "paragone",
@@ -712,7 +781,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/paragone-ai/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://paragone.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "site-unavailable"
   },
   {
     "id": "crumbless-ai",
@@ -763,7 +835,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/ml6/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.ml6.eu/en/superintelligence/agentic-ai/marketing",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "bluefish-ai",
@@ -789,7 +864,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/bluefish-ai/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.bluefishai.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "operand",
@@ -811,7 +889,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/operandofficial/",
       "twitter": "https://x.com/operand_ai"
-    }
+    },
+    "priceSource": "https://www.operand.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "hypd-ai",
@@ -917,7 +998,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/blobr/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.blobr.io/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "site-unavailable"
   },
   {
     "id": "stationone-kochava",
@@ -1151,7 +1235,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/showcase/amazonadvertising/",
       "twitter": "https://twitter.com/AmazonAds/"
-    }
+    },
+    "priceSource": "https://advertising.amazon.com/solutions/products/ads-agent",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "walmart-sparky",
@@ -1199,7 +1286,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/branch-metrics/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.branch.io/pricing/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "singular-mcp",
@@ -1475,7 +1565,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/xandr/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://learn.microsoft.com/en-us/xandr/monetize/copilot-in-microsoft-monetize",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "ppc-io-mcp",
@@ -1603,7 +1696,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/jellyfish/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.jellyfish.com/en-us/agents/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "julius-ai",
@@ -1685,7 +1781,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/akkio/",
       "twitter": "https://twitter.com/AkkioHQ"
-    }
+    },
+    "priceSource": "https://www.akkio.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "bluealpha-ai",
@@ -1713,7 +1812,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/bluealphalabs/",
       "twitter": "https://x.com/BlueAlphaAI"
-    }
+    },
+    "priceSource": "https://bluealpha.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "massive-dynamic",
@@ -1737,7 +1839,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/massive-dynamic-ai/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.massive-dynamic.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "koah-labs",
@@ -1760,7 +1865,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/koahlabs/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.koahlabs.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "agentmark",
@@ -1784,7 +1892,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/agentmark/",
       "twitter": null
-    }
+    },
+    "priceFrom": "From $500/mo (Launch), billed quarterly",
+    "priceSource": "https://www.agentmark.ai/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "kai-kayzen",
@@ -1861,7 +1972,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/viral-app/",
       "twitter": null
-    }
+    },
+    "priceFrom": "From $199/mo, or $139/mo billed yearly",
+    "priceSource": "https://viral.app/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "mindchain-hypermindz",
@@ -1937,7 +2051,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/sambaintel",
       "twitter": "https://x.com/sambaintel"
-    }
+    },
+    "priceSource": "https://samba.com/insights/adcp-the-open-standard-for-agentic-advertising",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "indiegrow",
@@ -1983,7 +2100,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/arcads-ai",
       "twitter": "https://twitter.com/arcads_ai"
-    }
+    },
+    "priceFrom": "From $88/mo, billed yearly ($1,056/yr)",
+    "priceSource": "https://help.arcads.ai/en/articles/18529636-black-friday-2026-everything-about-the-offer",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "poolday-ai",
@@ -2036,7 +2156,10 @@
     "social": {
       "linkedin": null,
       "twitter": null
-    }
+    },
+    "priceSource": "https://morphiq.xyz/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "site-unavailable"
   },
   {
     "id": "vibe",
@@ -2059,7 +2182,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/vibedotco",
       "twitter": "https://twitter.com/vibedotco"
-    }
+    },
+    "priceFrom": "CPM $15 to $35, no platform fee",
+    "priceSource": "https://www.vibe.co/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "streamr",
@@ -2081,7 +2207,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/streamrai",
       "twitter": "https://x.com/streamrdotai"
-    }
+    },
+    "priceSource": "https://streamr.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "olyzon",
@@ -2105,7 +2234,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/olyzon/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.olyzon.tv/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "swivel-ad-server",
@@ -2132,7 +2264,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/swivel-ops/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://swivel.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "growaso",
@@ -2259,7 +2394,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/upsidelabs/",
       "twitter": "https://x.com/upsidegtm"
-    }
+    },
+    "priceSource": "https://www.upside.tech/pricing",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "peec-ai",
@@ -2342,7 +2480,10 @@
     "social": {
       "linkedin": null,
       "twitter": null
-    }
+    },
+    "priceSource": "https://chatgptsearchconsole.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "agencyops",
@@ -2368,7 +2509,10 @@
     "social": {
       "linkedin": null,
       "twitter": null
-    }
+    },
+    "priceSource": "https://launchautomation.ai/ai-command-center/agencyops",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "v0-vercel",
@@ -2390,7 +2534,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/vercel/",
       "twitter": null
-    }
+    },
+    "priceFrom": "Free plan, Plus $30/user/mo (shown discounted from $90)",
+    "priceSource": "https://v0.app/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "pomelli-google",
@@ -2442,7 +2589,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/lindyai",
       "twitter": "https://x.com/getlindy"
-    }
+    },
+    "priceFrom": "Free plan, paid from $49.99/user/mo",
+    "priceSource": "https://www.lindy.ai/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "ava-artisan",
@@ -2469,7 +2619,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/artisanai",
       "twitter": "https://x.com/GetArtisanAI"
-    }
+    },
+    "priceSource": "https://www.artisan.co/pricing",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "n8n",
@@ -2493,7 +2646,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/n8n-io/",
       "twitter": "https://x.com/n8n_io"
-    }
+    },
+    "priceFrom": "Free trial; Starter from €20/mo, billed annually",
+    "priceSource": "https://n8n.io/pricing/",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "zapier-agents",
@@ -2517,7 +2673,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/zapier/",
       "twitter": "https://twitter.com/zapier"
-    }
+    },
+    "priceFrom": "Free plan, paid from $19.99/mo billed annually",
+    "priceSource": "https://zapier.com/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "agent-ai-hubspot",
@@ -2541,7 +2700,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/agentai/",
       "twitter": "https://twitter.com/agentai"
-    }
+    },
+    "priceSource": "https://www.builderpack.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "figma",
@@ -2564,7 +2726,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/figma",
       "twitter": "https://x.com/figma"
-    }
+    },
+    "priceFrom": "Free plan, Professional full seat from $16/mo",
+    "priceSource": "https://www.figma.com/pricing/",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "canva",
@@ -2588,7 +2753,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/canva",
       "twitter": "https://x.com/canva"
-    }
+    },
+    "priceFrom": "Free plan, Pro from €12/month",
+    "priceSource": "https://www.canva.com/pricing/",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "criteo-mcp-server",
@@ -2615,7 +2783,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/criteo",
       "twitter": "https://twitter.com/criteo"
-    }
+    },
+    "priceSource": "https://developers.criteo.com/mcp/docs/criteos-model-context-protocol-mcp",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "pubmatic-mcp",
@@ -2643,7 +2814,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/PubMatic",
       "twitter": "https://x.com/PubMatic"
-    }
+    },
+    "priceSource": "https://github.com/PubMatic/pubmatic-mcp-server",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "cloudx",
@@ -2666,7 +2840,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/cloudxinc/",
       "twitter": "https://x.com/cloudx"
-    }
+    },
+    "priceSource": "https://www.cloudx.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "gojiberry-ai",
@@ -2748,7 +2925,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/thrad-ai",
       "twitter": "https://x.com/Thrad_ai"
-    }
+    },
+    "priceFrom": "CPM or CPC auction pricing, no published rate",
+    "priceSource": "https://www.thrad.ai/resources/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "revenuecat-mcp-server",
@@ -2800,7 +2980,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/newton-research",
       "twitter": "https://twitter.com/NewtonResearch"
-    }
+    },
+    "priceSource": "https://www.newton.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "satori-ads",
@@ -2823,7 +3006,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/satori-ads",
       "twitter": null
-    }
+    },
+    "priceSource": "https://satoriads.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "teknalab-ai",
@@ -2846,7 +3032,10 @@
     "social": {
       "linkedin": null,
       "twitter": null
-    }
+    },
+    "priceSource": "https://teknalab.ai/pricing",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "mediamint",
@@ -2875,7 +3064,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/mediamint/",
       "twitter": "https://x.com/media_mint"
-    }
+    },
+    "priceSource": "https://mediamint.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "fluent",
@@ -2897,7 +3089,10 @@
     "social": {
       "linkedin": "https://uk.linkedin.com/company/fluentdatahq",
       "twitter": "https://x.com/fluenthqdata"
-    }
+    },
+    "priceSource": "https://fluenthq.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "fload",
@@ -2949,7 +3144,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/toast-inc",
       "twitter": "https://twitter.com/toaborstware"
-    }
+    },
+    "priceSource": "https://pos.toasttab.com/products/toast-iq",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "rill-mcp",
@@ -2972,7 +3170,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/rilldata",
       "twitter": "https://x.com/RillData"
-    }
+    },
+    "priceFrom": "From $20/seat/mo (Rill Cloud Starter)",
+    "priceSource": "https://www.rilldata.com/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "llm-council",
@@ -3256,7 +3457,10 @@
       "linkedin": "https://www.linkedin.com/company/gooseworks-ai",
       "twitter": "https://x.com/GooseworksAI",
       "github": "https://github.com/gooseworks-ai/goose-skills"
-    }
+    },
+    "priceSource": "https://gooseworks.ai",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "clawe",
@@ -3528,7 +3732,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/velocityofficial/",
       "twitter": "https://x.com/GetVelocityIO"
-    }
+    },
+    "priceSource": "https://velocity.io/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "hypd-google-ads-mcp",
@@ -3558,7 +3765,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/wearehypd/",
       "twitter": "https://x.com/hypdai"
-    }
+    },
+    "priceFrom": "Free plan, paid from $19.99/mo",
+    "priceSource": "https://www.hypd.ai/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "hypd-meta-ads-mcp",
@@ -3588,7 +3798,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/wearehypd/",
       "twitter": "https://x.com/hypdai"
-    }
+    },
+    "priceFrom": "Free plan, paid from $19.99/mo",
+    "priceSource": "https://www.hypd.ai/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "citora-ai-visibility-audit",
