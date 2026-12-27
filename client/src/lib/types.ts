@@ -25,6 +25,8 @@ export interface Tool {
   useCases: string[];
   pricing: "free" | "freemium" | "subscription" | "usage-based" | "enterprise" | "performance" | "unknown";
   companyType: "indie" | "startup" | "private" | "public" | "established" | "oss";
+  /** Added in the December 2026 expansion. Without a written profile its page is noindex,follow. */
+  addedRecently?: boolean;
   /** The page body is a desk-researched profile, not a review: no Reviewed tag, filter or sort boost. */
   profile?: boolean;
   /** Sells services (done-for-you work), not a self-serve tool. */

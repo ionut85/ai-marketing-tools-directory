@@ -9,6 +9,8 @@ interface SEOProps {
   jsonLd?: object;
   /** Keep the page out of search results (not-found states). */
   noindex?: boolean;
+  /** Robots directive to use when noindex is set. Defaults to "noindex". */
+  robots?: string;
 }
 
 export interface BreadcrumbItem {
@@ -34,6 +36,7 @@ export function SEO({
   canonicalUrl,
   jsonLd,
   noindex = false,
+  robots = "noindex",
 }: SEOProps) {
   const fullTitle = title ? `${title} | ${BASE_TITLE}` : BASE_TITLE;
   const fullUrl = canonicalUrl ? `${BASE_URL}${canonicalUrl}` : BASE_URL;
@@ -58,7 +61,7 @@ export function SEO({
     // navigates on to a real page.
     const robotsMeta = document.querySelector('meta[name="robots"]');
     if (noindex) {
-      updateMeta("robots", "noindex");
+      updateMeta("robots", robots);
     } else if (robotsMeta) {
       robotsMeta.remove();
     }
@@ -104,7 +107,7 @@ export function SEO({
         jsonLdScript.remove();
       }
     };
-  }, [fullTitle, description, keywords, ogType, fullUrl, jsonLd, noindex]);
+  }, [fullTitle, description, keywords, ogType, fullUrl, jsonLd, noindex, robots]);
 
   return null;
 }

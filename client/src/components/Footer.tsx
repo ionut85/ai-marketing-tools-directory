@@ -66,6 +66,7 @@ export function Footer() {
         <div>
           <h5>The Index</h5>
           <ul>
+            <li><Link href="/blog" data-testid="link-footer-blog">Blog</Link></li>
             <li><Link href="/about" data-testid="link-footer-about">About</Link></li>
             <li>
               <Link href="/submit" data-testid="link-submit-tool">Submit a tool</Link>

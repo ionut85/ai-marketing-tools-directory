@@ -243,3 +243,8 @@
     inset: -1px;
   }
 }
+
+/* Blog posts: keep paragraphs, lists and quotes at a comfortable reading measure (about 80 characters),
+   while tables, images and code blocks can use the full article column. */
+.blog-prose :where(p, ul, ol, blockquote, h2, h3, h4) { max-width: 80ch; }
+.blog-prose :where(h2, h3) { scroll-margin-top: 7rem; }

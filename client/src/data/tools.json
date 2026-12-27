@@ -23,7 +23,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/artificial-societies",
       "twitter": "https://x.com/societies_ai"
-    }
+    },
+    "priceSource": "https://societies.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "withmarket-ai",
@@ -47,7 +50,10 @@
     "social": {
       "linkedin": null,
       "twitter": "https://x.com/WithMarketAI"
-    }
+    },
+    "priceSource": "https://withmarket.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "site-unavailable"
   },
   {
     "id": "nogood-cro",
@@ -71,7 +77,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/nogood/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://nogood.io/conversion-rate-optimization-services/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "ask-bosco",
@@ -123,7 +132,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/memorable-io/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.memorable.io/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "site-unavailable"
   },
   {
     "id": "cldr-ai",
@@ -146,7 +158,10 @@
     "social": {
       "linkedin": null,
       "twitter": null
-    }
+    },
+    "priceSource": "https://cldr.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "site-unavailable"
   },
   {
     "id": "sphinx-mind",
@@ -170,7 +185,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/sphinxmind/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.sphinxmind.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "site-unavailable"
   },
   {
     "id": "albert-ai",
@@ -193,7 +211,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/albert-technologies-ltd/",
       "twitter": "https://x.com/Albert_AI"
-    }
+    },
+    "priceSource": "https://albert.ai/pricing",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "opteo",
@@ -245,7 +266,10 @@
     "social": {
       "linkedin": null,
       "twitter": null
-    }
+    },
+    "priceFrom": "Free plan, paid from $100/mo",
+    "priceSource": "https://toffu.ai/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "fyli-ai",
@@ -269,7 +293,10 @@
     "social": {
       "linkedin": null,
       "twitter": null
-    }
+    },
+    "priceSource": "https://fyli.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "site-unavailable"
   },
   {
     "id": "mycofoundr-ai",
@@ -291,7 +318,10 @@
     "social": {
       "linkedin": null,
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.myfoundr.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "glorya-ai",
@@ -343,7 +373,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/ninjacat/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.ninjacat.io/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "dicer-ai",
@@ -367,7 +400,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/dicerai/",
       "twitter": "https://x.com/dicermarketing"
-    }
+    },
+    "priceFrom": "From $199/mo",
+    "priceSource": "https://www.dicer.ai/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "omniperform",
@@ -392,7 +428,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/omniperform/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.omniperform.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "viant-ai",
@@ -415,7 +454,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/viant/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.viantinc.com/ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "splitmetrics-ai",
@@ -443,7 +485,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/split-metrics/",
       "twitter": "https://x.com/splitmetrics"
-    }
+    },
+    "priceFrom": "Free Starter plan; paid plans by quote",
+    "priceSource": "https://splitmetrics.com/acquire/pricing/",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "buildpad",
@@ -490,7 +535,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/pixisai/",
       "twitter": null
-    }
+    },
+    "priceFrom": "Visibility from $100/mo; Prism and Adroom by quote",
+    "priceSource": "https://pixis.ai/pricing/",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "swydo",
@@ -539,7 +587,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/pagent-ai/",
       "twitter": null
-    }
+    },
+    "priceFrom": "From €249/mo, excl. VAT",
+    "priceSource": "https://www.pagent.ai/",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "adsmurai-dashboards",
@@ -562,7 +613,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/adsmurai/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.adsmurai.com/en/product/dashboards",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "boring-ads",
@@ -587,7 +641,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/boringads/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.boringads.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "site-unavailable"
   },
   {
     "id": "mindmetrics",
@@ -611,7 +668,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/mindmetricsai/",
       "twitter": null
-    }
+    },
+    "priceFrom": "From €99/mo, excl. VAT",
+    "priceSource": "https://mindmetrics.ai/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "daypart-ai",
@@ -637,7 +697,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/daypart",
       "twitter": "https://x.com/daypartai"
-    }
+    },
+    "priceSource": "https://www.daypart.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "site-unavailable"
   },
   {
     "id": "getcrux",
@@ -661,7 +724,10 @@
     "social": {
       "linkedin": null,
       "twitter": null
-    }
+    },
+    "priceFrom": "From $1,500/mo",
+    "priceSource": "https://getcrux.ai/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "hyros",
@@ -688,7 +754,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/hyros-software",
       "twitter": "https://x.com/hyros_official"
-    }
+    },
+    "priceSource": "https://hyros.com/pricing-ai-tracking",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "paragone",
@@ -712,7 +781,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/paragone-ai/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://paragone.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "site-unavailable"
   },
   {
     "id": "crumbless-ai",
@@ -763,7 +835,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/ml6/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.ml6.eu/en/superintelligence/agentic-ai/marketing",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "bluefish-ai",
@@ -789,7 +864,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/bluefish-ai/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.bluefishai.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "operand",
@@ -811,7 +889,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/operandofficial/",
       "twitter": "https://x.com/operand_ai"
-    }
+    },
+    "priceSource": "https://www.operand.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "hypd-ai",
@@ -917,7 +998,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/blobr/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.blobr.io/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "site-unavailable"
   },
   {
     "id": "stationone-kochava",
@@ -1151,7 +1235,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/showcase/amazonadvertising/",
       "twitter": "https://twitter.com/AmazonAds/"
-    }
+    },
+    "priceSource": "https://advertising.amazon.com/solutions/products/ads-agent",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "walmart-sparky",
@@ -1199,7 +1286,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/branch-metrics/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.branch.io/pricing/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "singular-mcp",
@@ -1475,7 +1565,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/xandr/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://learn.microsoft.com/en-us/xandr/monetize/copilot-in-microsoft-monetize",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "ppc-io-mcp",
@@ -1603,7 +1696,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/jellyfish/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.jellyfish.com/en-us/agents/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "julius-ai",
@@ -1685,7 +1781,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/akkio/",
       "twitter": "https://twitter.com/AkkioHQ"
-    }
+    },
+    "priceSource": "https://www.akkio.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "bluealpha-ai",
@@ -1713,7 +1812,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/bluealphalabs/",
       "twitter": "https://x.com/BlueAlphaAI"
-    }
+    },
+    "priceSource": "https://bluealpha.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "massive-dynamic",
@@ -1737,7 +1839,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/massive-dynamic-ai/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.massive-dynamic.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "koah-labs",
@@ -1760,7 +1865,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/koahlabs/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.koahlabs.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "agentmark",
@@ -1784,7 +1892,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/agentmark/",
       "twitter": null
-    }
+    },
+    "priceFrom": "From $500/mo (Launch), billed quarterly",
+    "priceSource": "https://www.agentmark.ai/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "kai-kayzen",
@@ -1861,7 +1972,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/viral-app/",
       "twitter": null
-    }
+    },
+    "priceFrom": "From $199/mo, or $139/mo billed yearly",
+    "priceSource": "https://viral.app/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "mindchain-hypermindz",
@@ -1937,7 +2051,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/sambaintel",
       "twitter": "https://x.com/sambaintel"
-    }
+    },
+    "priceSource": "https://samba.com/insights/adcp-the-open-standard-for-agentic-advertising",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "indiegrow",
@@ -1983,7 +2100,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/arcads-ai",
       "twitter": "https://twitter.com/arcads_ai"
-    }
+    },
+    "priceFrom": "From $88/mo, billed yearly ($1,056/yr)",
+    "priceSource": "https://help.arcads.ai/en/articles/18529636-black-friday-2026-everything-about-the-offer",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "poolday-ai",
@@ -2036,7 +2156,10 @@
     "social": {
       "linkedin": null,
       "twitter": null
-    }
+    },
+    "priceSource": "https://morphiq.xyz/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "site-unavailable"
   },
   {
     "id": "vibe",
@@ -2059,7 +2182,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/vibedotco",
       "twitter": "https://twitter.com/vibedotco"
-    }
+    },
+    "priceFrom": "CPM $15 to $35, no platform fee",
+    "priceSource": "https://www.vibe.co/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "streamr",
@@ -2081,7 +2207,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/streamrai",
       "twitter": "https://x.com/streamrdotai"
-    }
+    },
+    "priceSource": "https://streamr.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "olyzon",
@@ -2105,7 +2234,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/olyzon/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.olyzon.tv/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "swivel-ad-server",
@@ -2132,7 +2264,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/swivel-ops/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://swivel.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "growaso",
@@ -2259,7 +2394,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/upsidelabs/",
       "twitter": "https://x.com/upsidegtm"
-    }
+    },
+    "priceSource": "https://www.upside.tech/pricing",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "peec-ai",
@@ -2342,7 +2480,10 @@
     "social": {
       "linkedin": null,
       "twitter": null
-    }
+    },
+    "priceSource": "https://chatgptsearchconsole.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "agencyops",
@@ -2368,7 +2509,10 @@
     "social": {
       "linkedin": null,
       "twitter": null
-    }
+    },
+    "priceSource": "https://launchautomation.ai/ai-command-center/agencyops",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "v0-vercel",
@@ -2390,7 +2534,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/vercel/",
       "twitter": null
-    }
+    },
+    "priceFrom": "Free plan, Plus $30/user/mo (shown discounted from $90)",
+    "priceSource": "https://v0.app/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "pomelli-google",
@@ -2442,7 +2589,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/lindyai",
       "twitter": "https://x.com/getlindy"
-    }
+    },
+    "priceFrom": "Free plan, paid from $49.99/user/mo",
+    "priceSource": "https://www.lindy.ai/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "ava-artisan",
@@ -2469,7 +2619,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/artisanai",
       "twitter": "https://x.com/GetArtisanAI"
-    }
+    },
+    "priceSource": "https://www.artisan.co/pricing",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "n8n",
@@ -2493,7 +2646,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/n8n-io/",
       "twitter": "https://x.com/n8n_io"
-    }
+    },
+    "priceFrom": "Free trial; Starter from €20/mo, billed annually",
+    "priceSource": "https://n8n.io/pricing/",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "zapier-agents",
@@ -2517,7 +2673,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/zapier/",
       "twitter": "https://twitter.com/zapier"
-    }
+    },
+    "priceFrom": "Free plan, paid from $19.99/mo billed annually",
+    "priceSource": "https://zapier.com/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "agent-ai-hubspot",
@@ -2541,7 +2700,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/agentai/",
       "twitter": "https://twitter.com/agentai"
-    }
+    },
+    "priceSource": "https://www.builderpack.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "figma",
@@ -2564,7 +2726,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/figma",
       "twitter": "https://x.com/figma"
-    }
+    },
+    "priceFrom": "Free plan, Professional full seat from $16/mo",
+    "priceSource": "https://www.figma.com/pricing/",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "canva",
@@ -2588,7 +2753,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/canva",
       "twitter": "https://x.com/canva"
-    }
+    },
+    "priceFrom": "Free plan, Pro from €12/month",
+    "priceSource": "https://www.canva.com/pricing/",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "criteo-mcp-server",
@@ -2615,7 +2783,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/criteo",
       "twitter": "https://twitter.com/criteo"
-    }
+    },
+    "priceSource": "https://developers.criteo.com/mcp/docs/criteos-model-context-protocol-mcp",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "pubmatic-mcp",
@@ -2643,7 +2814,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/PubMatic",
       "twitter": "https://x.com/PubMatic"
-    }
+    },
+    "priceSource": "https://github.com/PubMatic/pubmatic-mcp-server",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "cloudx",
@@ -2666,7 +2840,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/cloudxinc/",
       "twitter": "https://x.com/cloudx"
-    }
+    },
+    "priceSource": "https://www.cloudx.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "gojiberry-ai",
@@ -2748,7 +2925,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/thrad-ai",
       "twitter": "https://x.com/Thrad_ai"
-    }
+    },
+    "priceFrom": "CPM or CPC auction pricing, no published rate",
+    "priceSource": "https://www.thrad.ai/resources/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "revenuecat-mcp-server",
@@ -2800,7 +2980,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/newton-research",
       "twitter": "https://twitter.com/NewtonResearch"
-    }
+    },
+    "priceSource": "https://www.newton.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "satori-ads",
@@ -2823,7 +3006,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/satori-ads",
       "twitter": null
-    }
+    },
+    "priceSource": "https://satoriads.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "teknalab-ai",
@@ -2846,7 +3032,10 @@
     "social": {
       "linkedin": null,
       "twitter": null
-    }
+    },
+    "priceSource": "https://teknalab.ai/pricing",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "mediamint",
@@ -2875,7 +3064,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/mediamint/",
       "twitter": "https://x.com/media_mint"
-    }
+    },
+    "priceSource": "https://mediamint.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "fluent",
@@ -2897,7 +3089,10 @@
     "social": {
       "linkedin": "https://uk.linkedin.com/company/fluentdatahq",
       "twitter": "https://x.com/fluenthqdata"
-    }
+    },
+    "priceSource": "https://fluenthq.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "fload",
@@ -2949,7 +3144,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/toast-inc",
       "twitter": "https://twitter.com/toaborstware"
-    }
+    },
+    "priceSource": "https://pos.toasttab.com/products/toast-iq",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "rill-mcp",
@@ -2972,7 +3170,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/rilldata",
       "twitter": "https://x.com/RillData"
-    }
+    },
+    "priceFrom": "From $20/seat/mo (Rill Cloud Starter)",
+    "priceSource": "https://www.rilldata.com/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "llm-council",
@@ -3256,7 +3457,10 @@
       "linkedin": "https://www.linkedin.com/company/gooseworks-ai",
       "twitter": "https://x.com/GooseworksAI",
       "github": "https://github.com/gooseworks-ai/goose-skills"
-    }
+    },
+    "priceSource": "https://gooseworks.ai",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "clawe",
@@ -3455,9 +3659,9 @@
     "name": "PlentyLabs",
     "tagline": "A shared AI canvas for making on-brand images, video, voice and music",
     "seoTitle": "PlentyLabs Review: Pricing, Limits & Alternatives (2026)",
-    "seoDescription": "PlentyLabs puts 40+ AI image, video and voice models on one canvas for ad teams, from €13 a month. What it does well, the risks, real pricing and alternatives.",
+    "seoDescription": "PlentyLabs puts 40+ AI image, video and voice models on one canvas for ad teams, from $600 a month. What it does well, the risks, real pricing and alternatives.",
     "headline": "PlentyLabs review",
-    "priceFrom": "From €13/mo, billed yearly",
+    "priceFrom": "From $600/mo",
     "description": "PlentyLabs is a collaborative canvas where creative teams generate images, video, voice and music with dozens of AI models, keep brand assets as templates and produce one design in many formats and languages. It has an MCP server and API but no ad platform integrations. Part of Epidemic Group since April 2026.",
     "logo": "https://www.google.com/s2/favicons?domain=plentylabs.com&sz=128",
     "screenshot": null,
@@ -3528,7 +3732,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/velocityofficial/",
       "twitter": "https://x.com/GetVelocityIO"
-    }
+    },
+    "priceSource": "https://velocity.io/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price"
   },
   {
     "id": "hypd-google-ads-mcp",
@@ -3558,7 +3765,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/wearehypd/",
       "twitter": "https://x.com/hypdai"
-    }
+    },
+    "priceFrom": "Free plan, paid from $19.99/mo",
+    "priceSource": "https://www.hypd.ai/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "hypd-meta-ads-mcp",
@@ -3588,7 +3798,10 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/wearehypd/",
       "twitter": "https://x.com/hypdai"
-    }
+    },
+    "priceFrom": "Free plan, paid from $19.99/mo",
+    "priceSource": "https://www.hypd.ai/pricing",
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "citora-ai-visibility-audit",
@@ -3617,5 +3830,1680 @@
       "twitter": null
     },
     "featured": false
+  },
+  {
+    "id": "profound",
+    "slug": "profound",
+    "name": "Profound",
+    "tagline": "The AI platform to power your marketing",
+    "description": "Profound is an AI marketing platform built around AI search. It shows what customers ask AI assistants, tracks how a brand and its competitors appear in answers from ChatGPT, Perplexity, Google AI Mode, Gemini and other engines, and runs marketing agents from a shared workbench. Profound retired its self-serve Starter and Growth plans for brands in September 2026, and its pricing page now lists only custom Enterprise packages.",
+    "logo": "https://www.google.com/s2/favicons?domain=tryprofound.com&sz=128",
+    "screenshot": null,
+    "website": "https://www.tryprofound.com/",
+    "category": "measure",
+    "subcategory": "ai-visibility",
+    "useCases": [
+      "ai-visibility",
+      "reporting",
+      "research"
+    ],
+    "pricing": "enterprise",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/tryprofound",
+      "twitter": "https://x.com/profound"
+    },
+    "priceSource": "https://www.tryprofound.com/pricing",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price",
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Profound Pricing After Starter and Growth Were Retired (2026)",
+    "seoDescription": "Profound retired its Starter and Growth plans in September 2026. Enterprise is custom. What Answer Engine Insights, Agent Analytics and agent credits include."
+  },
+  {
+    "id": "jasper",
+    "slug": "jasper",
+    "name": "Jasper",
+    "tagline": "Put AI agents to work for marketing",
+    "priceFrom": "From $59/mo, billed yearly ($69 monthly)",
+    "description": "Jasper is an AI platform for marketing teams that runs agents for content and campaign workflows, using a brand's own voice, style and knowledge. It offers a Pro plan for individuals and small teams and a Business plan sold by sales. Pro costs $59 a month billed yearly, or $69 billed monthly.",
+    "logo": "https://www.google.com/s2/favicons?domain=jasper.ai&sz=128",
+    "screenshot": null,
+    "website": "https://www.jasper.ai/",
+    "category": "create",
+    "subcategory": "copywriting-seo",
+    "useCases": [
+      "seo-content",
+      "ad-creative",
+      "ai-agents"
+    ],
+    "pricing": "subscription",
+    "companyType": "established",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/heyjasperai",
+      "twitter": "https://twitter.com/heyjasperai"
+    },
+    "priceSource": "https://www.jasper.ai/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Jasper Pricing: Pro Plan, Business Plan and Brand Controls (2026)",
+    "seoDescription": "Jasper Pro costs $69 per seat a month, or $59 billed yearly, for one seat. What Business adds, how credits work for agents, and brand voice limits."
+  },
+  {
+    "id": "copy-ai",
+    "slug": "copy-ai",
+    "name": "Copy.ai",
+    "tagline": "GTM AI platform for content and workflows",
+    "priceFrom": "From $29/mo (Chat), or $24/mo billed annually",
+    "description": "Copy.ai started as an AI copywriting tool and now sells a go-to-market AI platform that automates content and sales workflows with models from OpenAI, Anthropic and Google. The self-serve Chat plan costs $29 a month, or $24 a month billed annually, and larger workflow plans start at $1,000 a month billed annually.",
+    "logo": "https://www.google.com/s2/favicons?domain=copy.ai&sz=128",
+    "screenshot": null,
+    "website": "https://www.copy.ai/",
+    "category": "create",
+    "subcategory": "copywriting-seo",
+    "useCases": [
+      "seo-content",
+      "workflow-automation",
+      "sales-automation"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/copyai",
+      "twitter": "https://www.twitter.com/copy_ai"
+    },
+    "priceSource": "https://www.copy.ai/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "writer",
+    "slug": "writer",
+    "name": "Writer",
+    "tagline": "Enterprise AI platform for marketing and beyond",
+    "description": "Writer is an enterprise AI platform for building and running agents, with brand and style controls, a knowledge graph and governance features. Its plans page lists a Starter plan for up to 5 users with a 14-day free trial, and an Enterprise plan sold by sales. No prices are published.",
+    "logo": "https://www.google.com/s2/favicons?domain=writer.com&sz=128",
+    "screenshot": null,
+    "website": "https://writer.com/",
+    "category": "create",
+    "subcategory": "copywriting-seo",
+    "useCases": [
+      "seo-content",
+      "ai-agents",
+      "workflow-automation"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/getwriter",
+      "twitter": "https://x.com/get_writer"
+    },
+    "priceSource": "https://writer.com/plans/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price",
+    "addedRecently": true
+  },
+  {
+    "id": "surfer",
+    "slug": "surfer",
+    "name": "Surfer",
+    "tagline": "AI visibility platform to get cited in AI search",
+    "priceFrom": "From €49/mo, billed yearly (Discovery)",
+    "description": "Surfer helps content and SEO teams get mentioned and cited in ChatGPT, Gemini, Perplexity and Google AI Overviews. It tracks AI visibility, finds mention gaps and optimizes content for Google and AI search. Plans shown to EU visitors start at €49 a month billed yearly for Discovery, with Standard at €119, Pro at €219 and Peace of Mind at €359 a month billed yearly.",
+    "logo": "https://www.google.com/s2/favicons?domain=surferseo.com&sz=128",
+    "screenshot": null,
+    "website": "https://surferseo.com/",
+    "category": "create",
+    "subcategory": "copywriting-seo",
+    "useCases": [
+      "seo-content",
+      "ai-visibility",
+      "keyword-research"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/surfer",
+      "twitter": "https://x.com/positive_surfer"
+    },
+    "priceSource": "https://surferseo.com/pricing/",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Surfer Pricing and AI Search Visibility Plans (2026)",
+    "seoDescription": "Surfer plans billed yearly from €49 a month for Discovery. Which plans track AI prompts, prompt refresh rates, seats, Cyber Week prices and content limits."
+  },
+  {
+    "id": "semrush",
+    "slug": "semrush",
+    "name": "Semrush",
+    "tagline": "Grow and measure brand visibility across AI search and SEO",
+    "priceFrom": "SEO from €112.52/mo billed annually; SEO + AI Search from €158.40/mo billed annually",
+    "description": "Semrush is a marketing platform for SEO, AI search visibility, PPC, social media and competitive research. Its SEO + AI Search plans track prompts in AI answers, monitor brand sentiment and report AI visibility alongside keyword and site audit tools, and it offers an MCP connection to AI assistants. Shown to EU visitors, the SEO plan starts at €112.52 a month billed annually, and SEO + AI Search plans start at €158.40 a month billed annually.",
+    "logo": "https://www.google.com/s2/favicons?domain=semrush.com&sz=128",
+    "screenshot": null,
+    "website": "https://www.semrush.com/",
+    "category": "measure",
+    "subcategory": "ai-visibility",
+    "useCases": [
+      "ai-visibility",
+      "seo-content",
+      "keyword-research",
+      "competitive-analysis"
+    ],
+    "pricing": "freemium",
+    "companyType": "public",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/semrush",
+      "twitter": "https://x.com/semrush"
+    },
+    "priceSource": "https://www.semrush.com/prices/",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Semrush Pricing, AI Search Plans and Limits (2026)",
+    "seoDescription": "Semrush plans in euros: SEO from €112.52 a month billed annually, SEO + AI Search from €158.40. Prompt limits, add-ons, seats and what each plan tracks."
+  },
+  {
+    "id": "athenahq",
+    "slug": "athenahq",
+    "name": "AthenaHQ",
+    "tagline": "Agents to win on AI search",
+    "priceFrom": "Free plan, Starter $295/mo",
+    "description": "AthenaHQ is an answer engine optimization (AEO) and generative engine optimization (GEO) platform that tracks how a brand appears in ChatGPT, Perplexity, Google AI Overviews, Gemini and Copilot, and recommends content changes. It has a free plan with credits, a Starter plan at $295 a month and custom Enterprise plans.",
+    "logo": "https://www.google.com/s2/favicons?domain=athenahq.ai&sz=128",
+    "screenshot": null,
+    "website": "https://www.athenahq.ai/",
+    "category": "measure",
+    "subcategory": "ai-visibility",
+    "useCases": [
+      "ai-visibility",
+      "reporting",
+      "seo-content"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/athena-hq",
+      "twitter": "https://x.com/getathenahq"
+    },
+    "priceSource": "https://www.athenahq.ai/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "AthenaHQ Pricing, Credits and AI Engine Coverage (2026)",
+    "seoDescription": "AthenaHQ has a free plan with 300 credits and Starter at $295 a month with 3,600 credits. Engines tracked, add-ons, Enterprise features and how credits work."
+  },
+  {
+    "id": "scrunch",
+    "slug": "scrunch",
+    "name": "Scrunch",
+    "tagline": "Monitor and improve brand presence in AI search",
+    "priceFrom": "From $250/mo (Core)",
+    "description": "Scrunch monitors how a brand appears in AI search across engines such as ChatGPT, Perplexity, Gemini and Google AI Overviews, analyzes and optimizes websites for AI agents, and can deliver content directly to them. The Core plan costs $250 a month with a 7-day free trial, and Enterprise is custom.",
+    "logo": "https://www.google.com/s2/favicons?domain=scrunch.com&sz=128",
+    "screenshot": null,
+    "website": "https://scrunch.com/",
+    "category": "measure",
+    "subcategory": "ai-visibility",
+    "useCases": [
+      "ai-visibility",
+      "reporting",
+      "seo-content"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/scrunchai",
+      "twitter": "https://x.com/scrunchai"
+    },
+    "priceSource": "https://scrunch.com/pricing/",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "writesonic",
+    "slug": "writesonic",
+    "name": "Writesonic",
+    "tagline": "AI search visibility platform for GEO and AEO",
+    "priceFrom": "From $79/mo, billed annually",
+    "description": "Writesonic began as an AI writing tool and now sells an AI search visibility platform for GEO and AEO. It tracks brand mentions, rank and sentiment across AI platforms and suggests fixes to close gaps. Plans start at $79 a month billed annually for Essentials, with Pro at $199 and the next tier at $399 a month billed annually.",
+    "logo": "https://www.google.com/s2/favicons?domain=writesonic.com&sz=128",
+    "screenshot": null,
+    "website": "https://writesonic.com/",
+    "category": "measure",
+    "subcategory": "ai-visibility",
+    "useCases": [
+      "ai-visibility",
+      "seo-content",
+      "reporting"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/writesonic",
+      "twitter": "https://x.com/WriteSonic"
+    },
+    "priceSource": "https://writesonic.com/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "frase",
+    "slug": "frase",
+    "name": "Frase",
+    "tagline": "Agentic CMS and AI website platform for Google and AI search",
+    "priceFrom": "From $55/mo, billed yearly ($69 monthly)",
+    "description": "Frase is an AI content and website platform that researches topics, writes and optimizes pages for Google and AI search, and monitors visibility daily. Starter costs $55 a month billed yearly or $69 billed monthly, Professional $127 or $159, and Scale $359 or $449.",
+    "logo": "https://www.google.com/s2/favicons?domain=frase.io&sz=128",
+    "screenshot": null,
+    "website": "https://www.frase.io/",
+    "category": "create",
+    "subcategory": "copywriting-seo",
+    "useCases": [
+      "seo-content",
+      "ai-visibility",
+      "research"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://linkedin.com/company/frase",
+      "twitter": null
+    },
+    "priceSource": "https://www.frase.io/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "clearscope",
+    "slug": "clearscope",
+    "name": "Clearscope",
+    "tagline": "Write what Google ranks and AI mentions",
+    "priceFrom": "From $129/mo",
+    "description": "Clearscope is a content optimization platform that helps writers cover the topics Google ranks and AI assistants mention, and tracks content after publishing. Essentials costs $129 a month and Business $399 a month.",
+    "logo": "https://www.google.com/s2/favicons?domain=clearscope.io&sz=128",
+    "screenshot": null,
+    "website": "https://www.clearscope.io/",
+    "category": "create",
+    "subcategory": "copywriting-seo",
+    "useCases": [
+      "seo-content",
+      "ai-visibility",
+      "keyword-research"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/18083139",
+      "twitter": "https://x.com/clearscope"
+    },
+    "priceSource": "https://www.clearscope.io/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "anyword",
+    "slug": "anyword",
+    "name": "Anyword",
+    "tagline": "AI writing that predicts copy performance",
+    "priceFrom": "From $39/mo, billed yearly ($49 monthly)",
+    "description": "Anyword writes marketing copy and scores it with a prediction of how it will perform, based on A/B test data. It can be used on its own or inside Claude, ChatGPT, Gemini and Copilot. Starter costs $39 a month billed yearly or $49 monthly, and Data-Driven $79 or $99.",
+    "logo": "https://www.google.com/s2/favicons?domain=anyword.com&sz=128",
+    "screenshot": null,
+    "website": "https://anyword.com/",
+    "category": "create",
+    "subcategory": "copywriting-seo",
+    "useCases": [
+      "ad-creative",
+      "seo-content"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/getanyword",
+      "twitter": "https://twitter.com/getanyword"
+    },
+    "priceSource": "https://anyword.com/pricing/",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "adcreative-ai",
+    "slug": "adcreative-ai",
+    "name": "AdCreative.ai",
+    "tagline": "AI ad creative generator for high-converting ads",
+    "priceFrom": "From $39/mo",
+    "description": "AdCreative.ai generates ad creatives, images, videos and copy with AI, and scores creatives using patterns learned from ad spend data. Starter plans start at $39 a month for 20 credits and one brand, and Pro costs $249 a month.",
+    "logo": "https://www.google.com/s2/favicons?domain=adcreative.ai&sz=128",
+    "screenshot": null,
+    "website": "https://www.adcreative.ai/",
+    "category": "create",
+    "subcategory": "ad-creative",
+    "useCases": [
+      "ad-creative",
+      "image-generation"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/adcreative-ai",
+      "twitter": "https://twitter.com/AdCreativeai"
+    },
+    "priceSource": "https://www.adcreative.ai/",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "creatify",
+    "slug": "creatify",
+    "name": "Creatify",
+    "tagline": "AI ads that win, with the Creatify Max AI ad agent",
+    "priceFrom": "From $15/mo (Standard)",
+    "description": "Creatify makes video and image ads with AI actors and an AI ad agent, Creatify Max, that researches a market, makes ads, launches them and optimizes results, with approval before each change. The Standard plan costs $15 a month, with annual plans discounted, and API plans start at $99 a month.",
+    "logo": "https://www.google.com/s2/favicons?domain=creatify.ai&sz=128",
+    "screenshot": null,
+    "website": "https://creatify.ai/",
+    "category": "create",
+    "subcategory": "ad-creative",
+    "useCases": [
+      "ad-creative",
+      "video-generation",
+      "ugc-creation"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/creatify-ai",
+      "twitter": "https://x.com/Creatify_AI"
+    },
+    "priceSource": "https://creatify.ai/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "heygen",
+    "slug": "heygen",
+    "name": "HeyGen",
+    "tagline": "Create AI videos with your personal avatar",
+    "priceFrom": "Free plan, Creator $29/mo",
+    "description": "HeyGen creates AI videos with avatars, including a personal avatar made from your own face and voice, and translates videos into other languages. It has a free plan, Creator at $29 a month, Pro at $49 and Business at $149 a month.",
+    "logo": "https://www.google.com/s2/favicons?domain=heygen.com&sz=128",
+    "screenshot": null,
+    "website": "https://www.heygen.com/",
+    "category": "create",
+    "subcategory": "ad-creative",
+    "useCases": [
+      "video-generation",
+      "ad-creative"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/heygen",
+      "twitter": "https://x.com/HeyGen"
+    },
+    "priceSource": "https://www.heygen.com/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "HeyGen Pricing, Credits and Avatar Video Plans (2026)",
+    "seoDescription": "HeyGen is free for 3 watermarked videos a month. Creator $29, Pro $49 and Business $149 a month. How credits map to video models, seats and translation."
+  },
+  {
+    "id": "synthesia",
+    "slug": "synthesia",
+    "name": "Synthesia",
+    "tagline": "AI video platform for business",
+    "priceFrom": "Free plan, Starter from €26/mo (€16/mo billed yearly)",
+    "description": "Synthesia turns scripts into videos presented by AI avatars, in more than 140 languages, and is widely used for training and internal communication as well as marketing. Shown to EU visitors, it has a free Basic plan, Starter at €26 a month or €16 a month billed yearly, and Pro at €79 a month or €43 billed yearly.",
+    "logo": "https://www.google.com/s2/favicons?domain=synthesia.io&sz=128",
+    "screenshot": null,
+    "website": "https://www.synthesia.io/",
+    "category": "create",
+    "subcategory": "ad-creative",
+    "useCases": [
+      "video-generation"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/synthesia-technologies",
+      "twitter": "https://twitter.com/synthesiaio"
+    },
+    "priceSource": "https://www.synthesia.io/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Synthesia Pricing, Credits and AI Avatar Plans (2026)",
+    "seoDescription": "Synthesia Basic is free. Starter is €26 a month and Pro €79, with lower yearly rates. Credits shared across Studio video, Syren, dubbing and surveys."
+  },
+  {
+    "id": "omneky",
+    "slug": "omneky",
+    "name": "Omneky",
+    "tagline": "AI ad generator for winning ads at scale",
+    "priceFrom": "From $29/mo, or $24/mo billed yearly",
+    "description": "Omneky generates on-brand image and video ads and launches them on Meta, Google, TikTok, LinkedIn, Reddit and OpenAI Ads, and can be run from Claude, ChatGPT and Slack. Lite costs $29 a month or $24 billed yearly, Standard $99 or $79, and Pro $249 or $199.",
+    "logo": "https://www.google.com/s2/favicons?domain=omneky.com&sz=128",
+    "screenshot": null,
+    "website": "https://www.omneky.com/",
+    "category": "create",
+    "subcategory": "ad-creative",
+    "useCases": [
+      "ad-creative",
+      "image-generation",
+      "video-generation",
+      "campaign-automation"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://linkedin.com/company/omneky",
+      "twitter": "https://x.com/omneky"
+    },
+    "priceSource": "https://www.omneky.com/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "birch",
+    "slug": "birch",
+    "name": "Birch",
+    "tagline": "AI-assisted ad automation platform",
+    "priceFrom": "Free plan, paid from $500/mo",
+    "description": "Birch, formerly Revealbot, automates work in Meta, Google, TikTok and Snap ad accounts with rules, and uses AI to analyze the setup and recommend actions. Its pricing page lists a free plan for 50 uploads a month, then plans from $500 a month.",
+    "logo": "https://www.google.com/s2/favicons?domain=bir.ch&sz=128",
+    "screenshot": null,
+    "website": "https://bir.ch/",
+    "category": "activate",
+    "subcategory": "campaign-management",
+    "useCases": [
+      "campaign-automation",
+      "reporting"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/birchbirch",
+      "twitter": "https://x.com/biiiiirch"
+    },
+    "priceSource": "https://bir.ch/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "northbeam",
+    "slug": "northbeam",
+    "name": "Northbeam",
+    "tagline": "Marketing intelligence for profitable growth",
+    "description": "Northbeam is a marketing measurement platform that combines multi-touch attribution, incrementality testing and media mix modeling for ecommerce brands, and offers a Northbeam MCP. Its pricing page lists Starter, Growth, Professional and Enterprise plans by ad spend, all priced by quote.",
+    "logo": "https://www.google.com/s2/favicons?domain=northbeam.io&sz=128",
+    "screenshot": null,
+    "website": "https://www.northbeam.io/",
+    "category": "measure",
+    "subcategory": "attribution",
+    "useCases": [
+      "attribution",
+      "reporting"
+    ],
+    "pricing": "enterprise",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/northbeam",
+      "twitter": "https://x.com/northbeam"
+    },
+    "priceSource": "https://www.northbeam.io/pricing",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price",
+    "addedRecently": true
+  },
+  {
+    "id": "klaviyo",
+    "slug": "klaviyo",
+    "name": "Klaviyo",
+    "tagline": "AI email marketing and SMS for B2C brands",
+    "priceFrom": "Free plan, Email from $20/mo",
+    "description": "Klaviyo is a customer platform for ecommerce brands that combines email marketing, SMS and customer data, with K:AI agents and Composer, an AI marketing agent that creates campaigns. It has a free plan, an Email plan from $20 a month and a Marketing plan from $25 a month, with prices rising by number of active profiles.",
+    "logo": "https://www.google.com/s2/favicons?domain=klaviyo.com&sz=128",
+    "screenshot": null,
+    "website": "https://www.klaviyo.com/",
+    "category": "activate",
+    "subcategory": "email-outreach",
+    "useCases": [
+      "email-marketing",
+      "personalization",
+      "ai-agents"
+    ],
+    "pricing": "freemium",
+    "companyType": "public",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/klaviyo",
+      "twitter": "https://twitter.com/klaviyo"
+    },
+    "priceSource": "https://www.klaviyo.com/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Klaviyo Pricing by Active Profiles, Email and Marketing Plans (2026)",
+    "seoDescription": "Klaviyo is free up to 250 active profiles. Email from $20 a month and Marketing from $25, priced by active profiles. What Composer and mobile messages add."
+  },
+  {
+    "id": "hubspot-marketing-hub",
+    "slug": "hubspot-marketing-hub",
+    "name": "HubSpot Marketing Hub",
+    "tagline": "Marketing software that grows and converts demand",
+    "description": "HubSpot Marketing Hub is HubSpot's marketing software for email, landing pages, forms, automation and reporting, with Breeze AI agents and an answer engine optimization beta. HubSpot's pricing page shows a free plan and paid Starter, Professional and Enterprise tiers priced per seat; on 27 December 2026 Starter was shown to EU visitors at €7 per seat a month as a limited-time 65% discount, billed annually.",
+    "logo": "https://www.google.com/s2/favicons?domain=hubspot.com&sz=128",
+    "screenshot": null,
+    "website": "https://www.hubspot.com/products/marketing",
+    "category": "activate",
+    "subcategory": "email-outreach",
+    "useCases": [
+      "email-marketing",
+      "workflow-automation",
+      "ai-agents",
+      "reporting"
+    ],
+    "pricing": "freemium",
+    "companyType": "public",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/hubspot",
+      "twitter": "https://x.com/HubSpot"
+    },
+    "priceSource": "https://www.hubspot.com/pricing/marketing",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price",
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "HubSpot Marketing Hub Pricing, Seats and Onboarding (2026)",
+    "seoDescription": "HubSpot Marketing Hub starts at $7 per seat on discounted Starter. Professional from $800 a month plus $3,000 onboarding. Contacts, credits, AEO and seats."
+  },
+  {
+    "id": "clay",
+    "slug": "clay",
+    "name": "Clay",
+    "tagline": "Build systems to grow revenue",
+    "priceFrom": "Free plan, paid from $167/mo billed annually",
+    "description": "Clay pulls data from many providers and runs AI research agents and workflows to enrich leads and personalize outbound campaigns for go-to-market teams. It has a free plan, a monthly Flex plan at $50, and paid plans from $167 a month billed annually.",
+    "logo": "https://www.google.com/s2/favicons?domain=clay.com&sz=128",
+    "screenshot": null,
+    "website": "https://www.clay.com/",
+    "category": "activate",
+    "subcategory": "email-outreach",
+    "useCases": [
+      "outreach",
+      "sales-automation",
+      "workflow-automation",
+      "personalization"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/grow-with-clay",
+      "twitter": "https://x.com/clay"
+    },
+    "priceSource": "https://www.clay.com/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Clay Pricing, Actions, Data Credits and Plans (2026)",
+    "seoDescription": "Clay is free with 500 actions a month. Flex is $50 monthly, Launch from $167 a month. How actions and data credits differ, and what Launch and Growth add."
+  },
+  {
+    "id": "instantly",
+    "slug": "instantly",
+    "name": "Instantly",
+    "tagline": "Sales engagement and lead intelligence",
+    "priceFrom": "Outreach from $47/mo; bundles from $94/mo",
+    "description": "Instantly is a cold email and sales engagement platform with unlimited sending accounts, email warmup, a B2B lead database and an AI-powered CRM. Outreach plans start at $47 a month, and bundles that add lead credits start at $94 a month, or $85 billed yearly.",
+    "logo": "https://www.google.com/s2/favicons?domain=instantly.ai&sz=128",
+    "screenshot": null,
+    "website": "https://instantly.ai/",
+    "category": "activate",
+    "subcategory": "email-outreach",
+    "useCases": [
+      "outreach",
+      "email-marketing",
+      "sales-automation"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/instantlyapp",
+      "twitter": "https://twitter.com/InstantlyAI"
+    },
+    "priceSource": "https://instantly.ai/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "lemlist",
+    "slug": "lemlist",
+    "name": "lemlist",
+    "tagline": "The only platform you need for outbound",
+    "priceFrom": "From €55/mo billed yearly (€69 monthly)",
+    "description": "lemlist runs outbound campaigns across email, LinkedIn and calls, finds verified contacts and uses AI to personalize messages, and can be driven from a CRM or an AI assistant. Shown to EU visitors, the Email plan starts at €55 a month billed yearly or €69 monthly, and Multichannel at €87 or €109.",
+    "logo": "https://www.google.com/s2/favicons?domain=lemlist.com&sz=128",
+    "screenshot": null,
+    "website": "https://www.lemlist.com/",
+    "category": "activate",
+    "subcategory": "email-outreach",
+    "useCases": [
+      "outreach",
+      "email-marketing",
+      "personalization"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/lemlist",
+      "twitter": "https://twitter.com/lemlist"
+    },
+    "priceSource": "https://www.lemlist.com/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "apollo-io",
+    "slug": "apollo-io",
+    "name": "Apollo.io",
+    "tagline": "The AI GTM system for go-to-market teams",
+    "priceFrom": "Free plan, Basic $49/seat/mo billed annually",
+    "description": "Apollo.io combines a B2B contact database with prospecting, email sequences, enrichment and an AI assistant for go-to-market teams. It has a free plan, and Basic costs $49 per seat a month billed annually.",
+    "logo": "https://www.google.com/s2/favicons?domain=apollo.io&sz=128",
+    "screenshot": null,
+    "website": "https://www.apollo.io/",
+    "category": "activate",
+    "subcategory": "email-outreach",
+    "useCases": [
+      "outreach",
+      "sales-automation",
+      "research"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/apolloio",
+      "twitter": "https://x.com/useapolloio"
+    },
+    "priceSource": "https://www.apollo.io/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Apollo.io Pricing per Seat, Credits and Outreach Limits (2026)",
+    "seoDescription": "Apollo.io Basic is $49 per seat a month billed annually and Professional $79. Credits per seat, sequences, add-ons for inbound and dialer, and free plan limits."
+  },
+  {
+    "id": "smartlead",
+    "slug": "smartlead",
+    "name": "Smartlead",
+    "tagline": "Cold email software for outbound at scale",
+    "priceFrom": "From $39/mo (Base)",
+    "description": "Smartlead is a cold email platform with unlimited mailboxes, AI email warmup and a unified inbox, used by agencies and sales teams running outbound at scale. The Base plan costs $39 a month and Pro $94 a month.",
+    "logo": "https://www.google.com/s2/favicons?domain=smartlead.ai&sz=128",
+    "screenshot": null,
+    "website": "https://www.smartlead.ai/",
+    "category": "activate",
+    "subcategory": "email-outreach",
+    "useCases": [
+      "outreach",
+      "email-marketing"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/smartlead",
+      "twitter": "https://twitter.com/smartlead_ai"
+    },
+    "priceSource": "https://www.smartlead.ai/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "lavender",
+    "slug": "lavender",
+    "name": "Lavender",
+    "tagline": "Your AI email coach",
+    "description": "Lavender is an AI email coach that scores sales and outreach emails as they are written and suggests changes to win more replies. Its pricing page did not load for us on 27 December 2026, so no price is recorded.",
+    "logo": "https://www.google.com/s2/favicons?domain=lavender.ai&sz=128",
+    "screenshot": null,
+    "website": "https://www.lavender.ai/",
+    "category": "activate",
+    "subcategory": "email-outreach",
+    "useCases": [
+      "email-marketing",
+      "outreach"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/itslavenderduh",
+      "twitter": "https://twitter.com/lavenderhq"
+    },
+    "priceSource": "https://www.lavender.ai/pricing",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "not-checked",
+    "addedRecently": true
+  },
+  {
+    "id": "sparktoro",
+    "slug": "sparktoro",
+    "name": "SparkToro",
+    "tagline": "Audience research at your fingertips",
+    "priceFrom": "From $112/mo, billed yearly",
+    "description": "SparkToro shows which websites, podcasts, social accounts and publications an audience reads, listens to and follows, to guide media planning and partnerships. It offers a free audience preview, and paid plans shown on annual billing start at $112 a month billed yearly.",
+    "logo": "https://www.google.com/s2/favicons?domain=sparktoro.com&sz=128",
+    "screenshot": null,
+    "website": "https://sparktoro.com/",
+    "category": "plan",
+    "subcategory": "audience-intelligence",
+    "useCases": [
+      "audience-discovery",
+      "research"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/sparktoro",
+      "twitter": "https://twitter.com/sparktoro"
+    },
+    "priceSource": "https://sparktoro.com/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "ahrefs",
+    "slug": "ahrefs",
+    "name": "Ahrefs",
+    "tagline": "AI marketing platform powered by big data",
+    "priceFrom": "From €119/mo (Lite)",
+    "description": "Ahrefs is an SEO and marketing platform with keyword, backlink, content and competitor data, and now tracks brand visibility in AI search. It offers an MCP server and Brand Radar add-ons for AI visibility. Shown to EU visitors, plans start at €119 a month for Lite, with Standard at €229 and Advanced at €419.",
+    "logo": "https://www.google.com/s2/favicons?domain=ahrefs.com&sz=128",
+    "screenshot": null,
+    "website": "https://ahrefs.com/",
+    "category": "create",
+    "subcategory": "copywriting-seo",
+    "useCases": [
+      "seo-content",
+      "keyword-research",
+      "ai-visibility",
+      "competitive-analysis"
+    ],
+    "pricing": "subscription",
+    "companyType": "established",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/ahrefs",
+      "twitter": "https://x.com/ahrefs"
+    },
+    "priceSource": "https://ahrefs.com/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Ahrefs Pricing, Brand Radar and AI Prompt Checks (2026)",
+    "seoDescription": "Ahrefs plans from €119 a month for Lite. What Brand Radar costs, how AI prompt checks and credits work, extra users, refunds and cancellation."
+  },
+  {
+    "id": "sprout-social",
+    "slug": "sprout-social",
+    "name": "Sprout Social",
+    "tagline": "Social media management tool",
+    "priceFrom": "From $79/seat/mo billed annually ($99 monthly)",
+    "description": "Sprout Social manages social media publishing, engagement, analytics and influencer marketing, with Trellis, an AI agent that answers questions about social data. Essentials costs $79 per seat a month billed annually, or $99 billed monthly.",
+    "logo": "https://www.google.com/s2/favicons?domain=sproutsocial.com&sz=128",
+    "screenshot": null,
+    "website": "https://sproutsocial.com/",
+    "category": "create",
+    "subcategory": "social-influencers",
+    "useCases": [
+      "social-content",
+      "reporting"
+    ],
+    "pricing": "subscription",
+    "companyType": "public",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/sprout-social-inc-",
+      "twitter": "https://x.com/SproutSocial"
+    },
+    "priceSource": "https://sproutsocial.com/pricing/",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "hootsuite",
+    "slug": "hootsuite",
+    "name": "Hootsuite",
+    "tagline": "Social media marketing and management tool",
+    "priceFrom": "From $69/mo (Essentials)",
+    "description": "Hootsuite brings social media scheduling, content creation, analytics and social listening into one place, with AI features for writing and repurposing posts. Its plans page says paid plans start at $69 USD a month for Essentials.",
+    "logo": "https://www.google.com/s2/favicons?domain=hootsuite.com&sz=128",
+    "screenshot": null,
+    "website": "https://www.hootsuite.com/",
+    "category": "create",
+    "subcategory": "social-influencers",
+    "useCases": [
+      "social-content",
+      "reporting"
+    ],
+    "pricing": "subscription",
+    "companyType": "established",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/hootsuite",
+      "twitter": "https://x.com/hootsuite"
+    },
+    "priceSource": "https://www.hootsuite.com/plans",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Hootsuite Pricing per User, Plans and Social Accounts (2026)",
+    "seoDescription": "Hootsuite Essentials is $69 a month for one user. Standard $99, Professional $199 and Advanced $399 per user a month. Accounts, listening, approvals and trial limits."
+  },
+  {
+    "id": "metricool",
+    "slug": "metricool",
+    "name": "Metricool",
+    "tagline": "Social media management and analytics tool",
+    "priceFrom": "Free plan, Starter from $20/mo",
+    "description": "Metricool schedules and analyzes social media and ad content across brands, with AI assistant credits and a Metricool MCP. It has a free plan, and paid Starter plans start at $20 a month, or €16 a month for EU visitors.",
+    "logo": "https://www.google.com/s2/favicons?domain=metricool.com&sz=128",
+    "screenshot": null,
+    "website": "https://metricool.com/",
+    "category": "create",
+    "subcategory": "social-influencers",
+    "useCases": [
+      "social-content",
+      "reporting"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/metricool",
+      "twitter": "https://x.com/metricool"
+    },
+    "priceSource": "https://metricool.com/pricing/",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "buffer",
+    "slug": "buffer",
+    "name": "Buffer",
+    "tagline": "Social media management for everyone",
+    "priceFrom": "Free plan, Essentials from $5/channel/mo billed yearly",
+    "description": "Buffer schedules and publishes social media posts, manages replies and reports on performance, with an AI assistant for writing and repurposing content. It has a free plan, and Essentials starts at $5 per channel a month billed yearly.",
+    "logo": "https://www.google.com/s2/favicons?domain=buffer.com&sz=128",
+    "screenshot": null,
+    "website": "https://buffer.com/",
+    "category": "create",
+    "subcategory": "social-influencers",
+    "useCases": [
+      "social-content"
+    ],
+    "pricing": "freemium",
+    "companyType": "established",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bufferapp",
+      "twitter": "https://x.com/buffer"
+    },
+    "priceSource": "https://buffer.com/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "later",
+    "slug": "later",
+    "name": "Later",
+    "tagline": "Influencer marketing and social media management",
+    "priceFrom": "From $18.75/mo, billed yearly",
+    "description": "Later combines social media scheduling and analytics with influencer marketing tools, and includes AI content tools and AI-powered insights. Starter costs $18.75 a month billed yearly, Growth $37.50 and Scale $82.50.",
+    "logo": "https://www.google.com/s2/favicons?domain=later.com&sz=128",
+    "screenshot": null,
+    "website": "https://later.com/",
+    "category": "create",
+    "subcategory": "social-influencers",
+    "useCases": [
+      "social-content",
+      "reporting"
+    ],
+    "pricing": "subscription",
+    "companyType": "established",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/latergram-me",
+      "twitter": "https://x.com/latermedia"
+    },
+    "priceSource": "https://later.com/pricing/",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "taplio",
+    "slug": "taplio",
+    "name": "Taplio",
+    "tagline": "AI tool to grow on LinkedIn in 10 min/day",
+    "priceFrom": "From $39/mo",
+    "description": "Taplio helps people and brands grow on LinkedIn: it finds post ideas, writes in the user's voice with AI, schedules posts and helps turn followers into leads. Starter costs $39 a month and Growth $69 a month.",
+    "logo": "https://www.google.com/s2/favicons?domain=taplio.com&sz=128",
+    "screenshot": null,
+    "website": "https://taplio.com/",
+    "category": "create",
+    "subcategory": "social-influencers",
+    "useCases": [
+      "social-content",
+      "outreach"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/taplio",
+      "twitter": null
+    },
+    "priceSource": "https://taplio.com/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "vidiq",
+    "slug": "vidiq",
+    "name": "vidIQ",
+    "tagline": "Get more subscribers and views on YouTube",
+    "priceFrom": "Free plan, Boost from €12.44/mo (offer price)",
+    "description": "vidIQ helps YouTube creators grow with AI keyword research, video SEO, thumbnail tools and daily content ideas. It is free to start, and shown to EU visitors the Boost plan had a regular price of €16.58 a month, discounted to €12.44.",
+    "logo": "https://www.google.com/s2/favicons?domain=vidiq.com&sz=128",
+    "screenshot": null,
+    "website": "https://vidiq.com/",
+    "category": "create",
+    "subcategory": "social-influencers",
+    "useCases": [
+      "social-content",
+      "keyword-research",
+      "video-generation"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/vidiq",
+      "twitter": "https://twitter.com/vidiq"
+    },
+    "priceSource": "https://vidiq.com/pricing/",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "opusclip",
+    "slug": "opusclip",
+    "name": "OpusClip",
+    "tagline": "AI video clipping and editing tool",
+    "priceFrom": "Free plan, Starter $15/mo",
+    "description": "OpusClip turns long videos into short clips with AI, adds captions and publishes them to social platforms. It has a free plan, Starter at $15 a month and Pro at $29 a month.",
+    "logo": "https://www.google.com/s2/favicons?domain=opus.pro&sz=128",
+    "screenshot": null,
+    "website": "https://www.opus.pro/",
+    "category": "create",
+    "subcategory": "social-influencers",
+    "useCases": [
+      "video-generation",
+      "social-content"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/opusclip",
+      "twitter": "https://twitter.com/opusclip"
+    },
+    "priceSource": "https://www.opus.pro/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "descript",
+    "slug": "descript",
+    "name": "Descript",
+    "tagline": "AI video and audio editor",
+    "priceFrom": "Free plan, Hobbyist from $16/person/mo",
+    "description": "Descript is an AI video and audio editor that lets you edit recordings by editing the transcript, with AI tools such as Studio Sound, filler word removal and an AI co-editor called Underlord. It has a free plan, and paid plans start at $16 per person a month.",
+    "logo": "https://www.google.com/s2/favicons?domain=descript.com&sz=128",
+    "screenshot": null,
+    "website": "https://www.descript.com/",
+    "category": "create",
+    "subcategory": "ad-creative",
+    "useCases": [
+      "video-generation",
+      "social-content"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/descript",
+      "twitter": "https://x.com/descript"
+    },
+    "priceSource": "https://www.descript.com/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "captions",
+    "slug": "captions",
+    "name": "Captions",
+    "tagline": "Your personal agent for creative work",
+    "priceFrom": "Free plan, Max $29.99/mo",
+    "description": "Captions is an AI video app that creates and edits videos, including talking-avatar videos, from a prompt or a recording. It has a free plan, and the Max plan costs $29.99 a month.",
+    "logo": "https://www.google.com/s2/favicons?domain=captions.ai&sz=128",
+    "screenshot": null,
+    "website": "https://www.captions.ai/",
+    "category": "create",
+    "subcategory": "ad-creative",
+    "useCases": [
+      "video-generation",
+      "social-content"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/trymirage",
+      "twitter": "https://x.com/trymirage"
+    },
+    "priceSource": "https://www.captions.ai/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "flair-ai",
+    "slug": "flair-ai",
+    "name": "Flair.ai",
+    "tagline": "AI product photo generator and editor",
+    "priceFrom": "Free plan, Pro $8/mo",
+    "description": "Flair.ai creates studio-style product photos for ecommerce and ads with a drag-and-drop AI editor. It has a free plan, Pro at $8 a month and Pro+ at $26 a month.",
+    "logo": "https://www.google.com/s2/favicons?domain=flair.ai&sz=128",
+    "screenshot": null,
+    "website": "https://flair.ai/",
+    "category": "create",
+    "subcategory": "ad-creative",
+    "useCases": [
+      "image-generation",
+      "ad-creative"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/tryflairai",
+      "twitter": "https://twitter.com/flairAI_"
+    },
+    "priceSource": "https://flair.ai/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "photoroom",
+    "slug": "photoroom",
+    "name": "Photoroom",
+    "tagline": "The AI photo and video editor for e-commerce",
+    "priceFrom": "Pro from €5.99/mo billed yearly (€9.99 monthly)",
+    "description": "Photoroom turns product photos into listing images and videos, including product page videos and video ads, with AI background removal and scene generation. Shown to EU visitors, Pro costs €9.99 a month or €5.99 billed yearly, and Max €26.99 or €14.50.",
+    "logo": "https://www.google.com/s2/favicons?domain=photoroom.com&sz=128",
+    "screenshot": null,
+    "website": "https://www.photoroom.com/",
+    "category": "create",
+    "subcategory": "ad-creative",
+    "useCases": [
+      "image-generation",
+      "ad-creative",
+      "video-generation"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/photoroom",
+      "twitter": "https://x.com/photoroom_ML"
+    },
+    "priceSource": "https://www.photoroom.com/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "picsart",
+    "slug": "picsart",
+    "name": "Picsart",
+    "tagline": "Create, edit, and share",
+    "priceFrom": "Pro from $6.41/mo billed yearly",
+    "description": "Picsart is a photo and video editing platform with AI image and video generation from many models. Paid plans shown billed yearly start at $6.41 a month for Pro and $26.25 for Ultra.",
+    "logo": "https://www.google.com/s2/favicons?domain=picsart.com&sz=128",
+    "screenshot": null,
+    "website": "https://picsart.com/",
+    "category": "create",
+    "subcategory": "ad-creative",
+    "useCases": [
+      "image-generation",
+      "video-generation",
+      "ad-creative"
+    ],
+    "pricing": "freemium",
+    "companyType": "established",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/picsart",
+      "twitter": "https://twitter.com/picsart"
+    },
+    "priceSource": "https://picsart.com/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "ocoya",
+    "slug": "ocoya",
+    "name": "Ocoya",
+    "tagline": "Your marketing copilot",
+    "priceFrom": "From $39/mo, or $29/mo billed yearly",
+    "description": "Ocoya is an AI marketing copilot that writes, designs, schedules and replies across social media, SEO and email in a brand's voice. Starter costs $39 a month or $29 billed yearly, Team $105 and Agency $265.",
+    "logo": "https://www.google.com/s2/favicons?domain=ocoya.com&sz=128",
+    "screenshot": null,
+    "website": "https://www.ocoya.com/",
+    "category": "create",
+    "subcategory": "social-influencers",
+    "useCases": [
+      "social-content",
+      "seo-content",
+      "email-marketing"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/ocoya",
+      "twitter": null
+    },
+    "priceSource": "https://www.ocoya.com/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "predis-ai",
+    "slug": "predis-ai",
+    "name": "Predis.ai",
+    "tagline": "AI ad generator for social media content",
+    "priceFrom": "From $19/mo (Core)",
+    "description": "Predis.ai generates social media posts, ads, videos and UGC-style content from text prompts, and schedules them. The Core plan costs $19 a month, Rise $40 and Enterprise+ $212, with discounts on annual plans.",
+    "logo": "https://www.google.com/s2/favicons?domain=predis.ai&sz=128",
+    "screenshot": null,
+    "website": "https://predis.ai/",
+    "category": "create",
+    "subcategory": "social-influencers",
+    "useCases": [
+      "social-content",
+      "ad-creative",
+      "video-generation"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/predis-ai",
+      "twitter": "https://x.com/predis_ai"
+    },
+    "priceSource": "https://predis.ai/pricing/",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "brand24",
+    "slug": "brand24",
+    "name": "Brand24",
+    "tagline": "AI social listening tool",
+    "priceFrom": "From $199/mo billed annually ($249 monthly)",
+    "description": "Brand24 monitors mentions of a brand across social media, news, blogs, videos, forums, podcasts and reviews, and uses AI to summarize sentiment and trends. Individual costs $199 a month billed annually or $249 monthly, and higher plans go up to Enterprise from $1,499.",
+    "logo": "https://www.google.com/s2/favicons?domain=brand24.com&sz=128",
+    "screenshot": null,
+    "website": "https://brand24.com/",
+    "category": "plan",
+    "subcategory": "competitive-analysis",
+    "useCases": [
+      "research",
+      "competitive-analysis",
+      "reporting"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/brand24-s-a",
+      "twitter": "https://twitter.com/brand24"
+    },
+    "priceSource": "https://brand24.com/prices/",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "goodie",
+    "slug": "goodie",
+    "name": "Goodie",
+    "tagline": "Answer engine optimization and AI search platform",
+    "priceFrom": "From $295/mo (Core)",
+    "description": "Goodie is an AI search visibility and answer engine optimization platform that monitors, analyzes and helps improve how a brand appears across AI search platforms. The Core plan costs $295 a month and Pro $999 a month.",
+    "logo": "https://www.google.com/s2/favicons?domain=higoodie.com&sz=128",
+    "screenshot": null,
+    "website": "https://higoodie.com/",
+    "category": "measure",
+    "subcategory": "ai-visibility",
+    "useCases": [
+      "ai-visibility",
+      "reporting",
+      "seo-content"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/goodie-ai",
+      "twitter": "https://x.com/Goodie_AI"
+    },
+    "priceSource": "https://higoodie.com/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "airops",
+    "slug": "airops",
+    "name": "AirOps",
+    "tagline": "Run the strategy that wins AI discovery",
+    "description": "AirOps helps content and SEO teams build an AI discovery strategy, combining AI search visibility tracking with content workflows and agents. Its pricing page lists Enterprise plans with custom limits, arranged with its team.",
+    "logo": "https://www.google.com/s2/favicons?domain=airops.com&sz=128",
+    "screenshot": null,
+    "website": "https://www.airops.com/",
+    "category": "measure",
+    "subcategory": "ai-visibility",
+    "useCases": [
+      "ai-visibility",
+      "seo-content",
+      "workflow-automation"
+    ],
+    "pricing": "enterprise",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/airops",
+      "twitter": "https://twitter.com/airops"
+    },
+    "priceSource": "https://www.airops.com/pricing",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price",
+    "addedRecently": true
+  },
+  {
+    "id": "search-atlas",
+    "slug": "search-atlas",
+    "name": "Search Atlas",
+    "tagline": "AI SEO automation platform",
+    "priceFrom": "From $99/mo (Starter)",
+    "description": "Search Atlas automates SEO and AI search visibility work, including content, technical fixes and site health, with an AI agent called OTTO. Starter costs $99 a month, Growth $199 and Pro $399.",
+    "logo": "https://www.google.com/s2/favicons?domain=searchatlas.com&sz=128",
+    "screenshot": null,
+    "website": "https://searchatlas.com/",
+    "category": "create",
+    "subcategory": "copywriting-seo",
+    "useCases": [
+      "seo-content",
+      "ai-visibility",
+      "campaign-automation"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/searchatlas",
+      "twitter": "https://x.com/searchatlas"
+    },
+    "priceSource": "https://searchatlas.com/pricing/",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "alli-ai",
+    "slug": "alli-ai",
+    "name": "Alli AI",
+    "tagline": "AI SEO, AEO and GEO automation platform",
+    "priceFrom": "From $249/mo billed annually ($299 monthly)",
+    "description": "Alli AI makes on-page SEO, AEO and GEO changes across a website automatically, for Google and AI search. Business costs $249 a month billed annually or $299 monthly, and Agency $499 or $599.",
+    "logo": "https://www.google.com/s2/favicons?domain=alliai.com&sz=128",
+    "screenshot": null,
+    "website": "https://www.alliai.com/",
+    "category": "create",
+    "subcategory": "copywriting-seo",
+    "useCases": [
+      "seo-content",
+      "ai-visibility"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/alliai",
+      "twitter": null
+    },
+    "priceSource": "https://www.alliai.com/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "makeugc",
+    "slug": "makeugc",
+    "name": "MakeUGC",
+    "tagline": "AI video ad generator and UGC ads",
+    "priceFrom": "From $59/mo, or $41.30/mo billed quarterly (sale)",
+    "description": "MakeUGC creates UGC-style video ads with AI actors, product-in-hand videos and cinematic clips from models such as Seedance, Veo and Kling. Regular monthly prices are $59 for Starter, $79 for Growth and $149 for Pro; on 27 December 2026 a 30% sale lowered quarterly-billed prices.",
+    "logo": "https://www.google.com/s2/favicons?domain=makeugc.ai&sz=128",
+    "screenshot": null,
+    "website": "https://makeugc.ai/",
+    "category": "create",
+    "subcategory": "ad-creative",
+    "useCases": [
+      "ugc-creation",
+      "video-generation",
+      "ad-creative"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/makeugc",
+      "twitter": "https://x.com/makeugc"
+    },
+    "priceSource": "https://makeugc.ai/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "submagic",
+    "slug": "submagic",
+    "name": "Submagic",
+    "tagline": "AI captions and edits for viral shorts",
+    "priceFrom": "From $19/mo (Starter)",
+    "description": "Submagic adds AI captions, cuts, B-roll, zooms and music to short videos. Its FAQ lists Starter at $19 a month, with Pro and Business above it, and yearly billing lowers the monthly cost.",
+    "logo": "https://www.google.com/s2/favicons?domain=submagic.co&sz=128",
+    "screenshot": null,
+    "website": "https://www.submagic.co/",
+    "category": "create",
+    "subcategory": "social-influencers",
+    "useCases": [
+      "video-generation",
+      "social-content"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/submagic",
+      "twitter": null
+    },
+    "priceSource": "https://www.submagic.co/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "runway",
+    "slug": "runway",
+    "name": "Runway",
+    "tagline": "Generative media platform for brands, agencies and studios",
+    "priceFrom": "Free plan, Standard $15/mo or $12/mo billed annually",
+    "description": "Runway is a generative AI platform for video, image and world-simulation models, used by brands, agencies and studios to produce visual content. It has a free plan, Standard at $15 a month or $12 billed annually, Pro at $35 or $28, and Max at $95 or $76.",
+    "logo": "https://www.google.com/s2/favicons?domain=runwayml.com&sz=128",
+    "screenshot": null,
+    "website": "https://runwayml.com/",
+    "category": "create",
+    "subcategory": "ad-creative",
+    "useCases": [
+      "video-generation",
+      "image-generation"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/runwayml",
+      "twitter": "https://twitter.com/runwayml"
+    },
+    "priceSource": "https://runwayml.com/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Runway Pricing, Credits and Video Generation Plans (2026)",
+    "seoDescription": "Runway Standard is $15 a month, Pro $35 and Max $95, with annual discounts. How many seconds of Gen-4.5 credits buy, rollover rules and plan differences."
+  },
+  {
+    "id": "krea",
+    "slug": "krea",
+    "name": "Krea",
+    "tagline": "AI video and image studio",
+    "priceFrom": "Free plan, Basic $9/mo or $5/mo billed annually",
+    "description": "Krea is an AI studio for generating and editing images and video with many models, used by creative and marketing teams. It has a free plan, and Basic costs $9 a month or $5 billed annually.",
+    "logo": "https://www.google.com/s2/favicons?domain=krea.ai&sz=128",
+    "screenshot": null,
+    "website": "https://www.krea.ai/",
+    "category": "create",
+    "subcategory": "ad-creative",
+    "useCases": [
+      "image-generation",
+      "video-generation"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://linkedin.com/company/krea-ai",
+      "twitter": "https://x.com/krea_ai"
+    },
+    "priceSource": "https://www.krea.ai/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "midjourney",
+    "slug": "midjourney",
+    "name": "Midjourney",
+    "tagline": "AI image and video generation",
+    "priceFrom": "From $10/mo, or $8/mo billed yearly",
+    "description": "Midjourney generates images and short videos from text prompts and is widely used for marketing visuals and concept art. Basic costs $10 a month or $8 billed yearly, Standard $30 or $24, Pro $60 or $48, and Mega $120 or $96.",
+    "logo": "https://www.google.com/s2/favicons?domain=midjourney.com&sz=128",
+    "screenshot": null,
+    "website": "https://www.midjourney.com/",
+    "category": "create",
+    "subcategory": "ad-creative",
+    "useCases": [
+      "image-generation",
+      "ad-creative"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": null,
+      "twitter": null
+    },
+    "priceSource": "https://www.midjourney.com/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Midjourney Pricing, Fast Hours, Relax Mode and Stealth (2026)",
+    "seoDescription": "Midjourney plans from $10 a month, or $8 billed yearly. Fast hours, Relax mode, video, privacy with Stealth mode, commercial use and cancellation."
+  },
+  {
+    "id": "invideo-ai",
+    "slug": "invideo-ai",
+    "name": "invideo AI",
+    "tagline": "AI video creation and editing",
+    "priceFrom": "From €20/seat/mo (€10/seat/mo billed annually, sale)",
+    "description": "invideo AI creates and edits videos from prompts, with access to many AI video models and a timeline editor. Shown to EU visitors, Starter was listed at €20 per seat a month, discounted to €10 per seat a month billed annually in a sale.",
+    "logo": "https://www.google.com/s2/favicons?domain=invideo.io&sz=128",
+    "screenshot": null,
+    "website": "https://invideo.io/",
+    "category": "create",
+    "subcategory": "ad-creative",
+    "useCases": [
+      "video-generation",
+      "ad-creative"
+    ],
+    "pricing": "subscription",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": null,
+      "twitter": null
+    },
+    "priceSource": "https://invideo.io/pricing",
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
+  },
+  {
+    "id": "smartly",
+    "slug": "smartly",
+    "name": "Smartly",
+    "tagline": "AI advertising platform",
+    "description": "Smartly is an advertising platform for launching, managing and updating campaigns across social and digital channels, with AI for creative production and optimization. Its website does not publish prices.",
+    "logo": "https://www.google.com/s2/favicons?domain=smartly.io&sz=128",
+    "screenshot": null,
+    "website": "https://www.smartly.io/",
+    "category": "activate",
+    "subcategory": "campaign-management",
+    "useCases": [
+      "campaign-automation",
+      "ad-creative"
+    ],
+    "pricing": "enterprise",
+    "companyType": "established",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/smartly-io",
+      "twitter": null
+    },
+    "priceSource": "https://www.smartly.io/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price",
+    "addedRecently": true
+  },
+  {
+    "id": "typeface",
+    "slug": "typeface",
+    "name": "Typeface",
+    "tagline": "Enterprise marketing AI platform for agentic workflows",
+    "description": "Typeface is an enterprise marketing AI platform that orchestrates AI agents, brand intelligence and workflows to create personalized, on-brand content and campaigns at scale. Its website does not publish prices and directs buyers to sales.",
+    "logo": "https://www.google.com/s2/favicons?domain=typeface.ai&sz=128",
+    "screenshot": null,
+    "website": "https://www.typeface.ai/",
+    "category": "create",
+    "subcategory": "ad-creative",
+    "useCases": [
+      "ad-creative",
+      "seo-content",
+      "personalization",
+      "ai-agents"
+    ],
+    "pricing": "enterprise",
+    "companyType": "startup",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/typefaceai",
+      "twitter": "https://x.com/typefaceai"
+    },
+    "priceSource": "https://www.typeface.ai/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price",
+    "addedRecently": true
+  },
+  {
+    "id": "persado",
+    "slug": "persado",
+    "name": "Persado",
+    "tagline": "Know how your customers will respond before you launch",
+    "description": "Persado generates and optimizes marketing language for campaigns, predicting how customers will respond using performance data, mainly for large enterprises in banking, retail, travel and telecom. Its website does not publish prices.",
+    "logo": "https://www.google.com/s2/favicons?domain=persado.com&sz=128",
+    "screenshot": null,
+    "website": "https://www.persado.com/",
+    "category": "create",
+    "subcategory": "copywriting-seo",
+    "useCases": [
+      "ad-creative",
+      "personalization",
+      "email-marketing"
+    ],
+    "pricing": "enterprise",
+    "companyType": "established",
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/persado",
+      "twitter": "https://x.com/Persado"
+    },
+    "priceSource": "https://www.persado.com/",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price",
+    "addedRecently": true
+  },
+  {
+    "id": "adobe-genstudio",
+    "slug": "adobe-genstudio",
+    "name": "Adobe GenStudio",
+    "tagline": "Generative AI for marketing content supply chain",
+    "description": "Adobe GenStudio is Adobe's set of generative AI applications for planning, creating, managing and measuring marketing content, with brand controls and connections to Adobe Experience Cloud. Adobe does not publish prices for it.",
+    "logo": "https://www.google.com/s2/favicons?domain=business.adobe.com&sz=128",
+    "screenshot": null,
+    "website": "https://business.adobe.com/products/genstudio.html",
+    "category": "create",
+    "subcategory": "ad-creative",
+    "useCases": [
+      "ad-creative",
+      "workflow-automation",
+      "personalization"
+    ],
+    "pricing": "enterprise",
+    "companyType": "public",
+    "founded": null,
+    "social": {
+      "linkedin": null,
+      "twitter": null
+    },
+    "priceSource": "https://business.adobe.com/products/genstudio.html",
+    "priceChecked": "2026-12-27",
+    "priceStatus": "no-public-price",
+    "addedRecently": true
   }
 ]

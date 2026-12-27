@@ -10,6 +10,7 @@
  * Env:   SITE_URL (default https://theaimarketingindex.com)
  */
 import { spawn } from "child_process";
+import { readFileSync } from "fs";
 import { cp, mkdir, rm, writeFile } from "fs/promises";
 import path from "path";
 
@@ -48,7 +49,16 @@ async function main() {
     const sitemap = await get("/sitemap.xml");
     const pages = [...sitemap.body.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
     const files: [string, string][] = [["sitemap.xml", sitemap.body]];
-    for (const p of ["/robots.txt", "/llms.txt", ...pages]) {
+    // The RSS feed isn't a sitemap URL, so export it explicitly.
+    const rss = await get("/blog/rss.xml");
+    if (rss.status !== 200) throw new Error(`/blog/rss.xml answered ${rss.status}`);
+    files.push(["blog/rss.xml", rss.body]);
+    // Tool pages kept out of the sitemap (noindex until profiled) are still exported.
+    const toolPages = (JSON.parse(readFileSync("client/src/data/tools.json", "utf-8")) as { slug: string }[]).map(
+      (t) => `/tools/${t.slug}`,
+    );
+    const extraTools = toolPages.filter((p) => !pages.includes(p));
+    for (const p of ["/robots.txt", "/llms.txt", ...pages, ...extraTools]) {
       const { status, body } = await get(p);
       if (status !== 200) throw new Error(`${p} answered ${status}`);
       files.push([fileFor(p), body]);
