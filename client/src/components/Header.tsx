@@ -7,6 +7,7 @@ import { StageTabs } from "./StageTabs";
 const destinations = [
   { href: "/category/general", label: "General" },
   { href: "/landscape", label: "Landscape" },
+  { href: "/blog", label: "Blog" },
   { href: "/submit", label: "Submit" },
   { href: "/about", label: "About" },
 ];
@@ -74,7 +75,7 @@ export function Header({ stage }: { stage?: string }) {
               <Link
                 key={d.href}
                 href={d.href}
-                aria-current={location === d.href ? "page" : undefined}
+                aria-current={location === d.href || (d.href === "/blog" && location.startsWith("/blog/")) ? "page" : undefined}
                 className="aria-[current=page]:underline underline-offset-[6px] decoration-[color:var(--signal)] decoration-2"
                 data-testid={`link-nav-${d.label.toLowerCase()}`}
               >
@@ -95,7 +96,7 @@ export function Header({ stage }: { stage?: string }) {
         <StageTabs current={stage ?? stageFrom(location)} />
         <nav aria-label="More" className="ix-header__nav ml-auto flex shrink-0 gap-4 pr-1 text-[13px] lg:hidden">
           {destinations.map((d) => (
-            <Link key={d.href} href={d.href} aria-current={location === d.href ? "page" : undefined} className="whitespace-nowrap">
+            <Link key={d.href} href={d.href} aria-current={location === d.href || (d.href === "/blog" && location.startsWith("/blog/")) ? "page" : undefined} className="whitespace-nowrap">
               {d.label}
             </Link>
           ))}

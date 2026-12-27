@@ -6,13 +6,16 @@ import { buttonVariants } from "@/components/ui/button";
 interface MarkdownProps {
   content: string;
   className?: string;
+  /** Anchor ids for the H2s, in order (blog table of contents). */
+  headingIds?: string[];
 }
 
 /**
  * Renders long-form markdown (category / subcategory body copy) with the same
  * prose typography used elsewhere in the app. Links open in a new tab.
  */
-export function Markdown({ content, className }: MarkdownProps) {
+export function Markdown({ content, className, headingIds }: MarkdownProps) {
+  let h2Index = 0;
   return (
     <div
       className={`prose max-w-none ${className ?? ""}`}
@@ -21,6 +24,11 @@ export function Markdown({ content, className }: MarkdownProps) {
       <ReactMarkdown
         remarkPlugins={[remarkGfm]}
         components={{
+          // Only override H2 when ids are requested: an undefined component makes React throw.
+          ...(headingIds
+            ? { h2: ({ children, node: _node, ...props }: any) => <h2 id={headingIds[h2Index++]} {...props}>{children}</h2> }
+            : {}),
+
           // Wide tables scroll inside the column instead of widening the page on phones.
           table: ({ children, ...props }) => (
             <div className="overflow-x-auto">

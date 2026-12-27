@@ -3,6 +3,7 @@ import { createServer, type Server } from "http";
 import { storage } from "./storage";
 import fs from "fs";
 import path from "path";
+import { blogPosts, blogRss } from "./blog";
 
 interface Tool {
   id: string;
@@ -74,6 +75,12 @@ export async function registerRoutes(
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>${baseUrl}/blog</loc>
+    <lastmod>${today}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>${baseUrl}/submit</loc>
     <lastmod>${today}</lastmod>
     <changefreq>monthly</changefreq>
@@ -110,11 +117,27 @@ export async function registerRoutes(
   </url>`;
     }
     
+    // Blog posts (drafts only on preview builds). The static export writes every URL listed here.
+    for (const post of blogPosts()) {
+      sitemap += `
+  <url>
+    <loc>${baseUrl}/blog/${post.slug}</loc>
+    <lastmod>${post.dateUpdated || post.datePublished || today}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>`;
+    }
+
     sitemap += `
 </urlset>`;
     
     res.set("Content-Type", "application/xml");
     res.send(sitemap);
+  });
+
+  app.get("/blog/rss.xml", (req, res) => {
+    res.set("Content-Type", "application/rss+xml; charset=utf-8");
+    res.send(blogRss(getBaseUrl(req)));
   });
 
   app.get("/robots.txt", (req, res) => {
@@ -155,6 +178,7 @@ This directory helps marketing professionals find and evaluate AI tools across f
 - [Landscape View](${baseUrl}/landscape): Visual overview of tools organized by category
 - [About](${baseUrl}/about): Learn more about this directory
 - [Submit a Tool](${baseUrl}/submit): Submit an AI marketing tool for free
+- [Blog](${baseUrl}/blog): Research, comparisons and guides on AI marketing tools
 
 ## Categories
 `;

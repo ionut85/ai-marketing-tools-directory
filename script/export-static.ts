@@ -48,6 +48,10 @@ async function main() {
     const sitemap = await get("/sitemap.xml");
     const pages = [...sitemap.body.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
     const files: [string, string][] = [["sitemap.xml", sitemap.body]];
+    // The RSS feed isn't a sitemap URL, so export it explicitly.
+    const rss = await get("/blog/rss.xml");
+    if (rss.status !== 200) throw new Error(`/blog/rss.xml answered ${rss.status}`);
+    files.push(["blog/rss.xml", rss.body]);
     for (const p of ["/robots.txt", "/llms.txt", ...pages]) {
       const { status, body } = await get(p);
       if (status !== 200) throw new Error(`${p} answered ${status}`);
