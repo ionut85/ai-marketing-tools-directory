@@ -3589,5 +3589,33 @@
       "linkedin": "https://www.linkedin.com/company/wearehypd/",
       "twitter": "https://x.com/hypdai"
     }
+  },
+  {
+    "id": "citora-ai-visibility-audit",
+    "slug": "citora-ai-visibility-audit",
+    "name": "Citora AI Visibility Audit",
+    "tagline": "Free GEO audit of your visibility in ChatGPT, Gemini, Perplexity and Claude",
+    "seoTitle": "Citora AI Visibility Audit: What It Checks, Report and Limits (2026)",
+    "seoDescription": "What the free Citora AI Visibility Audit asks ChatGPT, Gemini, Perplexity and Claude, what its Spanish-language report shows, and its limits.",
+    "priceFrom": "Free",
+    "description": "The Citora AI Visibility Audit is a free GEO audit from Citora, a Spanish AI visibility agency. It asks 8 buyer questions about your sector to ChatGPT, Gemini, Perplexity and Claude, 32 answers in all, and shows in how many answers your business appears, which companies are named instead, technical signals and prioritised actions. The tool and its report are in Spanish, and results take under 2 minutes. No credit card is needed.",
+    "logo": "https://www.google.com/s2/favicons?domain=citora.es&sz=128",
+    "screenshot": null,
+    "website": "https://citora.es/audit",
+    "category": "measure",
+    "subcategory": "ai-visibility",
+    "useCases": [
+      "ai-visibility",
+      "reporting"
+    ],
+    "pricing": "free",
+    "companyType": "indie",
+    "profile": true,
+    "founded": 2025,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/citora-esp",
+      "twitter": null
+    },
+    "featured": false
   }
 ]
