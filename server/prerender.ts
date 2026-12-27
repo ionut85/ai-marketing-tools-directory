@@ -42,6 +42,12 @@ interface Tool {
   pricing: string;
   companyType: string;
   founded: number | null;
+  /**
+   * Set on tools added in the December 2026 expansion. While such a tool has no
+   * written profile (content/tools/<slug>.md), its page is noindex,follow and is
+   * left out of the sitemap. Older tools are unaffected.
+   */
+  addedRecently?: boolean;
 }
 
 interface Category {
@@ -89,6 +95,8 @@ export interface RenderedPage {
   /** Absolute image URL; defaults to the site share image in the template. */
   ogImage?: string;
   noindex: boolean;
+  /** Full robots directive when noindex is set. Defaults to "noindex". */
+  robots?: string;
   jsonLd?: object;
   bodyHtml: string;
 }
@@ -353,6 +361,11 @@ function notFound(categories: Category[], what = "Page"): RenderedPage {
   };
 }
 
+/** A recently added tool stays out of search until its full profile is written. */
+export function awaitsProfile(tool: Tool, c: Pick<Catalogue, "toolBodies">): boolean {
+  return tool.addedRecently === true && !c.toolBodies[tool.slug];
+}
+
 function renderTool(slug: string, c: Catalogue, baseUrl: string): RenderedPage {
   const tool = c.tools.find((t) => t.slug === slug);
   if (!tool) return notFound(c.categories, "Tool");
@@ -388,7 +401,8 @@ function renderTool(slug: string, c: Catalogue, baseUrl: string): RenderedPage {
     description: tool.seoDescription ?? (tool.tagline || truncate(description, 160)),
     canonicalPath: `/tools/${tool.slug}`,
     ogType: "product",
-    noindex: false,
+    noindex: awaitsProfile(tool, c),
+    robots: awaitsProfile(tool, c) ? "noindex,follow" : undefined,
     jsonLd: graphJsonLd([
       {
         "@type": "SoftwareApplication",
@@ -768,7 +782,7 @@ export function injectPage(template: string, page: RenderedPage, baseUrl: string
   const head = [
     `<title>${escapeHtml(page.title)}</title>`,
     `<meta name="description" content="${escapeHtml(page.description)}" />`,
-    page.noindex ? `<meta name="robots" content="noindex" />` : "",
+    page.noindex ? `<meta name="robots" content="${page.robots ?? "noindex"}" />` : "",
     url ? `<link rel="canonical" href="${escapeHtml(url)}" />` : "",
     `<meta property="og:title" content="${escapeHtml(page.title)}" />`,
     `<meta property="og:description" content="${escapeHtml(page.description)}" />`,

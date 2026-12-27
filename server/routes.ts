@@ -4,6 +4,7 @@ import { storage } from "./storage";
 import fs from "fs";
 import path from "path";
 import { blogPosts, blogRss } from "./blog";
+import { awaitsProfile } from "./prerender";
 
 interface Tool {
   id: string;
@@ -15,6 +16,7 @@ interface Tool {
   subcategory: string;
   useCases: string[];
   pricing: string;
+  addedRecently?: boolean;
 }
 
 interface Category {
@@ -107,7 +109,17 @@ export async function registerRoutes(
       }
     }
     
+    const toolBodies: Record<string, string> = {};
+    const toolsDir = path.join(process.cwd(), "client", "src", "data", "content", "tools");
+    if (fs.existsSync(toolsDir)) {
+      for (const file of fs.readdirSync(toolsDir)) {
+        if (file.endsWith(".md")) toolBodies[file.replace(/\.md$/, "")] = "";
+      }
+    }
+
     for (const tool of tools) {
+      // Recently added tools without a written profile are noindex and stay out of the sitemap.
+      if (awaitsProfile(tool, { toolBodies })) continue;
       sitemap += `
   <url>
     <loc>${baseUrl}/tools/${tool.slug}</loc>

@@ -7,6 +7,7 @@ import { SEO, generateToolJsonLd } from "@/components/SEO";
 import type { Tool, Category } from "@/lib/types";
 import { relatedTools as pickRelated } from "@shared/relatedTools";
 import { isAcquired, isAgency } from "@/lib/ledger";
+import { getToolContent } from "@/lib/content";
 
 import toolsData from "@/data/tools.json";
 import categoriesData from "@/data/categories.json";
@@ -64,6 +65,8 @@ export default function ToolDetailPage() {
         keywords={[tool.name, ...tool.useCases, category?.name || "", "AI marketing tool"]}
         ogType="product"
         canonicalUrl={`/tools/${tool.slug}`}
+        noindex={tool.addedRecently === true && getToolContent(tool.slug) === null}
+        robots="noindex,follow"
         jsonLd={generateToolJsonLd(
           {
             name: tool.name,

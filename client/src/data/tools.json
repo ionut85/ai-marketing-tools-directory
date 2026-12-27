@@ -3856,7 +3856,8 @@
     },
     "priceSource": "https://www.tryprofound.com/pricing",
     "priceChecked": "2026-12-27",
-    "priceStatus": "no-public-price"
+    "priceStatus": "no-public-price",
+    "addedRecently": true
   },
   {
     "id": "jasper",
@@ -3883,7 +3884,8 @@
       "twitter": "https://twitter.com/heyjasperai"
     },
     "priceSource": "https://www.jasper.ai/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "copy-ai",
@@ -3910,7 +3912,8 @@
       "twitter": "https://www.twitter.com/copy_ai"
     },
     "priceSource": "https://www.copy.ai/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "writer",
@@ -3937,7 +3940,8 @@
     },
     "priceSource": "https://writer.com/plans/",
     "priceChecked": "2026-12-27",
-    "priceStatus": "no-public-price"
+    "priceStatus": "no-public-price",
+    "addedRecently": true
   },
   {
     "id": "surfer",
@@ -3964,7 +3968,8 @@
       "twitter": "https://x.com/positive_surfer"
     },
     "priceSource": "https://surferseo.com/pricing/",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "semrush",
@@ -3992,7 +3997,8 @@
       "twitter": "https://x.com/semrush"
     },
     "priceSource": "https://www.semrush.com/prices/",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "athenahq",
@@ -4019,7 +4025,8 @@
       "twitter": "https://x.com/getathenahq"
     },
     "priceSource": "https://www.athenahq.ai/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "scrunch",
@@ -4046,7 +4053,8 @@
       "twitter": "https://x.com/scrunchai"
     },
     "priceSource": "https://scrunch.com/pricing/",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "writesonic",
@@ -4073,7 +4081,8 @@
       "twitter": "https://x.com/WriteSonic"
     },
     "priceSource": "https://writesonic.com/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "frase",
@@ -4100,7 +4109,8 @@
       "twitter": null
     },
     "priceSource": "https://www.frase.io/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "clearscope",
@@ -4127,7 +4137,8 @@
       "twitter": "https://x.com/clearscope"
     },
     "priceSource": "https://www.clearscope.io/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "anyword",
@@ -4153,7 +4164,8 @@
       "twitter": "https://twitter.com/getanyword"
     },
     "priceSource": "https://anyword.com/pricing/",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "adcreative-ai",
@@ -4179,7 +4191,8 @@
       "twitter": "https://twitter.com/AdCreativeai"
     },
     "priceSource": "https://www.adcreative.ai/",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "creatify",
@@ -4206,7 +4219,8 @@
       "twitter": "https://x.com/Creatify_AI"
     },
     "priceSource": "https://creatify.ai/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "heygen",
@@ -4232,7 +4246,8 @@
       "twitter": "https://x.com/HeyGen"
     },
     "priceSource": "https://www.heygen.com/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "synthesia",
@@ -4257,7 +4272,8 @@
       "twitter": "https://twitter.com/synthesiaio"
     },
     "priceSource": "https://www.synthesia.io/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "omneky",
@@ -4285,7 +4301,8 @@
       "twitter": "https://x.com/omneky"
     },
     "priceSource": "https://www.omneky.com/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "birch",
@@ -4311,7 +4328,8 @@
       "twitter": "https://x.com/biiiiirch"
     },
     "priceSource": "https://bir.ch/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "northbeam",
@@ -4337,7 +4355,8 @@
     },
     "priceSource": "https://www.northbeam.io/pricing",
     "priceChecked": "2026-12-27",
-    "priceStatus": "no-public-price"
+    "priceStatus": "no-public-price",
+    "addedRecently": true
   },
   {
     "id": "klaviyo",
@@ -4364,7 +4383,8 @@
       "twitter": "https://twitter.com/klaviyo"
     },
     "priceSource": "https://www.klaviyo.com/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "hubspot-marketing-hub",
@@ -4392,7 +4412,8 @@
     },
     "priceSource": "https://www.hubspot.com/pricing/marketing",
     "priceChecked": "2026-12-27",
-    "priceStatus": "no-public-price"
+    "priceStatus": "no-public-price",
+    "addedRecently": true
   },
   {
     "id": "clay",
@@ -4420,7 +4441,8 @@
       "twitter": "https://x.com/clay"
     },
     "priceSource": "https://www.clay.com/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "instantly",
@@ -4447,7 +4469,8 @@
       "twitter": "https://twitter.com/InstantlyAI"
     },
     "priceSource": "https://instantly.ai/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "lemlist",
@@ -4474,7 +4497,8 @@
       "twitter": "https://twitter.com/lemlist"
     },
     "priceSource": "https://www.lemlist.com/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "apollo-io",
@@ -4501,7 +4525,8 @@
       "twitter": "https://x.com/useapolloio"
     },
     "priceSource": "https://www.apollo.io/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "smartlead",
@@ -4527,7 +4552,8 @@
       "twitter": "https://twitter.com/smartlead_ai"
     },
     "priceSource": "https://www.smartlead.ai/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "lavender",
@@ -4553,7 +4579,8 @@
     },
     "priceSource": "https://www.lavender.ai/pricing",
     "priceChecked": "2026-12-27",
-    "priceStatus": "not-checked"
+    "priceStatus": "not-checked",
+    "addedRecently": true
   },
   {
     "id": "sparktoro",
@@ -4579,7 +4606,8 @@
       "twitter": "https://twitter.com/sparktoro"
     },
     "priceSource": "https://sparktoro.com/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "ahrefs",
@@ -4607,7 +4635,8 @@
       "twitter": "https://x.com/ahrefs"
     },
     "priceSource": "https://ahrefs.com/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "sprout-social",
@@ -4633,7 +4662,8 @@
       "twitter": "https://x.com/SproutSocial"
     },
     "priceSource": "https://sproutsocial.com/pricing/",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "hootsuite",
@@ -4659,7 +4689,8 @@
       "twitter": "https://x.com/hootsuite"
     },
     "priceSource": "https://www.hootsuite.com/plans",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "metricool",
@@ -4685,7 +4716,8 @@
       "twitter": "https://x.com/metricool"
     },
     "priceSource": "https://metricool.com/pricing/",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "buffer",
@@ -4710,7 +4742,8 @@
       "twitter": "https://x.com/buffer"
     },
     "priceSource": "https://buffer.com/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "later",
@@ -4736,7 +4769,8 @@
       "twitter": "https://x.com/latermedia"
     },
     "priceSource": "https://later.com/pricing/",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "taplio",
@@ -4762,7 +4796,8 @@
       "twitter": null
     },
     "priceSource": "https://taplio.com/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "vidiq",
@@ -4789,7 +4824,8 @@
       "twitter": "https://twitter.com/vidiq"
     },
     "priceSource": "https://vidiq.com/pricing/",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "opusclip",
@@ -4815,7 +4851,8 @@
       "twitter": "https://twitter.com/opusclip"
     },
     "priceSource": "https://www.opus.pro/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "descript",
@@ -4841,7 +4878,8 @@
       "twitter": "https://x.com/descript"
     },
     "priceSource": "https://www.descript.com/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "captions",
@@ -4867,7 +4905,8 @@
       "twitter": "https://x.com/trymirage"
     },
     "priceSource": "https://www.captions.ai/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "flair-ai",
@@ -4893,7 +4932,8 @@
       "twitter": "https://twitter.com/flairAI_"
     },
     "priceSource": "https://flair.ai/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "photoroom",
@@ -4920,7 +4960,8 @@
       "twitter": "https://x.com/photoroom_ML"
     },
     "priceSource": "https://www.photoroom.com/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "picsart",
@@ -4947,7 +4988,8 @@
       "twitter": "https://twitter.com/picsart"
     },
     "priceSource": "https://picsart.com/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "ocoya",
@@ -4974,7 +5016,8 @@
       "twitter": null
     },
     "priceSource": "https://www.ocoya.com/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "predis-ai",
@@ -5001,7 +5044,8 @@
       "twitter": "https://x.com/predis_ai"
     },
     "priceSource": "https://predis.ai/pricing/",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "brand24",
@@ -5028,7 +5072,8 @@
       "twitter": "https://twitter.com/brand24"
     },
     "priceSource": "https://brand24.com/prices/",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "goodie",
@@ -5055,7 +5100,8 @@
       "twitter": "https://x.com/Goodie_AI"
     },
     "priceSource": "https://higoodie.com/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "airops",
@@ -5082,7 +5128,8 @@
     },
     "priceSource": "https://www.airops.com/pricing",
     "priceChecked": "2026-12-27",
-    "priceStatus": "no-public-price"
+    "priceStatus": "no-public-price",
+    "addedRecently": true
   },
   {
     "id": "search-atlas",
@@ -5109,7 +5156,8 @@
       "twitter": "https://x.com/searchatlas"
     },
     "priceSource": "https://searchatlas.com/pricing/",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "alli-ai",
@@ -5135,7 +5183,8 @@
       "twitter": null
     },
     "priceSource": "https://www.alliai.com/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "makeugc",
@@ -5162,7 +5211,8 @@
       "twitter": "https://x.com/makeugc"
     },
     "priceSource": "https://makeugc.ai/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "submagic",
@@ -5188,7 +5238,8 @@
       "twitter": null
     },
     "priceSource": "https://www.submagic.co/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "runway",
@@ -5214,7 +5265,8 @@
       "twitter": "https://twitter.com/runwayml"
     },
     "priceSource": "https://runwayml.com/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "krea",
@@ -5240,7 +5292,8 @@
       "twitter": "https://x.com/krea_ai"
     },
     "priceSource": "https://www.krea.ai/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "midjourney",
@@ -5266,7 +5319,8 @@
       "twitter": null
     },
     "priceSource": "https://www.midjourney.com/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "invideo-ai",
@@ -5292,7 +5346,8 @@
       "twitter": null
     },
     "priceSource": "https://invideo.io/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-27",
+    "addedRecently": true
   },
   {
     "id": "smartly",
@@ -5318,7 +5373,8 @@
     },
     "priceSource": "https://www.smartly.io/",
     "priceChecked": "2026-12-27",
-    "priceStatus": "no-public-price"
+    "priceStatus": "no-public-price",
+    "addedRecently": true
   },
   {
     "id": "typeface",
@@ -5346,7 +5402,8 @@
     },
     "priceSource": "https://www.typeface.ai/",
     "priceChecked": "2026-12-27",
-    "priceStatus": "no-public-price"
+    "priceStatus": "no-public-price",
+    "addedRecently": true
   },
   {
     "id": "persado",
@@ -5373,7 +5430,8 @@
     },
     "priceSource": "https://www.persado.com/",
     "priceChecked": "2026-12-27",
-    "priceStatus": "no-public-price"
+    "priceStatus": "no-public-price",
+    "addedRecently": true
   },
   {
     "id": "adobe-genstudio",
@@ -5400,6 +5458,7 @@
     },
     "priceSource": "https://business.adobe.com/products/genstudio.html",
     "priceChecked": "2026-12-27",
-    "priceStatus": "no-public-price"
+    "priceStatus": "no-public-price",
+    "addedRecently": true
   }
 ]
