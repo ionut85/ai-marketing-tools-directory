@@ -214,6 +214,11 @@ export function markdownToHtml(md: string, options: { h2Ids?: string[] } = {}): 
       const level = Math.max(2, heading[1].length);
       const id = level === 2 && options.h2Ids ? options.h2Ids[h2Index++] : undefined;
       html.push(`<h${level}${id ? ` id="${escapeHtml(id)}"` : ""}>${inline(heading[2])}</h${level}>`);
+    } else if (/^!\[([^\]]*)\]\(([^)\s]+)\)$/.test(line)) {
+      // A markdown image on its own line: ![alt](/path). Used by blog posts for charts.
+      flush();
+      const img = /^!\[([^\]]*)\]\(([^)\s]+)\)$/.exec(line)!;
+      html.push(`<img src="${escapeHtml(img[2])}" alt="${escapeHtml(img[1])}" loading="lazy" style="max-width:100%;height:auto" />`);
     } else if (bullet) {
       if (paragraph.length || ordered.length) flush();
       list.push(bullet[1]);
