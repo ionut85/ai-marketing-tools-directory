@@ -113,7 +113,7 @@ export async function registerRoutes(
     const toolsDir = path.join(process.cwd(), "client", "src", "data", "content", "tools");
     if (fs.existsSync(toolsDir)) {
       for (const file of fs.readdirSync(toolsDir)) {
-        if (file.endsWith(".md")) toolBodies[file.replace(/\.md$/, "")] = "";
+        if (file.endsWith(".md")) toolBodies[file.replace(/\.md$/, "")] = "1";
       }
     }
 

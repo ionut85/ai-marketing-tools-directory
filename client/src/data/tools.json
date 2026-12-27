@@ -3857,7 +3857,10 @@
     "priceSource": "https://www.tryprofound.com/pricing",
     "priceChecked": "2026-12-27",
     "priceStatus": "no-public-price",
-    "addedRecently": true
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Profound Pricing After Starter and Growth Were Retired (2026)",
+    "seoDescription": "Profound retired its Starter and Growth plans in September 2026. Enterprise is custom. What Answer Engine Insights, Agent Analytics and agent credits include."
   },
   {
     "id": "jasper",
@@ -3885,7 +3888,10 @@
     },
     "priceSource": "https://www.jasper.ai/pricing",
     "priceChecked": "2026-12-27",
-    "addedRecently": true
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Jasper Pricing: Pro Plan, Business Plan and Brand Controls (2026)",
+    "seoDescription": "Jasper Pro costs $69 per seat a month, or $59 billed yearly, for one seat. What Business adds, how credits work for agents, and brand voice limits."
   },
   {
     "id": "copy-ai",
@@ -3969,7 +3975,10 @@
     },
     "priceSource": "https://surferseo.com/pricing/",
     "priceChecked": "2026-12-27",
-    "addedRecently": true
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Surfer Pricing and AI Search Visibility Plans (2026)",
+    "seoDescription": "Surfer plans billed yearly from €49 a month for Discovery. Which plans track AI prompts, prompt refresh rates, seats, Cyber Week prices and content limits."
   },
   {
     "id": "semrush",
@@ -3998,7 +4007,10 @@
     },
     "priceSource": "https://www.semrush.com/prices/",
     "priceChecked": "2026-12-27",
-    "addedRecently": true
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Semrush Pricing, AI Search Plans and Limits (2026)",
+    "seoDescription": "Semrush plans in euros: SEO from €112.52 a month billed annually, SEO + AI Search from €158.40. Prompt limits, add-ons, seats and what each plan tracks."
   },
   {
     "id": "athenahq",
@@ -4026,7 +4038,10 @@
     },
     "priceSource": "https://www.athenahq.ai/pricing",
     "priceChecked": "2026-12-27",
-    "addedRecently": true
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "AthenaHQ Pricing, Credits and AI Engine Coverage (2026)",
+    "seoDescription": "AthenaHQ has a free plan with 300 credits and Starter at $295 a month with 3,600 credits. Engines tracked, add-ons, Enterprise features and how credits work."
   },
   {
     "id": "scrunch",
@@ -4247,7 +4262,10 @@
     },
     "priceSource": "https://www.heygen.com/pricing",
     "priceChecked": "2026-12-27",
-    "addedRecently": true
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "HeyGen Pricing, Credits and Avatar Video Plans (2026)",
+    "seoDescription": "HeyGen is free for 3 watermarked videos a month. Creator $29, Pro $49 and Business $149 a month. How credits map to video models, seats and translation."
   },
   {
     "id": "synthesia",
@@ -4273,7 +4291,10 @@
     },
     "priceSource": "https://www.synthesia.io/pricing",
     "priceChecked": "2026-12-27",
-    "addedRecently": true
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Synthesia Pricing, Credits and AI Avatar Plans (2026)",
+    "seoDescription": "Synthesia Basic is free. Starter is €26 a month and Pro €79, with lower yearly rates. Credits shared across Studio video, Syren, dubbing and surveys."
   },
   {
     "id": "omneky",
@@ -4384,7 +4405,10 @@
     },
     "priceSource": "https://www.klaviyo.com/pricing",
     "priceChecked": "2026-12-27",
-    "addedRecently": true
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Klaviyo Pricing by Active Profiles, Email and Marketing Plans (2026)",
+    "seoDescription": "Klaviyo is free up to 250 active profiles. Email from $20 a month and Marketing from $25, priced by active profiles. What Composer and mobile messages add."
   },
   {
     "id": "hubspot-marketing-hub",
@@ -4413,7 +4437,10 @@
     "priceSource": "https://www.hubspot.com/pricing/marketing",
     "priceChecked": "2026-12-27",
     "priceStatus": "no-public-price",
-    "addedRecently": true
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "HubSpot Marketing Hub Pricing, Seats and Onboarding (2026)",
+    "seoDescription": "HubSpot Marketing Hub starts at $7 per seat on discounted Starter. Professional from $800 a month plus $3,000 onboarding. Contacts, credits, AEO and seats."
   },
   {
     "id": "clay",
@@ -4442,7 +4469,10 @@
     },
     "priceSource": "https://www.clay.com/pricing",
     "priceChecked": "2026-12-27",
-    "addedRecently": true
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Clay Pricing, Actions, Data Credits and Plans (2026)",
+    "seoDescription": "Clay is free with 500 actions a month. Flex is $50 monthly, Launch from $167 a month. How actions and data credits differ, and what Launch and Growth add."
   },
   {
     "id": "instantly",
@@ -4526,7 +4556,10 @@
     },
     "priceSource": "https://www.apollo.io/pricing",
     "priceChecked": "2026-12-27",
-    "addedRecently": true
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Apollo.io Pricing per Seat, Credits and Outreach Limits (2026)",
+    "seoDescription": "Apollo.io Basic is $49 per seat a month billed annually and Professional $79. Credits per seat, sequences, add-ons for inbound and dialer, and free plan limits."
   },
   {
     "id": "smartlead",
@@ -4636,7 +4669,10 @@
     },
     "priceSource": "https://ahrefs.com/pricing",
     "priceChecked": "2026-12-27",
-    "addedRecently": true
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Ahrefs Pricing, Brand Radar and AI Prompt Checks (2026)",
+    "seoDescription": "Ahrefs plans from €119 a month for Lite. What Brand Radar costs, how AI prompt checks and credits work, extra users, refunds and cancellation."
   },
   {
     "id": "sprout-social",
@@ -4690,7 +4726,10 @@
     },
     "priceSource": "https://www.hootsuite.com/plans",
     "priceChecked": "2026-12-27",
-    "addedRecently": true
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Hootsuite Pricing per User, Plans and Social Accounts (2026)",
+    "seoDescription": "Hootsuite Essentials is $69 a month for one user. Standard $99, Professional $199 and Advanced $399 per user a month. Accounts, listening, approvals and trial limits."
   },
   {
     "id": "metricool",
@@ -5266,7 +5305,10 @@
     },
     "priceSource": "https://runwayml.com/pricing",
     "priceChecked": "2026-12-27",
-    "addedRecently": true
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Runway Pricing, Credits and Video Generation Plans (2026)",
+    "seoDescription": "Runway Standard is $15 a month, Pro $35 and Max $95, with annual discounts. How many seconds of Gen-4.5 credits buy, rollover rules and plan differences."
   },
   {
     "id": "krea",
@@ -5320,7 +5362,10 @@
     },
     "priceSource": "https://www.midjourney.com/pricing",
     "priceChecked": "2026-12-27",
-    "addedRecently": true
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Midjourney Pricing, Fast Hours, Relax Mode and Stealth (2026)",
+    "seoDescription": "Midjourney plans from $10 a month, or $8 billed yearly. Fast hours, Relax mode, video, privacy with Stealth mode, commercial use and cancellation."
   },
   {
     "id": "invideo-ai",
