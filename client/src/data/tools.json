@@ -5505,5 +5505,65 @@
     "priceChecked": "2026-12-27",
     "priceStatus": "no-public-price",
     "addedRecently": true
+  },
+  {
+    "id": "dusk-bot",
+    "slug": "dusk-bot",
+    "name": "dusk bot",
+    "tagline": "A team of AI bots on the ChatGPT, Claude, Gemini or Grok plan you already have",
+    "seoTitle": "dusk bot: Pricing, Work License, Marketing Uses and Limits (2026)",
+    "seoDescription": "What dusk bot does, what it costs for personal and work use, which marketing tasks its AI bots suit, and its limits on approvals and platforms.",
+    "priceFrom": "Free for personal use; work license $12/mo; cloud from $20/mo",
+    "description": "dusk bot is a source-available desktop app for running a team of AI bots that you text like teammates. Each bot has its own job, memory and computer, and runs on the ChatGPT, Claude, Gemini or Grok plan you already have. It is free for personal use on your own computer. Using it for a business needs a work license, $12 a month for one person, and dusk cloud, which keeps bots running with the laptop shut, costs $20 or $50 a month.",
+    "logo": "https://www.google.com/s2/favicons?domain=dusk.bot&sz=128",
+    "screenshot": null,
+    "website": "https://dusk.bot/",
+    "category": "general",
+    "subcategory": null,
+    "useCases": [
+      "ai-agents",
+      "workflow-automation",
+      "research"
+    ],
+    "pricing": "freemium",
+    "companyType": "indie",
+    "profile": true,
+    "founded": null,
+    "social": {
+      "linkedin": null,
+      "twitter": null,
+      "github": "https://github.com/DuskBotAI/duskbot"
+    },
+    "priceSource": "https://dusk.bot/pricing",
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "go-viral-kit",
+    "slug": "go-viral-kit",
+    "name": "Go Viral Kit",
+    "tagline": "Faceless video generator with AI, paid once",
+    "seoTitle": "Go Viral Kit: Price, How It Works, Requirements and Limits (2026)",
+    "seoDescription": "What Go Viral Kit does for faceless YouTube, TikTok and Reels videos, its one-time price, what you need to run it, and its limits, including no refunds.",
+    "priceFrom": "$199 one-time (first 10 buyers), then $249",
+    "description": "Go Viral Kit is a downloadable kit for making faceless, narrated videos for YouTube, TikTok and Instagram. Your paid Claude or ChatGPT plan writes the script, and the kit builds the scenes, voice, music and captions on your computer. It can post to Instagram, TikTok and YouTube through Zernio. It is a one-time purchase: $199 for the first 10 buyers, then $249.",
+    "logo": "https://www.google.com/s2/favicons?domain=goviralkit.com&sz=128",
+    "screenshot": null,
+    "website": "https://goviralkit.com/",
+    "category": "create",
+    "subcategory": "social-influencers",
+    "useCases": [
+      "video-generation",
+      "social-content"
+    ],
+    "pricing": "paid",
+    "companyType": "indie",
+    "profile": true,
+    "founded": 2026,
+    "social": {
+      "linkedin": null,
+      "twitter": null
+    },
+    "priceSource": "https://goviralkit.com/",
+    "priceChecked": "2026-12-28"
   }
 ]
