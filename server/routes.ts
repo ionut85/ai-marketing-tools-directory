@@ -83,6 +83,12 @@ export async function registerRoutes(
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>${baseUrl}/verified</loc>
+    <lastmod>${today}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>${baseUrl}/submit</loc>
     <lastmod>${today}</lastmod>
     <changefreq>monthly</changefreq>
@@ -190,6 +196,7 @@ This directory helps marketing professionals find and evaluate AI tools across f
 - [Landscape View](${baseUrl}/landscape): Visual overview of tools organized by category
 - [About](${baseUrl}/about): Learn more about this directory
 - [Submit a Tool](${baseUrl}/submit): Submit an AI marketing tool for free
+- [Verified profiles](${baseUrl}/verified): What the Verified by vendor mark means and how vendors get it
 - [Blog](${baseUrl}/blog): Research, comparisons and guides on AI marketing tools
 
 ## Categories

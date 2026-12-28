@@ -41,6 +41,7 @@ interface Tool {
   useCases: string[];
   pricing: string;
   companyType: string;
+  verified?: { date: string; by: "vendor" };
   founded: number | null;
   /**
    * Set on tools added in the December 2026 expansion. While such a tool has no
@@ -389,6 +390,8 @@ function renderTool(slug: string, c: Catalogue, baseUrl: string): RenderedPage {
     useCaseNames.length && `<li>Capabilities: ${escapeHtml(useCaseNames.join(", "))}</li>`,
     `<li>Pricing: ${escapeHtml(PRICING_LABELS[tool.pricing] ?? tool.pricing)}${tool.priceFrom ? ` (${escapeHtml(tool.priceFrom)})` : ""}</li>`,
     tool.founded && `<li>Founded: ${tool.founded}</li>`,
+    tool.verified?.by === "vendor" &&
+      `<li>Verified: Verified by vendor on ${escapeHtml(tool.verified.date)} (<a href="/verified">what this means</a>)</li>`,
     `<li>Website: <a href="${escapeHtml(tool.website)}" rel="noopener">${escapeHtml(tool.website)}</a></li>`,
   ]
     .filter(Boolean)
@@ -613,6 +616,26 @@ interface ToolRef {
   tagline: string;
 }
 
+function renderVerified(c: Catalogue, baseUrl: string): RenderedPage {
+  // Mirrors client/src/pages/Verified.tsx.
+  return {
+    status: 200,
+    title: `Verified profiles | ${BASE_TITLE}`,
+    description:
+      "What the Verified by vendor mark on The AI Marketing Index means, how vendors get it, and why it doesn't buy ranking.",
+    canonicalPath: "/verified",
+    ogType: "website",
+    noindex: false,
+    jsonLd: directoryJsonLd(baseUrl),
+    bodyHtml: `${siteNav(c.categories)}<main><h1>Verified profiles</h1>
+<p>Some tool profiles carry a Verified by vendor mark next to the tool's name. It means the vendor confirmed the pricing and facts on that profile on the date shown.</p>
+<p>Profiles without the mark are researched the same way. The mark only records that the vendor checked our facts.</p>
+<h2>How vendors get it</h2><ul><li><strong>By email:</strong> Reply to our email about your profile, from an address on your own domain, confirming that every fact is right or sending corrections with a public source.</li><li><strong>Via the submit form:</strong> If your tool isn't listed yet, <a href="/submit">submit it</a>. Once it's published, confirm the facts on your profile the same way.</li></ul>
+<h2>The rules</h2><ul><li><strong>What it means:</strong> The vendor confirmed the pricing and facts on its profile on the date shown.</li><li><strong>What it doesn't change:</strong> Verified doesn't buy ranking, placement or a better description. Editorial independence stays the same.</li><li><strong>Re-checks:</strong> When a vendor changes its pricing or plans, we re-check the profile. If the vendor doesn't confirm the new facts, the mark comes off until it does.</li><li><strong>Corrections:</strong> Anyone can report an error from the profile page.</li></ul>
+<h2>Verified badge for vendors</h2><p>A vendor whose profile is verified can embed <code>https://theaimarketingindex.com/badges/verified.svg</code> linking to its tool page on The AI Marketing Index.</p></main>`,
+  };
+}
+
 function renderBlogIndex(c: Catalogue, baseUrl: string): RenderedPage {
   const posts = blogPosts();
   const description =
@@ -748,7 +771,7 @@ function siteFooter(categories: Category[]): string {
           .join("")}</ul></li>`,
     )
     .join("");
-  return `<footer><nav aria-label="Footer"><ul>${groups}</ul><p><a href="/landscape">Landscape</a> · <a href="/blog">Blog</a> · <a href="/submit">Submit a tool</a> · <a href="/about">About</a> · Published by <a href="https://www.hypd.ai/">HYPD</a></p></nav></footer>`;
+  return `<footer><nav aria-label="Footer"><ul>${groups}</ul><p><a href="/landscape">Landscape</a> · <a href="/blog">Blog</a> · <a href="/submit">Submit a tool</a> · <a href="/verified">Verified</a> · <a href="/about">About</a> · Published by <a href="https://www.hypd.ai/">HYPD</a></p></nav></footer>`;
 }
 
 /** Resolve a request path to its server-rendered page. */
@@ -766,6 +789,7 @@ function route(pathname: string, baseUrl: string, c: Catalogue): RenderedPage {
   if (clean === "/landscape") return renderLandscape(c, baseUrl);
   if (clean === "/about") return renderAbout(c, baseUrl);
   if (clean === "/submit") return renderSubmit(c, baseUrl);
+  if (clean === "/verified") return renderVerified(c, baseUrl);
   if (clean === "/blog") return renderBlogIndex(c, baseUrl);
   if (parts[0] === "blog" && parts.length === 2) return renderBlogPost(parts[1], c, baseUrl);
   if (parts[0] === "tools" && parts.length === 2) return renderTool(parts[1], c, baseUrl);

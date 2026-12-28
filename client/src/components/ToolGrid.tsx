@@ -1,5 +1,6 @@
 import { Link } from "wouter";
 import { ToolLogo } from "./LogoFallback";
+import { VerifiedCheck } from "./VerifiedBadge";
 import { displayName, indexNumber, isAcquired, isAgency, isFeatured, isReviewed, pricingLabel, sentenceCase } from "@/lib/ledger";
 import type { Tool, Category } from "@/lib/types";
 
@@ -52,6 +53,7 @@ export function ToolGrid({ tools, categories, onToolClick, onClear, scope }: Too
               >
                 {displayName(tool)}
               </Link>
+              <VerifiedCheck tool={tool} />
               {isFeatured(tool) && <span className="ix-tag ix-tag--featured">Featured</span>}
               {isReviewed(tool) && <span className="ix-tag ix-tag--reviewed">Reviewed</span>}
               {isAcquired(tool) && <span className="ix-tag">Acquired</span>}

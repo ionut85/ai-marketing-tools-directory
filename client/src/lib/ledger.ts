@@ -63,6 +63,28 @@ export const isReviewed = (tool: { slug: string; profile?: boolean }) => !tool.p
 /** Agencies sell done-for-you services, not a self-serve tool. */
 export const isAgency = (tool: { agency?: boolean }) => tool.agency === true;
 
+/**
+ * True when the vendor confirmed the profile's pricing and facts. Needs a valid
+ * `verified: { date: "YYYY-MM-DD", by: "vendor" }` record; anything else is ignored.
+ */
+export const isVerified = (tool: { verified?: { date?: string; by?: string } | null }) =>
+  tool.verified?.by === "vendor" && /^\d{4}-\d{2}-\d{2}$/.test(tool.verified.date ?? "");
+
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+/** "2026-12-28" -> "28 December 2026" (no timezone shift). */
+export function formatVerifiedDate(iso: string): string {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso);
+  if (!m) return iso;
+  return `${Number(m[3])} ${MONTHS[Number(m[2]) - 1] ?? m[2]} ${m[1]}`;
+}
+
+/** Tooltip text for the Verified badge. */
+export function verifiedExplanation(tool: { verified?: { date: string } | null }): string {
+  const when = tool.verified ? ` on ${formatVerifiedDate(tool.verified.date)}` : "";
+  return `The vendor confirmed this profile's pricing and facts${when}. Verification doesn't change our editorial independence or where the tool ranks.`;
+}
+
 /** Featured tools are highlighted on the homepage (e.g. verified backlink partners). */
 export const isFeatured = (tool: { featured?: boolean }) => tool.featured === true;
 const rank = (t: { name: string; slug: string; priceFrom?: string; agency?: boolean; profile?: boolean }) => (isAcquired(t) || isAgency(t) ? 3 : isReviewed(t) ? 0 : t.priceFrom ? 1 : 2);

@@ -16,6 +16,7 @@ import SubcategoryPage from "@/pages/SubcategoryPage";
 import Landscape from "@/pages/Landscape";
 import About from "@/pages/About";
 import Submit from "@/pages/Submit";
+import Verified from "@/pages/Verified";
 import BlogIndex from "@/pages/BlogIndex";
 import BlogPostPage from "@/pages/BlogPostPage";
 import NotFound from "@/pages/not-found";
@@ -33,6 +34,7 @@ function Router() {
       <Route path="/landscape" component={Landscape} />
       <Route path="/about" component={About} />
       <Route path="/submit" component={Submit} />
+      <Route path="/verified" component={Verified} />
       <Route path="/blog" component={BlogIndex} />
       <Route path="/blog/:slug" component={BlogPostPage} />
       <Route component={NotFound} />

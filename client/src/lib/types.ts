@@ -1,3 +1,11 @@
+/** A vendor's confirmation of its profile. */
+export interface ToolVerification {
+  /** ISO date (YYYY-MM-DD) the vendor confirmed the profile. */
+  date: string;
+  /** Who confirmed. Only the vendor itself can verify a profile. */
+  by: "vendor";
+}
+
 export interface Tool {
   id: string;
   slug: string;
@@ -37,6 +45,11 @@ export interface Tool {
   featuredSince?: string;
   /** URL on the vendor's site where the Index badge/link is placed. */
   backlinkUrl?: string;
+  /**
+   * Set when the vendor confirmed the profile's pricing and facts from its own domain.
+   * Absent until then. See /verified.
+   */
+  verified?: ToolVerification;
   founded: number | null;
   social: {
     // Company-level handles
