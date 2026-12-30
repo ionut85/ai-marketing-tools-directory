@@ -22,6 +22,8 @@ In-house teams use analytics differently but for a related reason: a live dashbo
 
 Analytics is the layer most teams touch first and most often, since it is the daily or weekly view of what is happening across channels. Attribution builds on top of it when a budget decision needs a causal answer rather than a descriptive one. GenAI visibility is a newer, adjacent layer: instead of describing clicks and conversions on channels you already track, it measures whether your brand appears at all inside AI-generated answers, a form of presence that traditional analytics was never built to see.
 
+For tracking creator campaigns in particular, see [viral.app](/tools/viral-app).
+
 ## Frequently asked questions
 
 **What is the best free AI marketing analytics tool?** It depends on what you are measuring and how many accounts you need to cover. Free tiers usually cap the number of connected integrations, limit historical data retention, or block white-labeled reporting entirely, so they work for evaluating a tool on one account but rarely for running an agency practice or a multi-channel dashboard at scale.

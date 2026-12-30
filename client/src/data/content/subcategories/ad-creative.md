@@ -20,6 +20,8 @@ The output feeds straight into media buying. A faster creative refresh cycle mea
 
 Ad creative is the paid-media half of the Create stack, and the one most tightly coupled to spend. Where copywriting and SEO tools serve organic and search, and landing pages serve the page an ad points to, ad creative tools serve the asset the ad platform actually shows. Many teams pair an ad creative tool with a landing page tool so the message matches from click to conversion, and with a social tool when the same creative gets repurposed for organic distribution.
 
+Video and image editing options in this category include [Descript](/tools/descript), [Picsart](/tools/picsart) and [invideo AI](/tools/invideo-ai).
+
 ## Frequently asked questions
 
 **What counts as an AI ad creative tool?** Any tool that uses AI to generate or adapt the visual and copy assets that run as paid ads, typically outputting platform-ready sizes and formats rather than a single static file meant for manual resizing.
