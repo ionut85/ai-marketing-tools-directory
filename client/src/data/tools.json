@@ -1038,7 +1038,7 @@
     "name": "Ryze AI",
     "tagline": "AI runs your ads, SEO, and website",
     "seoTitle": "Ryze AI: Official Site, Pricing, Extension and Limits",
-    "seoDescription": "Ryze AI runs ads on Google, Meta and more from $89 a month. See the official site, what it changes without asking, the Chrome extension and refund terms.",
+    "seoDescription": "Ryze AI runs ads on Google, Meta and more from $89 a month, plus an ad spend fee on Managed Campaigns from 2027. See its approval settings and refund terms.",
     "priceFrom": "From $89/mo",
     "description": "Ryze AI is an AI agent that creates and manages ads on Google, Meta, LinkedIn, TikTok, ChatGPT and other platforms, with separate plans for SEO. In its own chat it makes changes without asking unless you switch approvals on. Plans start at $89 a month, with no fee on ad spend and no refunds.",
     "logo": "https://www.get-ryze.ai/apple-touch-icon.webp",
@@ -1060,7 +1060,9 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/get-ryze/",
       "twitter": null
-    }
+    },
+    "priceSource": "https://www.get-ryze.ai/pricing",
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "google-ads-advisor",
@@ -1955,8 +1957,8 @@
     "id": "viral-app",
     "slug": "viral-app",
     "name": "viral.app",
-    "tagline": "Track, Manage, and Optimize Your UGC Marketing.",
-    "description": "viral.app is the leading tracking & analytics tool for viral short-form marketing on TikTok, Instagram Reels and Youtube Shorts. Track unlimited accounts & videos and get deep insights into your performance and engagement metrics.",
+    "tagline": "Track UGC campaigns and manage creator payouts",
+    "description": "viral.app tracks short-form creator videos on TikTok, Instagram, YouTube, Facebook and Snapchat. It helps brands and agencies recruit creators, analyze videos with AI and pay creators based on performance. Pro costs $199 a month, or $139 a month billed yearly.",
     "logo": "https://viral.app/favicon.ico",
     "screenshot": null,
     "website": "https://viral.app/",
@@ -1975,7 +1977,10 @@
     },
     "priceFrom": "From $199/mo, or $139/mo billed yearly",
     "priceSource": "https://viral.app/pricing",
-    "priceChecked": "2026-12-27"
+    "priceChecked": "2026-12-30",
+    "seoTitle": "viral.app: UGC Tracking Features, Pricing and Limits (2026)",
+    "seoDescription": "viral.app tracks creator videos on TikTok, Instagram and YouTube. Pro starts at $199 a month, or $139 billed yearly. See plans, trials and payout fees.",
+    "profile": true
   },
   {
     "id": "mindchain-hypermindz",
@@ -3427,7 +3432,9 @@
       "authorLinkedin": "https://linkedin.com/in/corey-haines",
       "authorTwitter": "https://x.com/coreyhainesco",
       "authorGithub": "https://github.com/coreyhaines31"
-    }
+    },
+    "priceSource": "https://marketing-skills.com/",
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "gooseworks",
@@ -4736,8 +4743,8 @@
     "slug": "metricool",
     "name": "Metricool",
     "tagline": "Social media management and analytics tool",
-    "priceFrom": "Free plan, Starter from $20/mo",
-    "description": "Metricool schedules and analyzes social media and ad content across brands, with AI assistant credits and a Metricool MCP. It has a free plan, and paid Starter plans start at $20 a month, or €16 a month for EU visitors.",
+    "priceFrom": "Free plan, Starter from $20/mo billed annually",
+    "description": "Metricool schedules and analyzes social media and ad content across brands, with AI assistant credits and a Metricool MCP. It has a free plan, and paid Starter plans start at $20 a month billed annually, or €16 a month in euros.",
     "logo": "https://www.google.com/s2/favicons?domain=metricool.com&sz=128",
     "screenshot": null,
     "website": "https://metricool.com/",
@@ -4755,8 +4762,11 @@
       "twitter": "https://x.com/metricool"
     },
     "priceSource": "https://metricool.com/pricing/",
-    "priceChecked": "2026-12-27",
-    "addedRecently": true
+    "priceChecked": "2026-12-30",
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Metricool Pricing: Free, Starter and Advanced Plans (2026)",
+    "seoDescription": "Metricool is free for one brand. Starter begins at $20 a month billed annually. See brand limits, AI credits, add-ons and team features."
   },
   {
     "id": "buffer",
@@ -4843,8 +4853,8 @@
     "slug": "vidiq",
     "name": "vidIQ",
     "tagline": "Get more subscribers and views on YouTube",
-    "priceFrom": "Free plan, Boost from €12.44/mo (offer price)",
-    "description": "vidIQ helps YouTube creators grow with AI keyword research, video SEO, thumbnail tools and daily content ideas. It is free to start, and shown to EU visitors the Boost plan had a regular price of €16.58 a month, discounted to €12.44.",
+    "priceFrom": "Free plan, Boost from $19/mo (US list price)",
+    "description": "vidIQ helps YouTube creators grow with AI keyword research, video SEO, thumbnail tools and daily content ideas. It is free to start. US list prices for one channel are $19 a month or $199 a year for Boost, and local pricing may vary.",
     "logo": "https://www.google.com/s2/favicons?domain=vidiq.com&sz=128",
     "screenshot": null,
     "website": "https://vidiq.com/",
@@ -4862,9 +4872,12 @@
       "linkedin": "https://www.linkedin.com/company/vidiq",
       "twitter": "https://twitter.com/vidiq"
     },
-    "priceSource": "https://vidiq.com/pricing/",
-    "priceChecked": "2026-12-27",
-    "addedRecently": true
+    "priceSource": "https://vidiq.com/plans/",
+    "priceChecked": "2026-12-30",
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "vidIQ Pricing: Free, Boost and MAX Plans Compared (2026)",
+    "seoDescription": "vidIQ Free includes 150 AI credits a month. Compare Boost and MAX prices, credit costs, the New Year offer and vidIQ MCP."
   },
   {
     "id": "opusclip",
@@ -4898,8 +4911,8 @@
     "slug": "descript",
     "name": "Descript",
     "tagline": "AI video and audio editor",
-    "priceFrom": "Free plan, Hobbyist from $16/person/mo",
-    "description": "Descript is an AI video and audio editor that lets you edit recordings by editing the transcript, with AI tools such as Studio Sound, filler word removal and an AI co-editor called Underlord. It has a free plan, and paid plans start at $16 per person a month.",
+    "priceFrom": "Free plan, Hobbyist from $16/person/mo billed annually",
+    "description": "Descript is an AI video and audio editor that lets you edit recordings by editing the transcript, with AI tools such as Studio Sound, filler word removal and an AI co-editor called Underlord. It has a free plan, and paid plans start at $16 per person a month billed annually, or $24 billed monthly.",
     "logo": "https://www.google.com/s2/favicons?domain=descript.com&sz=128",
     "screenshot": null,
     "website": "https://www.descript.com/",
@@ -4917,8 +4930,11 @@
       "twitter": "https://x.com/descript"
     },
     "priceSource": "https://www.descript.com/pricing",
-    "priceChecked": "2026-12-27",
-    "addedRecently": true
+    "priceChecked": "2026-12-30",
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Descript Pricing: Free, Hobbyist, Creator and Business (2026)",
+    "seoDescription": "Descript is free to start. Hobbyist costs $16 per person a month billed annually. Compare media hours, AI credits, export quality and team limits."
   },
   {
     "id": "captions",
@@ -5007,8 +5023,8 @@
     "slug": "picsart",
     "name": "Picsart",
     "tagline": "Create, edit, and share",
-    "priceFrom": "Pro from $6.41/mo billed yearly",
-    "description": "Picsart is a photo and video editing platform with AI image and video generation from many models. Paid plans shown billed yearly start at $6.41 a month for Pro and $26.25 for Ultra.",
+    "priceFrom": "Pro from $7.35/mo billed yearly (offer price)",
+    "description": "Picsart is a photo and video editing platform with AI image and video generation from many models. Discounted yearly plans were shown at $7.35 a month for Pro and $30 a month for Ultra.",
     "logo": "https://www.google.com/s2/favicons?domain=picsart.com&sz=128",
     "screenshot": null,
     "website": "https://picsart.com/",
@@ -5027,16 +5043,19 @@
       "twitter": "https://twitter.com/picsart"
     },
     "priceSource": "https://picsart.com/pricing",
-    "priceChecked": "2026-12-27",
-    "addedRecently": true
+    "priceChecked": "2026-12-30",
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "Picsart Pricing: Pro vs Ultra, AI Tools and Credits (2026)",
+    "seoDescription": "Picsart Pro and Ultra compared: discounted yearly prices, AI image and video models, storage, bulk editing and how credits reset."
   },
   {
     "id": "ocoya",
     "slug": "ocoya",
     "name": "Ocoya",
     "tagline": "Your marketing copilot",
-    "priceFrom": "From $39/mo, or $29/mo billed yearly",
-    "description": "Ocoya is an AI marketing copilot that writes, designs, schedules and replies across social media, SEO and email in a brand's voice. Starter costs $39 a month or $29 billed yearly, Team $105 and Agency $265.",
+    "priceFrom": "From $29/mo, or $290/yr billed yearly",
+    "description": "Ocoya is an AI marketing copilot that writes, designs, schedules and replies across social media, SEO and email in a brand's voice. On monthly billing, Starter costs $29 a month, Team $79 and Agency $199; yearly billing charges for ten months and includes twelve.",
     "logo": "https://www.google.com/s2/favicons?domain=ocoya.com&sz=128",
     "screenshot": null,
     "website": "https://www.ocoya.com/",
@@ -5055,8 +5074,10 @@
       "twitter": null
     },
     "priceSource": "https://www.ocoya.com/pricing",
-    "priceChecked": "2026-12-27",
-    "addedRecently": true
+    "priceChecked": "2026-12-30",
+    "addedRecently": true,
+    "seoTitle": "Ocoya Pricing: Starter, Team and Agency Plans (2026)",
+    "seoDescription": "Ocoya starts at $29 a month, or $290 a year, for social posts, SEO articles and email. See the Team and Agency plans, channel limits and credits."
   },
   {
     "id": "predis-ai",
@@ -5391,8 +5412,11 @@
       "twitter": null
     },
     "priceSource": "https://invideo.io/pricing",
-    "priceChecked": "2026-12-27",
-    "addedRecently": true
+    "priceChecked": "2026-12-30",
+    "addedRecently": true,
+    "profile": true,
+    "seoTitle": "invideo AI Pricing: Starter, Plus and Max Plans (2026)",
+    "seoDescription": "invideo AI Starter was €10 per seat a month billed annually in a sale. Compare Plus and Max, renewal prices, credits and model access."
   },
   {
     "id": "smartly",
@@ -5544,8 +5568,8 @@
     "tagline": "Faceless video generator with AI, paid once",
     "seoTitle": "Go Viral Kit: Price, How It Works, Requirements and Limits (2026)",
     "seoDescription": "What Go Viral Kit does for faceless YouTube, TikTok and Reels videos, its one-time price, what you need to run it, and its limits, including no refunds.",
-    "priceFrom": "$199 one-time (first 10 buyers), then $249",
-    "description": "Go Viral Kit is a downloadable kit for making faceless, narrated videos for YouTube, TikTok and Instagram. Your paid Claude or ChatGPT plan writes the script, and the kit builds the scenes, voice, music and captions on your computer. It can post to Instagram, TikTok and YouTube through Zernio. It is a one-time purchase: $199 for the first 10 buyers, then $249.",
+    "priceFrom": "$79 one-time (first 10 buyers), then $99",
+    "description": "Go Viral Kit is a downloadable kit for making faceless, narrated videos for YouTube, TikTok and Instagram. Your paid Claude or ChatGPT plan writes the script, and the kit builds the scenes, voice, music and captions on your computer. It can post to Instagram, TikTok and YouTube through Zernio. It is a one-time purchase: $79 for the first 10 buyers, then $99.",
     "logo": "https://www.google.com/s2/favicons?domain=goviralkit.com&sz=128",
     "screenshot": null,
     "website": "https://goviralkit.com/",
@@ -5564,6 +5588,6 @@
       "twitter": null
     },
     "priceSource": "https://goviralkit.com/",
-    "priceChecked": "2026-12-28"
+    "priceChecked": "2026-12-30"
   }
 ]

@@ -140,6 +140,10 @@ The plan-level dataset has one row per published plan for every tool in the dire
 - **Annual billing changes the headline price.** [Jasper](/tools/jasper) is $69 a month paid monthly and $59 billed yearly. [Supermetrics](/tools/supermetrics) showed €52 a month, or €39 billed yearly, to EU visitors.
 - **Discounts and offers move prices.** [HubSpot Marketing Hub](/tools/hubspot-marketing-hub) showed Starter at a limited-time discount, so no starting price is recorded for it. [vidIQ](/tools/vidiq) showed an offer price below its regular price; the regular price is used.
 
+## Later price checks
+
+Prices on individual profiles are checked again over time, and the figures in this study remain those read on 27 December 2026. To see current details, read the profiles for [Ryze AI](/tools/ryze-ai), [Go Viral Kit](/tools/go-viral-kit), [Marketing Skills by Corey Haines](/tools/corey-haines-marketingskills), [Ocoya](/tools/ocoya) and [viral.app](/tools/viral-app).
+
 ## Methodology
 
 - **Sample.** All 198 tools listed in The AI Marketing Index on 27 December 2026, including 59 tools added for this update. Before the update the directory listed 139 tools, and 42 had a recorded starting price.

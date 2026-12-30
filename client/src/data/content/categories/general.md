@@ -22,6 +22,8 @@ Pricing here runs freemium with usage caps, per-seat plans, or usage-based meter
 
 Open-source tools are free to use, but they cost hosting and maintenance time instead of a license fee. Solo marketers can usually get meaningful automation running on free or entry tiers. Teams and agencies should expect per-seat or per-volume costs that scale with usage, on top of the time it takes to set workflows up properly. Self-hosting shifts that spend from licensing toward engineering hours, a real cost even when the software itself is free.
 
+One example is [Marketing Skills by Corey Haines](/tools/corey-haines-marketingskills), a free set of instructions that teach AI assistants marketing tasks.
+
 ## Frequently asked questions
 
 **What is the best free AI tool for marketing automation?** It depends on the job you need done. The strongest free tiers tend to sit with workflow builders and connector platforms, since they let you validate a real automation before you pay anything. Open-source options like OpenClaw are genuinely free if your team can self-host. Start on a free tier and prove one workflow before committing further.

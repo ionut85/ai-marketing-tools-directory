@@ -20,6 +20,10 @@ The payoff on the content side is a calendar that never runs dry, freeing a soci
 
 Social and influencers is the owned-and-earned counterpart to ad creative's paid focus, and it frequently draws on the other three Create subcategories rather than working in isolation. Long-form content from copywriting and SEO tools gets repurposed into shorter social posts. Assets built by ad creative tools often get reused organically. And a creator's content sometimes points to a landing page built with a dedicated tool. Of the four, this subcategory is the most likely to blend into workflows owned by other parts of Create, since so much of what a social manager posts started as an asset built somewhere else.
 
+Profiles worth a look include [Go Viral Kit](/tools/go-viral-kit) for making narrated videos and [Ocoya](/tools/ocoya) for writing and scheduling social posts.
+
+[vidIQ](/tools/vidiq) focuses on growing YouTube channels, while [Metricool](/tools/metricool) schedules and measures posts across several social networks.
+
 ## Frequently asked questions
 
 **Are social content tools and influencer marketing tools the same thing?** Increasingly no. Both sit under the same subcategory because they share owned and earned reach, but the jobs are different enough, one is content production, the other is relationship and campaign management, that many tools specialize in one or the other rather than doing both well.

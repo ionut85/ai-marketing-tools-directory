@@ -22,6 +22,8 @@ Agencies managing several client accounts get a version of the same benefit at s
 
 Campaign management is the broadest tool in the Activate stack, sitting above the individual channels rather than inside any single one. Where AI ad platforms make the buying decision directly and email tools handle one-to-one messaging, campaign management tools coordinate across everything a paid team runs, which is why they are usually the first Activate purchase for a team spending across more than one channel. Teams running a single channel with a smaller budget may not need this layer yet; teams juggling several accounts, several platforms, or an agency book of business generally do.
 
+For another example of an agent that runs ad campaigns, see the [Ryze AI](/tools/ryze-ai) profile.
+
 ## Frequently asked questions
 
 **How autonomous are these tools really?** It varies significantly by product. Some only recommend changes and wait for a human to approve them, while others act automatically within guardrails you set on spend, bid, or budget shifts. Neither approach is inherently better, but you should know which one you are buying before you connect a live account, since the risk profile is very different.
