@@ -5589,5 +5589,64 @@
     },
     "priceSource": "https://goviralkit.com/",
     "priceChecked": "2026-12-30"
+  },
+  {
+    "id": "figcel",
+    "slug": "figcel",
+    "name": "Figcel",
+    "tagline": "AI ads in your brand's look, from your store link",
+    "seoTitle": "Figcel: Pricing, How It Works, Ad Formats and Limits (2026)",
+    "seoDescription": "What Figcel does for ecommerce and DTC brands, its free allowance and US plans from $39 a month, how it makes Meta ads from a store link, and its limits.",
+    "priceFrom": "Free first ads; Starter $39/mo",
+    "description": "Figcel is an AI ad generator for online stores. You paste your store's homepage or a product page, and it makes static ads and motion carousels for Instagram and Facebook in your brand's look, with the Meta ad copy written. The first 5 static ads and 1 pack of motion carousels are free, with a watermark on the statics. US early-access plans are Starter at $39 a month, Growth at $99 and Agency at $199.",
+    "logo": "https://www.google.com/s2/favicons?domain=figcel.com&sz=128",
+    "screenshot": null,
+    "website": "https://figcel.com/",
+    "category": "create",
+    "subcategory": "ad-creative",
+    "useCases": [
+      "ad-creative",
+      "image-generation"
+    ],
+    "pricing": "freemium",
+    "companyType": "indie",
+    "profile": true,
+    "founded": null,
+    "social": {
+      "linkedin": null,
+      "twitter": null
+    },
+    "priceSource": "https://figcel.com/pricing",
+    "priceChecked": "2026-12-30"
+  },
+  {
+    "id": "text-to-video",
+    "slug": "text-to-video",
+    "name": "Text to Video",
+    "tagline": "AI video generator for text, images, avatars and lip sync",
+    "seoTitle": "Text to Video (texttovideo.com): Pricing, Credits, Models and Limits (2026)",
+    "seoDescription": "What Text to Video does, its free starter credits and Lite, Pro and Max prices on monthly and annual billing, how credits work, and its limits on watermarks and refunds.",
+    "priceFrom": "Free starter credits; Lite $29.90/mo, or $14.95/mo billed annually",
+    "description": "Text to Video (texttovideo.com) is an online AI video generator that turns text prompts and scripts into video clips, and also offers image-to-video, video-to-video, transitions, AI avatars and lip sync, plus image, voice and music tools. New accounts get free starter credits. On monthly billing, Lite is $29.90, Pro $59.90 and Max $99 a month; on annual billing, $14.95, $29.95 and $69 a month.",
+    "logo": "https://www.google.com/s2/favicons?domain=texttovideo.com&sz=128",
+    "screenshot": null,
+    "website": "https://texttovideo.com/",
+    "category": "create",
+    "subcategory": "ad-creative",
+    "useCases": [
+      "video-generation",
+      "ad-creative",
+      "social-content"
+    ],
+    "pricing": "freemium",
+    "companyType": "startup",
+    "profile": true,
+    "founded": null,
+    "social": {
+      "linkedin": null,
+      "twitter": "https://x.com/texttovideo"
+    },
+    "priceSource": "https://texttovideo.com/pricing",
+    "priceChecked": "2026-12-30"
   }
 ]
