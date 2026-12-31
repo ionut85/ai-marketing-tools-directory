@@ -44,7 +44,7 @@ Worst first, by what each one could cost you.
 
 | Risk | Evidence |
 | --- | --- |
-| **No track record.** An agent that changes live budgets, launched publicly days ago, with no independent reviews | Product Hunt launch 15 November 2026, no reviews anywhere we checked |
+| **No track record.** An agent that changes live budgets, launched publicly in November 2026, with no independent reviews found | Product Hunt launch 15 November 2026, no reviews anywhere we checked |
 | **No cap beyond your own clicks.** Approval is the only limit on how far a budget change can go | Maker's answer on [Product Hunt](https://www.producthunt.com/products/maxma-2). Maxma's docs say there is no spend ceiling in the product itself ([approvals and limits](https://maxma.ai/docs/ai-marketer/approvals)) |
 | **Hard-to-predict cost.** A subscription, an ad-spend ceiling per plan and credits that reset monthly. Heavy use means topping up at $1 per 1,000 credits | [Pricing page](https://maxma.ai/pricing) |
 | **Plan ceilings on ad spend.** Starter stops at $20k a month, Standard at $50k, Pro at $200k | [Pricing page](https://maxma.ai/pricing) |
@@ -67,7 +67,7 @@ A monthly plan with an ad-spend ceiling and an allowance of credits, plus top-up
 | Enterprise | Custom | Above $200k | Custom | — | — |
 | Agencies | Custom | — | — | One workspace per client | — |
 
-Top-ups cost $1 per 1,000 credits and roll over, but plan credits reset each month. Add-ons: incrementality tests from $499 each, marketing mix modelling from $1,900 a month. Trial: 30 days of Pro with $20 of credits loaded. Checked 17 November 2026 on [maxma.ai/pricing](https://maxma.ai/pricing).
+Top-ups cost $1 per 1,000 credits and roll over, but plan credits reset each month. Add-ons: incrementality tests from $499 each, marketing mix modelling from $1,900 a month. Trial: 30 days of Pro with $20 of credits loaded. Checked 31 December 2026 on [maxma.ai/pricing](https://maxma.ai/pricing).
 
 ## Maxma alternatives
 
