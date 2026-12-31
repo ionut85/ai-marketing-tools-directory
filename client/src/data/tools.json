@@ -5648,5 +5648,35 @@
     },
     "priceSource": "https://texttovideo.com/pricing",
     "priceChecked": "2026-12-30"
+  },
+  {
+    "id": "questry-ai",
+    "slug": "questry-ai",
+    "name": "Questry AI",
+    "tagline": "Daily AI visibility tracking across seven AI assistants, with an agent",
+    "seoTitle": "Questry AI: Pricing, AI Assistants Tracked, Agent and Limits (2026)",
+    "seoDescription": "What Questry AI does, its 7-day free trial and Start, Scale and Pro plans from $89 a month, the seven AI assistants it checks daily, what its agent does, and its limits.",
+    "priceFrom": "7 days free; Start $89/mo",
+    "description": "Questry AI is an AI visibility tool with its own agent. Every day it asks ChatGPT, Gemini, Google AI Overviews, Google AI Mode, Copilot, Perplexity and Claude your customers' questions and counts how often they name your company, shows your rank next to competitors and which sources the answers come from. The agent then works on the tips, such as asking websites to list you, filling in directory profiles and writing pages for your site, and you approve what goes out. The first 7 days are free without a card. Start is $89, Scale $239 and Pro $559 a month, excluding VAT and sales tax.",
+    "logo": "https://www.google.com/s2/favicons?domain=questry.ai&sz=128",
+    "screenshot": null,
+    "website": "https://questry.ai/en",
+    "category": "measure",
+    "subcategory": "ai-visibility",
+    "useCases": [
+      "ai-visibility",
+      "reporting",
+      "ai-agents"
+    ],
+    "pricing": "subscription",
+    "companyType": "indie",
+    "profile": true,
+    "founded": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/questry-ai/",
+      "twitter": "https://x.com/QuestryAI"
+    },
+    "priceSource": "https://questry.ai/en/pricing",
+    "priceChecked": "2026-12-31"
   }
 ]
