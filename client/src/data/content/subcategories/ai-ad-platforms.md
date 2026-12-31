@@ -30,7 +30,7 @@ Prices come from each vendor's own pages, checked on 20 December 2026. We haven'
 | [Koah](/tools/koah-labs) | Ad network for AI apps, matched to what the person is asking | Not published |
 | [Velocity](/tools/velocity-io) | Ad network and auction for AI apps. Writes a version of the ad for each chat | Not published |
 
-If you already run ChatGPT ads, [HYPD OpenAI Ads MCP](/tools/hypd-openai-ads-mcp) (our tool) is a free, open-source way to read the results in an AI assistant. It can't buy or change ads.
+If you already run ChatGPT ads, [HYPD OpenAI Ads MCP](/tools/hypd-openai-ads-mcp) is a free, open-source way to read the results in an AI assistant. It can't buy or change ads.
 
 ### Programmatic platforms and agents
 

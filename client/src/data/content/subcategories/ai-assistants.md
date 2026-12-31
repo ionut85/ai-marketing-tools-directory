@@ -13,7 +13,7 @@ Prices and limits come from each vendor's own pages unless the tool's page says 
 | Get help inside Google Ads | [Ask Advisor](/tools/google-ads-advisor) | No separate charge | Yes, after you approve |
 | Get help inside Meta's ad tools | [Meta AI business assistant](/tools/meta-business-assistant) | No charge published | Some one-click fixes |
 | Plan and run Amazon ads | [Amazon Ads Agent](/tools/amazon-ads-agent) | No separate fee given. Closed beta | Yes, after you approve |
-| Ask about several ad accounts in Claude or ChatGPT | [HYPD](/tools/hypd-ai) (our tool) | Free plan for one account. Paid from $19.99 a month | Yes, after you approve each one |
+| Ask about several ad accounts in Claude or ChatGPT | [HYPD](/tools/hypd-ai) | Free plan for one account. Paid from $19.99 a month | Yes, after you approve each one |
 | Have agents watch ad accounts and suggest fixes | [GoMarble](/tools/gomarble) | From $139 a month | From the $399 plan, after you approve |
 | Hand over whole campaigns | [Ryze AI](/tools/ryze-ai) | From $89 a month | Yes, and not always with approval |
 | Run reports and ads for a Shopify store | [Triple Whale Moby](/tools/triple-whale-moby) | From $219 a month, rising with sales | Yes, on the higher plan |

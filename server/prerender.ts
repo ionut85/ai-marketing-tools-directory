@@ -42,6 +42,8 @@ interface Tool {
   pricing: string;
   companyType: string;
   verified?: { date: string; by: "vendor" };
+  /** Made by HYPD, which publishes the Index: shows the "Publisher · HYPD" tag. */
+  publisher?: boolean;
   founded: number | null;
   /**
    * Set on tools added in the December 2026 expansion. While such a tool has no
@@ -431,7 +433,11 @@ function renderTool(slug: string, c: Catalogue, baseUrl: string): RenderedPage {
         { name: tool.name, url: `${baseUrl}/tools/${tool.slug}` },
       ]),
     ]),
-    bodyHtml: `${siteNav(c.categories)}<main><article><h1>${escapeHtml(tool.headline ?? tool.name)}</h1>${
+    bodyHtml: `${siteNav(c.categories)}<main><article><h1>${escapeHtml(tool.headline ?? tool.name)}${
+      tool.publisher === true
+        ? ` <a href="/about" title="HYPD publishes The AI Marketing Index" style="font-size:11px;letter-spacing:0.04em;text-transform:uppercase;border:1px solid #999;border-radius:3px;padding:2px 6px;text-decoration:none">Publisher · HYPD</a>`
+        : ""
+    }</h1>${
       tool.tagline ? `<p>${escapeHtml(tool.tagline)}</p>` : ""
     }${review ? markdownToHtml(review) : `<p>${escapeHtml(description)}</p>`}<ul>${facts}</ul>${
       related.length ? `<h2>Similar to ${escapeHtml(tool.name)}</h2>${toolLinkList(related)}` : ""

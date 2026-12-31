@@ -87,6 +87,13 @@ export function verifiedExplanation(tool: { verified?: { date: string } | null }
 
 /** Featured tools are highlighted on the homepage (e.g. verified backlink partners). */
 export const isFeatured = (tool: { featured?: boolean }) => tool.featured === true;
+
+/** True for tools made by HYPD, the publisher of the Index. */
+export const isPublisher = (tool: { publisher?: boolean }) => tool.publisher === true;
+
+/** Homepage main list only: tools flagged `homeFirst` go first; everything else keeps its order. */
+export const homepageOrder = <T extends { homeFirst?: boolean }>(list: T[]) =>
+  [...list.filter((t) => t.homeFirst === true), ...list.filter((t) => t.homeFirst !== true)];
 const rank = (t: { name: string; slug: string; priceFrom?: string; agency?: boolean; profile?: boolean }) => (isAcquired(t) || isAgency(t) ? 3 : isReviewed(t) ? 0 : t.priceFrom ? 1 : 2);
 /** Default order everywhere: reviewed tools, then tools with a published price, then the rest; acquired products last. */
 export const editorialOrder = <T extends { name: string; slug: string; priceFrom?: string; agency?: boolean; profile?: boolean }>(list: T[]) =>

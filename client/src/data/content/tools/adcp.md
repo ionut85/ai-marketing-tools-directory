@@ -4,7 +4,7 @@ AdCP, short for Ad Context Protocol, is a free, open standard that lets AI agent
 
 It is a set of rules, not software you log in to. Ad platforms, publishers and agencies build it into their own systems. A buyer's agent can then ask any of them for ad space in the same way.
 
-*This profile is based on AdCP's documentation, code repository and public member data, plus reports by PPC Land and Marketing Brew, checked on 20 December 2026. We have not tested it ourselves. HYPD, which owns this index, is a member of the group that runs AdCP.*
+*This profile is based on AdCP's documentation, code repository and public member data, plus reports by PPC Land and Marketing Brew, checked on 20 December 2026. We have not tested it ourselves. HYPD is a member of the group that runs AdCP.*
 
 | | AdCP |
 | --- | --- |

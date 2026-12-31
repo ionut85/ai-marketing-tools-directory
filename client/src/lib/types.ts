@@ -41,6 +41,10 @@ export interface Tool {
   agency?: boolean;
   /** Highlighted on the homepage (verified backlink partner). */
   featured?: boolean;
+  /** Made by HYPD, which publishes the Index: shows the small "Publisher · HYPD" tag. */
+  publisher?: boolean;
+  /** Listed first in the homepage's main tool list. */
+  homeFirst?: boolean;
   /** ISO date (YYYY-MM-DD) when the tool became featured. */
   featuredSince?: string;
   /** URL on the vendor's site where the Index badge/link is placed. */

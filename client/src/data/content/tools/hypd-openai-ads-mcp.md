@@ -2,7 +2,7 @@
 
 HYPD's OpenAI Ads MCP is a free, MIT-licensed server that lets Claude, Cursor or VS Code read your OpenAI (ChatGPT) Ads account: campaigns, ad groups, ads and performance reports, through 11 read-only tools. If you're running ChatGPT ads and want to ask an AI how they're doing, it's the quickest free way in, and it can't spend a cent of your budget. It is an early release, though. It only reads, it runs locally through Node.js rather than as a hosted connector, each API key covers a single ad account, and OpenAI ad accounts are US-only for now. It also isn't part of HYPD's hosted connector yet, so you can't see ChatGPT Ads next to Google and Meta in one place.
 
-**HYPD rating: 4 out of 5 as a free reporting server.** We built it, so check the gaps below for yourself.
+**HYPD rating: 4 out of 5 as a free reporting server.** HYPD built it, so check the gaps below for yourself.
 
 Get it on [GitHub](https://github.com/HYPD-AI/openai-ads-mcp), or run `npx -y @hypd-ai/openai-ads-mcp`. Running Google and Meta ads too? The hosted HYPD connector covers those.
 

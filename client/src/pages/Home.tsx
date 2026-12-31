@@ -8,11 +8,12 @@ import { HeroIndex } from "@/components/HeroIndex";
 import { JobIndex } from "@/components/JobIndex";
 import { ToolGrid } from "@/components/ToolGrid";
 import { ToolLogo } from "@/components/LogoFallback";
+import { PublisherBadge } from "@/components/PublisherBadge";
 import { Pager } from "@/components/Pager";
 import { SEO, generateDirectoryJsonLd } from "@/components/SEO";
 import { useToolList } from "@/hooks/use-tool-list";
 import { getList, getParam } from "@/lib/urlState";
-import { displayName, editorialOrder, isFeatured, pricingLabel, sentenceCase } from "@/lib/ledger";
+import { displayName, editorialOrder, homepageOrder, isFeatured, pricingLabel, sentenceCase } from "@/lib/ledger";
 import type { Tool, Category, UseCase } from "@/lib/types";
 
 import toolsData from "@/data/tools.json";
@@ -46,7 +47,8 @@ export default function Home() {
   const [, setLocation] = useLocation();
   const searchInput = useRef<HTMLInputElement>(null);
   const [focusOnLoad] = useState(() => getParam("focus") === "search");
-  const list = useToolList(ordered, "home", searchScore);
+  // The main list follows the homepage order (a `homeFirst` tool first); the hero index keeps the editorial order.
+  const list = useToolList(homepageOrder(ordered), "home", searchScore);
   const { filters, setFilters } = list;
 
   useEffect(() => {
@@ -141,6 +143,7 @@ export default function Home() {
                             {displayName(tool)}
                           </Link>
                           <span className="ix-tag ix-tag--featured" style={{ marginLeft: 0 }}>Featured</span>
+                          <PublisherBadge tool={tool} />
                         </div>
                         <div className="caption uppercase mt-0.5" style={{ color: "var(--graphite)", letterSpacing: "0.04em" }}>
                           <span style={{ color: category && category.id !== "general" ? `var(--stage-${category.id})` : undefined }}>

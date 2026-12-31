@@ -338,6 +338,9 @@ ul.ix-chips { list-style: none; margin-left: 0; padding-left: 0; }
 .ix-tag--featured { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--on-accent); font-weight: 600; }
 .ix-tag--verified { color: var(--positive); border-color: var(--positive); text-decoration: none; cursor: help; }
 .ix-tag--verified:hover { text-decoration: none; }
+.ix-tag--publisher { color: var(--graphite); border-color: var(--rule-strong); background: var(--surface); text-decoration: none; cursor: help; }
+.ix-tag--publisher:hover { text-decoration: none; color: var(--ink); }
+.ix-tag--publisher:focus-visible { outline: 2px solid var(--graphite); outline-offset: 2px; }
 .ix-tag--verified:focus-visible, .ix-verified-check:focus-visible { outline: 2px solid var(--positive); outline-offset: 2px; }
 .ix-verified-check { display: inline-flex; align-items: center; justify-content: center; width: 15px; height: 15px; margin-left: 6px;
   vertical-align: 1px; border-radius: 50%; color: var(--surface); background: var(--positive); cursor: help; }

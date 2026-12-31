@@ -124,7 +124,7 @@ It suits freelancers, agencies and in-house marketers who already use an AI assi
 | --- | --- |
 | [Markifact](/tools/markifact) | You also need Meta or TikTok Ads, with approval steps. From $79 a month |
 | [Google Ads MCP Server](/tools/google-ads-mcp-server) | You want Google's open-source connector and can run it yourself |
-| [HYPD Google Ads MCP](/tools/hypd-google-ads-mcp) (our tool) | You want a hosted Google Ads connector that is read-only by default |
+| [HYPD Google Ads MCP](/tools/hypd-google-ads-mcp) | You want a hosted Google Ads connector that is read-only by default |
 
 ## Sources
 

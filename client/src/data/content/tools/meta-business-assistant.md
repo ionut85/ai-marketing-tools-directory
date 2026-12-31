@@ -82,7 +82,7 @@ We found no price for the assistant on the Meta pages we read, and no statement 
 |---|---|
 | [Google Ads Advisor](/tools/google-ads-advisor) | You want the same kind of built-in assistant for Google Ads |
 | [GoMarble](/tools/gomarble) | You want paid AI agents that watch accounts on several ad platforms. Its entry plan is read-only, and higher plans can make changes with your approval |
-| [HYPD Meta Ads MCP](/tools/hypd-meta-ads-mcp) (our tool) | You want to ask about Meta ads inside ChatGPT, Claude or Cursor. It is read-only by default |
+| [HYPD Meta Ads MCP](/tools/hypd-meta-ads-mcp) | You want to ask about Meta ads inside ChatGPT, Claude or Cursor. It is read-only by default |
 
 ## Sources
 

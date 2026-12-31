@@ -30,7 +30,7 @@ The link between the two is MCP (Model Context Protocol), a standard way for AI 
 
 This follows HYPD's help center, updated on 17 December 2026. HYPD's LinkedIn product page still says it can change budgets, bids and status there.
 
-**ChatGPT ads are not included.** HYPD publishes a separate free tool for them, [HYPD OpenAI Ads MCP](/tools/hypd-openai-ads-mcp) (our tool). You run it on your own computer and it can only read.
+**ChatGPT ads are not included.** HYPD publishes a separate free tool for them, [HYPD OpenAI Ads MCP](/tools/hypd-openai-ads-mcp). You run it on your own computer and it can only read.
 
 Paid plans add Marketing Intelligence, a set of research tools that use outside data. It covers keyword volumes, search results, competitor ads, backlinks and landing page checks. These tools use credits. Questions about your own accounts do not.
 
