@@ -76,8 +76,8 @@ export function FilterBar({ useCases, filters, onFilterChange, toolCounts, showi
     const shown = options.filter((o) => (toolCounts[facet][o.id] ?? 0) > 0 || filters[facet].includes(o.id));
     if (shown.length === 0) return null;
     return (
-      <div className="flex w-full flex-wrap items-center gap-2" role="group" aria-label={label}>
-        <span className="ix-filterbar__label w-24 shrink-0">{label}</span>
+      <div className={`flex flex-wrap items-center gap-2 ${desktop && facet === "pricing" ? "" : "w-full"}`} role="group" aria-label={label}>
+        <span className="ix-filterbar__label w-20 shrink-0">{label}</span>
         <div className="ix-chips">
           {shown.map((o) =>
             chip(o.id, o.name, toolCounts[facet][o.id] ?? 0, filters[facet].includes(o.id), () => toggle(facet, o.id, desktop), `chip-${facet}-${o.id}`),
@@ -97,15 +97,21 @@ export function FilterBar({ useCases, filters, onFilterChange, toolCounts, showi
       {more ? "Fewer filters" : "More filters"}
     </button>
   );
-  const countText = showing === total ? `${total} tools` : `${showing} of ${total} tools`;
   const count = (
     <p className="field-label ix-tnum m-0" style={{ color: "var(--graphite)" }} role="status" aria-live="polite" data-testid="text-results-count">
-      {countText}
+      {showing === total ? (
+        `${total} tools`
+      ) : (
+        <>
+          {showing} of {total}
+          <span className="sr-only"> tools</span>
+        </>
+      )}
     </p>
   );
   const clearButton = active > 0 && (
-    <button type="button" className="ix-btn ix-btn--quiet ix-btn--sm" onClick={clear} data-testid="button-clear-filters">
-      Clear {active} {active === 1 ? "filter" : "filters"}
+    <button type="button" className="ix-btn ix-btn--quiet ix-btn--sm" onClick={clear} aria-label={`Clear ${active} ${active === 1 ? "filter" : "filters"}`} data-testid="button-clear-filters">
+      Clear
     </button>
   );
 
@@ -113,9 +119,8 @@ export function FilterBar({ useCases, filters, onFilterChange, toolCounts, showi
     <>
       <div className="ix-filterbar hidden md:flex" data-testid="filter-bar">
         {row("Pricing", "pricing", pricingOptions, true)}
-        {more && row("Capability", "useCases", useCaseOptions, true)}
-        {more && row("Company", "companyType", companyOptions, true)}
-        <div className="flex w-full flex-wrap items-center justify-between gap-3">
+        {/* Shares the pricing line when there is room, and drops below it as one group when there isn't. */}
+        <div className="flex grow flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-2">
             {reviewedChip(true)}
             {moreToggle}
@@ -123,6 +128,8 @@ export function FilterBar({ useCases, filters, onFilterChange, toolCounts, showi
           </div>
           {count}
         </div>
+        {more && row("Capability", "useCases", useCaseOptions, true)}
+        {more && row("Company", "companyType", companyOptions, true)}
       </div>
 
       <div className="md:hidden">

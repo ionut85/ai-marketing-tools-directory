@@ -4,6 +4,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SearchBar } from "@/components/SearchBar";
 import { FilterBar } from "@/components/FilterBar";
+import { HeroIndex } from "@/components/HeroIndex";
 import { JobIndex } from "@/components/JobIndex";
 import { ToolGrid } from "@/components/ToolGrid";
 import { ToolLogo } from "@/components/LogoFallback";
@@ -72,21 +73,23 @@ export default function Home() {
       <Header />
 
       <section className="ix-glow" style={{ borderBottom: "1px solid var(--rule)" }}>
-        <div className="ix-wrap grid gap-10 py-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,500px)] lg:items-start">
-          <div>
-            <h1 className="display" style={{ fontSize: "clamp(36px, 5vw, 56px)" }} data-testid="text-hero-title">
+        <div className="ix-wrap py-8 lg:py-10">
+          <div className="grid gap-x-8 gap-y-4 lg:grid-cols-2 lg:items-end">
+            <h1 className="display" style={{ fontSize: "clamp(36px, 5vw, 64px)", textWrap: "balance" }} data-testid="text-hero-title">
               AI tools for marketing, sorted by the job they do.
             </h1>
-            <p className="body mt-4 max-w-xl" style={{ color: "var(--graphite)", fontSize: 17 }} data-testid="text-hero-subtitle">
-              The independent reference for choosing AI in marketing: <span className="ix-tnum">{tools.length}</span> tools,
-              each filed under the stage and the job it does, and how it's priced.
-            </p>
-            <div className="mt-6">
-              <SearchBar ref={searchInput} value={filters.search} onChange={(search) => setFilters((f) => ({ ...f, search }))} />
+            <div>
+              <p className="body max-w-xl" style={{ color: "var(--graphite)", fontSize: 17 }} data-testid="text-hero-subtitle">
+                The independent reference for choosing AI in marketing: <span className="ix-tnum">{tools.length}</span> tools,
+                each filed under the stage and the job it does, and how it's priced.
+              </p>
+              <div className="mt-5 max-w-[560px] lg:max-w-none">
+                <SearchBar ref={searchInput} value={filters.search} onChange={(search) => setFilters((f) => ({ ...f, search }))} />
+              </div>
             </div>
           </div>
-          {/* Searching hides the index so the results move up; the empty column keeps the search box where it is. */}
-          <div className="hidden lg:block">{!list.q && <JobIndex categories={categories} tools={tools} />}</div>
+          {/* Searching hides the index so the results move up under the search box. */}
+          {!list.q && <HeroIndex categories={categories} tools={ordered} />}
         </div>
       </section>
 
