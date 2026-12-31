@@ -1,12 +1,10 @@
 ## What HYPD is
 
-HYPD owns this index, so read this page as a description of our own product, not as an independent view.
-
 HYPD connects advertising and analytics accounts to AI assistants such as Claude and ChatGPT. You ask a question in plain English, for example which search terms wasted money last month, and the assistant answers with data from your account. HYPD also has its own chat. If you switch on write access, it can change your ads too, after you approve each change.
 
 The link between the two is MCP (Model Context Protocol), a standard way for AI assistants to use outside tools.
 
-*HYPD owns this index. This page is based on HYPD's own website, pricing and help pages, checked on 20 December 2026.*
+*This page is based on HYPD's own website, pricing and help pages, checked on 20 December 2026.*
 
 ## At a glance
 
