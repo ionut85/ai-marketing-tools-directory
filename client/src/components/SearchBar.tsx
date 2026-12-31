@@ -13,7 +13,7 @@ export const SearchBar = forwardRef<HTMLInputElement, SearchBarProps>(function S
   ref,
 ) {
   return (
-    <div className={`ix-search w-full ${className ?? ""}`} style={{ height: 48, width: "100%", maxWidth: 560 }}>
+    <div className={`ix-search w-full ${className ?? ""}`} style={{ height: 48, width: "100%" }}>
       <Search size={18} strokeWidth={1.5} aria-hidden="true" />
       <label htmlFor="home-search" className="sr-only">Search the Index</label>
       <input
