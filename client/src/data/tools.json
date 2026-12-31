@@ -899,8 +899,8 @@
     "slug": "hypd-ai",
     "name": "HYPD.ai",
     "tagline": "Manage paid media with AI",
-    "seoTitle": "HYPD: What It Connects, Pricing and Limits (2026)",
-    "seoDescription": "What HYPD does in Claude and ChatGPT, which ad platforms it can read or change, what each plan costs, and its limits.",
+    "seoTitle": "HYPD.ai Review: Hands-On MCP Test, Pricing and Limits (2026)",
+    "seoDescription": "Hands-on read-only review of HYPD.ai over MCP: Google Ads, GA4, Search Console and Marketing Intelligence tested, plus 2026 pricing and limits.",
     "priceFrom": "Free plan, paid from $19.99/mo",
     "description": "HYPD connects ad and analytics accounts, including Google Ads, Meta Ads and Google Analytics, to AI assistants such as Claude and ChatGPT, so you can ask questions about your own data. It reads by default and can make changes on some platforms after you approve them. There is a free plan for one account.",
     "logo": "https://cdn.brandfetch.io/idm2q43zvK/w/400/h/400/icon.png?c=1bxdafbx28vgze276lpefjbasklKGVEChwz",
@@ -915,7 +915,6 @@
     ],
     "pricing": "freemium",
     "companyType": "startup",
-    "profile": true,
     "founded": 2025,
     "social": {
       "linkedin": "https://www.linkedin.com/company/wearehypd/",
