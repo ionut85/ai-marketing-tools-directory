@@ -5682,5 +5682,63 @@
     },
     "priceSource": "https://questry.ai/en/pricing",
     "priceChecked": "2026-12-31"
+  },
+  {
+    "id": "adintel",
+    "slug": "adintel",
+    "name": "Adintel",
+    "tagline": "Google Ads monitoring, search term triage and reporting for every account you run",
+    "seoTitle": "Adintel: Pricing, How It Works, Automation and Limits (2027)",
+    "seoDescription": "What Adintel does for Google Ads accounts, its 14-day free trial and Starter, Pro and Agency plans from $99 a month, how its morning briefing and automation work, and its limits.",
+    "priceFrom": "14 days free; Starter $99/mo",
+    "description": "Adintel is Google Ads management software for freelancers, agencies, in-house teams and businesses. It audits the accounts you choose every night across eleven areas, checks search terms against what each account sells, and flags unusual campaign changes, tracking breaks and changes Google made on its own. Each morning it sends a short list of what needs you, with the evidence. You decide which kinds of change it may automate, within limits you set, every change is logged and judged against unchanged campaigns, and monthly client reports are drafted in your name. It works with Google Ads only. The first 14 days are free on up to 10 accounts, with no card. Starter is $99 a month for 10 accounts, Pro $179 for 20 and Agency $249 for 30.",
+    "logo": "https://www.google.com/s2/favicons?domain=adintel.io&sz=128",
+    "screenshot": null,
+    "website": "https://adintel.io/",
+    "category": "activate",
+    "subcategory": "campaign-management",
+    "useCases": [
+      "campaign-automation",
+      "reporting"
+    ],
+    "pricing": "subscription",
+    "companyType": "indie",
+    "profile": true,
+    "founded": null,
+    "social": {
+      "linkedin": null,
+      "twitter": null
+    },
+    "priceSource": "https://adintel.io/pricing",
+    "priceChecked": "2027-01-02"
+  },
+  {
+    "id": "underheard",
+    "slug": "underheard",
+    "name": "Underheard",
+    "tagline": "AI voice interviews with real people, turned into research findings",
+    "seoTitle": "Underheard: Pricing, How AI Voice Interviews Work, Languages and Limits (2027)",
+    "seoDescription": "What Underheard does for market research, its starting price of $24 per 20-minute interview, how its AI interviewer runs studies in 120+ languages, EU data hosting, and its limits.",
+    "priceFrom": "From $24 per 20-min interview",
+    "description": "Underheard is an AI interviewer for market research. Each participant talks one to one with it, out loud, from a link in their browser, and it follows an interview guide you can edit and asks follow-up questions. You invite your own customers or recruit through Underheard's panel with your quotas, and interviews run in 120+ languages. The report groups what people said into themes, and each theme opens the interviews behind it. Studies export to PowerPoint or PDF, or go out as a link. Conversation data is stored in the EU under GDPR. There is no pricing page; the research page FAQ says interviews start at $24 per 20-minute interview, with recruitment to analysis included.",
+    "logo": "https://www.google.com/s2/favicons?domain=underheard.ai&sz=128",
+    "screenshot": null,
+    "website": "https://underheard.ai/research",
+    "category": "plan",
+    "subcategory": "market-research",
+    "useCases": [
+      "research",
+      "audience-discovery"
+    ],
+    "pricing": "usage-based",
+    "companyType": "startup",
+    "profile": true,
+    "founded": 2026,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/underheard",
+      "twitter": null
+    },
+    "priceSource": "https://underheard.ai/research",
+    "priceChecked": "2027-01-02"
   }
 ]
